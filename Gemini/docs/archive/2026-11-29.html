@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bản tin 24h — 29/11/2026</title>
+<style>
+:root{--bg:#f5f4f0;--surface:#fff;--ink:#1b1b1b;--muted:#6a6a6a;--line:#e5e2da;--accent:#b4410f;
+--up:#13803b;--down:#c0262d;--chip:#f0ede6;--warn:#a15c00;--up-rgb:19,128,59;--down-rgb:192,38,45}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111;--surface:#1b1b1b;--ink:#ececec;
+--muted:#9b9b9b;--line:#2d2d2d;--accent:#f08a4b;--up:#4ade80;--down:#f87171;--chip:#262626;--warn:#fbbf24;
+--up-rgb:74,222,128;--down-rgb:248,113,113}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:inherit}
+.wrap{max-width:780px;margin:0 auto;padding:16px 16px 48px}
+header.top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:8px 0 16px;border-bottom:2px solid var(--ink)}
+h1{font-size:24px;line-height:1.15;margin:0;letter-spacing:-.01em}
+.kicker{font-size:13px;font-weight:600;color:var(--accent);margin-top:2px}
+.date{color:var(--muted);font-size:13px;margin-top:4px}
+.top-actions{display:flex;gap:8px;flex-shrink:0}
+.btn{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:8px;padding:6px 10px;font-size:13px;cursor:pointer;text-decoration:none;white-space:nowrap}
+.health{display:inline-block;margin-top:8px;font-size:12px;padding:2px 8px;border-radius:99px;background:var(--chip);color:var(--muted)}
+section{margin-top:28px}
+h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 10px;font-weight:700}
+.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media (min-width:640px){.kpis{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-width:0;overflow:hidden}
+.kpi-head{display:flex;justify-content:space-between;align-items:center;gap:6px;min-height:20px}
+.kpi-label{font-size:12px;color:var(--muted);font-weight:600}
+.kpi-value{font-size:20px;font-weight:700;font-variant-numeric:tabular-nums;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kpi-unit{font-size:11px;font-weight:500;color:var(--muted)}
+.kpi-delta{margin-top:2px}
+.delta{font-size:12px;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.delta.up{color:var(--up)}.delta.down{color:var(--down)}.delta.flat{color:var(--muted);font-weight:500}
+.spark{width:52px;height:18px;color:var(--muted);flex-shrink:0}
+.kpi-sub{font-size:11px;color:var(--muted);margin-top:2px}
+.kpi-foot{font-size:10.5px;color:var(--muted);margin-top:6px;border-top:1px dashed var(--line);padding-top:4px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.kpi-foot a{text-decoration:none}
+.kpi-missing .kpi-value{color:var(--muted)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:4px 14px}
+.watch{border-left:3px solid var(--accent)}
+.news-list{list-style:none;margin:0;padding:0}
+.news{padding:12px 0;border-bottom:1px solid var(--line)}
+.news-list>.news:last-child{border-bottom:0}
+.news-title{font-weight:650;font-size:15.5px;line-height:1.35;text-decoration:none;display:block}
+.news-title:hover{text-decoration:underline}
+.news-sum{margin:4px 0 0;color:var(--muted);font-size:14px}
+.news-meta{font-size:12px;color:var(--muted);margin-top:6px}
+.rel{font-weight:600}.rel.ok{color:var(--up)}.rel.warn{color:var(--warn)}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0 0}
+.tag{font-size:11px;font-weight:600;padding:1px 7px;border-radius:99px;background:var(--chip);color:var(--ink)}
+.tag.new{background:var(--accent);color:#fff}.tag.deal{color:var(--accent)}
+details.more{border-top:1px solid var(--line)}
+details.more>summary{cursor:pointer;padding:10px 0;font-size:13px;font-weight:600;color:var(--accent);list-style:none}
+details.more>summary::-webkit-details-marker{display:none}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{background:var(--surface);border:1px solid var(--line);border-radius:99px;padding:4px 10px;font-size:13px}
+.chip small{color:var(--muted)}
+.chip.ict{border:2px solid var(--accent)}
+table.share{width:100%;border-collapse:collapse;font-size:14px;background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.share th,.share td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left}
+.share th{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.num{text-align:right!important;font-variant-numeric:tabular-nums}
+.note,.empty{font-size:12.5px;color:var(--muted);margin:8px 0 0}
+.empty{padding:12px 0}
+.status{list-style:none;padding:0;margin:8px 0 0;font-size:12.5px;color:var(--muted)}
+.status li{padding:3px 0}.status li::before{content:"● ";}
+.status li.ok::before{color:var(--up)}.status li.fail::before{color:var(--down)}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+table.heat{width:100%;border-collapse:collapse;font-size:13.5px}
+.heat th,.heat td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+.heat thead th{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.heat tbody th{font-weight:600;white-space:normal}
+@media (max-width:480px){.heat th,.heat td{padding:6px 7px;font-size:12.5px}}
+.heat tr:last-child th,.heat tr:last-child td{border-bottom:0}
+.heat-na{color:var(--muted)}
+.charts{display:grid;grid-template-columns:1fr;gap:8px}
+@media (min-width:640px){.charts{grid-template-columns:repeat(3,minmax(0,1fr))}}
+details.more .charts{margin-bottom:8px}
+.chart-card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-width:0}
+.chart-head{display:flex;justify-content:space-between;gap:8px;font-size:13px;margin-bottom:4px}
+.chart-chg{color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.chart{width:100%;height:auto;display:block}
+.chart .line{fill:none;stroke:var(--accent);stroke-width:1.8;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.chart .area{fill:var(--accent);opacity:.08}
+.chart .grid{stroke:var(--line);stroke-dasharray:3 3;vector-effect:non-scaling-stroke}
+.chart .dot{fill:var(--accent)}
+.chart .lbl{font-size:10px;fill:var(--muted);font-variant-numeric:tabular-nums}
+.chart-card .note{margin-top:4px;font-size:11px}
+footer{margin-top:32px;font-size:12px;color:var(--muted)}
+footer details>summary{cursor:pointer;font-weight:600}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:8px;font-size:13px;opacity:0;pointer-events:none;transition:opacity .2s}
+#toast.show{opacity:1}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div>
+    <h1>Bản tin 24h</h1>
+    <div class="kicker">Thị trường · ngành điện thoại</div>
+    <div class="date">Chủ Nhật, 29/11/2026 · cập nhật 10:25</div>
+    <span class="health">10/10 chỉ số lấy được</span>
+  </div>
+  <div class="top-actions">
+    <button class="btn" onclick="copyBrief()">Sao chép</button>
+    <a class="btn" href="../archive.html">Lưu trữ</a>
+  </div>
+</header>
+
+<section><h2>Chỉ số thị trường</h2>
+<div class="kpis"><div class="kpi">
+  <div class="kpi-head"><span class="kpi-label">USD/VND</span><svg class="spark" viewBox="0 0 96 26" preserveAspectRatio="none" aria-hidden="true"><polyline points="0.0,24.0 6.9,18.1 13.7,14.1 20.6,12.5 27.4,9.9 34.3,7.0 41.1,10.4 48.0,11.4 54.9,7.6 61.7,4.9 68.6,5.5 75.4,5.5 82.3,2.0 89.1,2.0 96.0,2.0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+  <div class="kpi-value">26.030 <span class="kpi-unit">đ</span></div>
+  <div class="kpi-delta"><span class="delta flat">■ 0 (0,00%)</span></div>
+  <div class="kpi-sub">Mua TM 25.620 · CK 25.650 · giá bán ra</div>
+  <div class="kpi-foot"><a href="https://portal.vietcombank.com.vn/Usercontrols/TVPortal.TyGia/pXML.aspx" target="_blank" rel="noopener">Vietcombank · 10:18 29/11/2026</a></div>
+</div><div class="kpi">
+  <div class="kpi-head"><span class="kpi-label">CNY/VND</span><svg class="spark" viewBox="0 0 96 26" preserveAspectRatio="none" aria-hidden="true"><polyline points="0.0,20.3 6.9,24.0 13.7,18.1 20.6,14.5 27.4,13.1 34.3,10.9 41.1,6.6 48.0,10.0 54.9,11.4 61.7,7.6 68.6,7.8 75.4,5.2 82.3,5.1 89.1,2.0 96.0,2.0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+  <div class="kpi-value">3.940 <span class="kpi-unit">đ</span></div>
+  <div class="kpi-delta"><span class="delta flat">■ 0 (0,00%)</span></div>
+  <div class="kpi-sub">Mua TM 3.779 · CK 3.817 · giá bán ra</div>
+  <div class="kpi-foot"><a href="https://portal.vietcombank.com.vn/Usercontrols/TVPortal.TyGia/pXML.aspx" target="_blank" rel="noopener">Vietcombank · 10:18 29/11/2026</a></div>
+</div><div class="kpi">
+  <div class="kpi-head"><span class="kpi-label">KRW/VND</span><svg class="spark" viewBox="0 0 96 26" preserveAspectRatio="none" aria-hidden="true"><polyline points="0.0,24.0 6.9,18.7 13.7,11.6 20.6,8.5 27.4,6.4 34.3,6.6 41.1,6.5 48.0,4.9 54.9,6.2 61.7,12.5 68.6,10.1 75.4,11.5 82.3,9.6 89.1,10.1 96.0,2.0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+  <div class="kpi-value">20,09 <span class="kpi-unit">đ</span></div>
+  <div class="kpi-delta"><span class="delta flat">■ 0,00 (0,00%)</span></div>
+  <div class="kpi-sub">Mua TM 16,67 · CK 18,52 · giá bán ra</div>
+  <div class="kpi-foot"><a href="https://portal.vietcombank.com.vn/Usercontrols/TVPortal.TyGia/pXML.aspx" target="_blank" rel="noopener">Vietcombank · 10:18 29/11/2026</a></div>
+</div><div class="kpi">
+  <div class="kpi-head"><span class="kpi-label">Vàng SJC</span><svg class="spark" viewBox="0 0 96 26" preserveAspectRatio="none" aria-hidden="true"><polyline points="0.0,2.0 6.9,4.4 13.7,4.4 20.6,4.4 27.4,3.5 34.3,5.9 41.1,8.4 48.0,20.6 54.9,24.0 61.7,24.0 68.6,16.7 75.4,21.1 82.3,14.2 89.1,11.8 96.0,11.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+  <div class="kpi-value">136,00 <span class="kpi-unit">tr.đ/lượng</span></div>
+  <div class="kpi-delta"><span class="delta flat">■ 0,00 (0,00%)</span></div>
+  <div class="kpi-sub">Mua 131,00 · bán ra</div>
+  <div class="kpi-foot"><a href="https://24h.com.vn/gia-vang-hom-nay-c425.html" target="_blank" rel="noopener">24h.com.vn (bảng giá SJC)</a></div>
+</div><div class="kpi">
+  <div class="kpi-head"><span class="kpi-label">Vàng thế giới</span><svg class="spark" viewBox="0 0 96 26" preserveAspectRatio="none" aria-hidden="true"><polyline points="0.0,2.0 6.9,5.1 13.7,6.2 20.6,10.4 27.4,10.4 34.3,11.6 41.1,11.2 48.0,15.7 54.9,17.8 61.7,24.0 68.6,19.0 75.4,22.3 82.3,23.3 89.1,19.4 96.0,18.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+  <div class="kpi-value">3.668,5 <span class="kpi-unit">USD/oz</span></div>
+  <div class="kpi-delta"><span class="delta up">▲ 28,9 (+0,79%)</span></div>
+  
+  <div class="kpi-foot"><a href="https://finance.yahoo.com/quote/GC=F" target="_blank" rel="noopener">Yahoo Finance · 02:44 28/11/2026</a></div>
+</div><div class="kpi">
+  <div class="kpi-head"><span class="kpi-label">Chênh SJC – thế giới</span><svg class="spark" viewBox="0 0 96 26" preserveAspectRatio="none" aria-hidden="true"><polyline points="0.0,23.9 6.9,23.9 13.7,23.8 20.6,24.0 27.4,22.3 34.3,15.8 41.1,9.9 48.0,2.0 54.9,4.2 61.7,2.0 68.6,6.4 75.4,3.3 82.3,10.3 89.1,9.5 96.0,9.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+  <div class="kpi-value">20,87 <span class="kpi-unit">tr.đ/lượng</span></div>
+  <div class="kpi-delta"><span class="delta flat">■ 0,00 (0,00%)</span></div>
+  <div class="kpi-sub">Thế giới quy đổi 115,13</div>
+  <div class="kpi-foot"><a href="https://24h.com.vn/gia-vang-hom-nay-c425.html" target="_blank" rel="noopener">Tính từ Vàng SJC, Vàng thế giới, USD/VND</a></div>
+</div><div class="kpi">
+  <div class="kpi-head"><span class="kpi-label">VN-Index</span><svg class="spark" viewBox="0 0 96 26" preserveAspectRatio="none" aria-hidden="true"><polyline points="0.0,2.5 6.9,2.0 13.7,4.5 20.6,7.7 27.4,13.9 34.3,17.7 41.1,13.6 48.0,13.6 54.9,17.5 61.7,11.6 68.6,11.1 75.4,20.1 82.3,24.0 89.1,22.0 96.0,22.0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+  <div class="kpi-value">1.653,90 <span class="kpi-unit">điểm</span></div>
+  <div class="kpi-delta"><span class="delta up">▲ 24,22 (+1,49%)</span></div>
+  
+  <div class="kpi-foot"><a href="https://finance.yahoo.com/quote/^VNINDEX.VN" target="_blank" rel="noopener">Yahoo Finance · 15:33 27/11/2026</a></div>
+</div><div class="kpi">
+  <div class="kpi-head"><span class="kpi-label">Xăng RON 95</span><svg class="spark" viewBox="0 0 96 26" preserveAspectRatio="none" aria-hidden="true"><polyline points="0.0,2.0 6.9,2.0 13.7,2.0 20.6,2.0 27.4,2.0 34.3,22.6 41.1,22.6 48.0,22.6 54.9,22.6 61.7,22.6 68.6,22.6 75.4,22.6 82.3,24.0 89.1,24.0 96.0,24.0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+  <div class="kpi-value">21.050 <span class="kpi-unit">đ/lít</span></div>
+  <div class="kpi-delta"><span class="delta flat">■ 0 (0,00%)</span></div>
+  <div class="kpi-sub">E5 18.390 · DO 27.060</div>
+  <div class="kpi-foot"><a href="https://webgia.com/gia-xang-dau/petrolimex/" target="_blank" rel="noopener">Petrolimex (qua webgia.com)</a></div>
+</div><div class="kpi">
+  <div class="kpi-head"><span class="kpi-label">Dầu Brent</span><svg class="spark" viewBox="0 0 96 26" preserveAspectRatio="none" aria-hidden="true"><polyline points="0.0,13.1 6.9,16.8 13.7,12.5 20.6,2.1 27.4,2.0 34.3,13.6 41.1,11.2 48.0,15.2 54.9,15.1 61.7,13.1 68.6,24.0 75.4,17.1 82.3,6.2 89.1,3.4 96.0,19.0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+  <div class="kpi-value">90,84 <span class="kpi-unit">USD/thùng</span></div>
+  <div class="kpi-delta"><span class="delta down">▼ 4,60 (−4,82%)</span></div>
+  
+  <div class="kpi-foot"><a href="https://finance.yahoo.com/quote/BZ=F" target="_blank" rel="noopener">Yahoo Finance · 02:44 28/11/2026</a></div>
+</div><div class="kpi">
+  <div class="kpi-head"><span class="kpi-label">Chỉ số USD (DXY)</span><svg class="spark" viewBox="0 0 96 26" preserveAspectRatio="none" aria-hidden="true"><polyline points="0.0,24.0 6.9,19.2 13.7,13.6 20.6,11.5 27.4,9.5 34.3,8.3 41.1,8.8 48.0,5.8 54.9,5.5 61.7,6.2 68.6,2.0 75.4,6.2 82.3,7.4 89.1,4.6 96.0,4.3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+  <div class="kpi-value">104,03 <span class="kpi-unit">điểm</span></div>
+  <div class="kpi-delta"><span class="delta up">▲ 0,02 (+0,02%)</span></div>
+  
+  <div class="kpi-foot"><a href="https://finance.yahoo.com/quote/DX-Y.NYB" target="_blank" rel="noopener">Yahoo Finance · 04:59 28/11/2026</a></div>
+</div></div>
+<p class="note">Thay đổi so với phiên/ngày trước. Tỷ giá Vietcombank là giá bán ra.
+Chênh SJC – thế giới: giá bán SJC trừ vàng thế giới quy đổi theo USD/VND (chưa gồm thuế, phí).</p>
+</section>
+
+<section><h2>Biến động 1 · 7 · 30 ngày</h2><div class="table-wrap"><table class="heat">
+<thead><tr><th>Chỉ số</th><th class="num">1 ngày</th><th class="num">7 ngày</th><th class="num">30 ngày</th></tr></thead><tbody><tr><th scope='row'>USD/VND*</th><td class="num">0,00%</td><td class="num" style="background:rgba(var(--up-rgb),0.14)">+0,31%</td><td class="num" style="background:rgba(var(--down-rgb),0.10)">−0,10%</td></tr><tr><th scope='row'>CNY/VND*</th><td class="num">0,00%</td><td class="num" style="background:rgba(var(--up-rgb),0.14)">+0,35%</td><td class="num" style="background:rgba(var(--up-rgb),0.09)">+0,03%</td></tr><tr><th scope='row'>KRW/VND*</th><td class="num">0,00%</td><td class="num" style="background:rgba(var(--up-rgb),0.15)">+0,38%</td><td class="num" style="background:rgba(var(--up-rgb),0.15)">+0,38%</td></tr><tr><th scope='row'>Vàng SJC</th><td class="num">0,00%</td><td class="num" style="background:rgba(var(--up-rgb),0.42)">+1,87%</td><td class="num" style="background:rgba(var(--down-rgb),0.63)">−3,82%</td></tr><tr><th scope='row'>Vàng thế giới</th><td class="num" style="background:rgba(var(--up-rgb),0.23)">+0,79%</td><td class="num" style="background:rgba(var(--up-rgb),0.63)">+4,36%</td><td class="num" style="background:rgba(var(--down-rgb),0.63)">−9,00%</td></tr><tr><th scope='row'>Chênh SJC – thế giới</th><td class="num">0,00%</td><td class="num" style="background:rgba(var(--down-rgb),0.63)">−10,76%</td><td class="num" style="background:rgba(var(--up-rgb),0.63)">+35,85%</td></tr><tr><th scope='row'>VN-Index</th><td class="num" style="background:rgba(var(--up-rgb),0.35)">+1,49%</td><td class="num" style="background:rgba(var(--down-rgb),0.46)">−2,07%</td><td class="num" style="background:rgba(var(--down-rgb),0.63)">−5,69%</td></tr><tr><th scope='row'>Xăng RON 95</th><td class="num">0,00%</td><td class="num" style="background:rgba(var(--down-rgb),0.12)">−0,24%</td><td class="num" style="background:rgba(var(--down-rgb),0.63)">−27,54%</td></tr><tr><th scope='row'>Dầu Brent</th><td class="num" style="background:rgba(var(--down-rgb),0.63)">−4,82%</td><td class="num" style="background:rgba(var(--down-rgb),0.42)">−1,87%</td><td class="num" style="background:rgba(var(--down-rgb),0.63)">−20,93%</td></tr><tr><th scope='row'>Chỉ số USD (DXY)</th><td class="num" style="background:rgba(var(--up-rgb),0.08)">+0,02%</td><td class="num" style="background:rgba(var(--up-rgb),0.12)">+0,22%</td><td class="num" style="background:rgba(var(--up-rgb),0.44)">+1,96%</td></tr></tbody></table></div>
+<p class="note">— : chưa đủ lịch sử (vàng SJC, xăng, chênh lệch vàng do bản tin tự lưu mỗi ngày).
+* 7/30 ngày của tỷ giá tính theo tỷ giá thị trường quốc tế (Yahoo); 1 ngày theo Vietcombank.</p></section>
+
+<section><h2>Tỷ giá 3 tháng</h2><div class="charts"><div class="chart-card">
+  <div class="chart-head"><b>USD/VND</b><span class="chart-chg">30 ngày: −0,10%</span></div>
+  <svg class="chart" viewBox="0 0 260 110" role="img" aria-label="Biểu đồ 67 phiên">
+<line x1="0" y1="14" x2="260" y2="14" class="grid"/><line x1="0" y1="92" x2="260" y2="92" class="grid"/>
+<polygon points="0,92 0.0,14.0 3.9,14.8 7.9,14.8 11.8,14.8 15.8,14.8 19.7,14.8 23.6,17.6 27.6,22.4 31.5,28.0 35.5,37.7 39.4,35.3 43.3,35.5 47.3,26.7 51.2,30.2 55.2,25.8 59.1,23.2 63.0,21.8 67.0,21.7 70.9,22.7 74.8,23.5 78.8,25.8 82.7,28.0 86.7,28.7 90.6,28.6 94.5,30.1 98.5,27.3 102.4,26.7 106.4,25.7 110.3,26.0 114.2,27.9 118.2,39.7 122.1,39.7 126.1,33.5 130.0,36.4 133.9,39.0 137.9,42.1 141.8,39.7 145.8,39.3 149.7,42.1 153.6,44.3 157.6,45.4 161.5,46.5 165.5,46.3 169.4,47.6 173.3,44.8 177.3,52.1 181.2,51.7 185.2,58.8 189.1,57.3 193.0,65.9 197.0,68.5 200.9,82.2 204.8,92.0 208.8,80.3 212.7,72.5 216.7,69.3 220.6,64.2 224.5,58.4 228.5,65.0 232.4,67.1 236.4,59.5 240.3,54.3 244.2,55.4 248.2,55.4 252.1,48.5 256.1,48.5 260.0,48.5 260,92" class="area"/><polyline points="0.0,14.0 3.9,14.8 7.9,14.8 11.8,14.8 15.8,14.8 19.7,14.8 23.6,17.6 27.6,22.4 31.5,28.0 35.5,37.7 39.4,35.3 43.3,35.5 47.3,26.7 51.2,30.2 55.2,25.8 59.1,23.2 63.0,21.8 67.0,21.7 70.9,22.7 74.8,23.5 78.8,25.8 82.7,28.0 86.7,28.7 90.6,28.6 94.5,30.1 98.5,27.3 102.4,26.7 106.4,25.7 110.3,26.0 114.2,27.9 118.2,39.7 122.1,39.7 126.1,33.5 130.0,36.4 133.9,39.0 137.9,42.1 141.8,39.7 145.8,39.3 149.7,42.1 153.6,44.3 157.6,45.4 161.5,46.5 165.5,46.3 169.4,47.6 173.3,44.8 177.3,52.1 181.2,51.7 185.2,58.8 189.1,57.3 193.0,65.9 197.0,68.5 200.9,82.2 204.8,92.0 208.8,80.3 212.7,72.5 216.7,69.3 220.6,64.2 224.5,58.4 228.5,65.0 232.4,67.1 236.4,59.5 240.3,54.3 244.2,55.4 248.2,55.4 252.1,48.5 256.1,48.5 260.0,48.5" class="line"/>
+<circle cx="260.0" cy="48.5" r="3" class="dot"/>
+<text x="2" y="10" class="lbl">cao 26.076</text>
+<text x="2" y="106" class="lbl">thấp 25.509</text>
+<text x="258" y="106" class="lbl" text-anchor="end">28/08 → 28/11</text>
+</svg><p class="note">Biểu đồ: tỷ giá thị trường quốc tế (Yahoo Finance)</p>
+</div><div class="chart-card">
+  <div class="chart-head"><b>CNY/VND</b><span class="chart-chg">30 ngày: +0,03%</span></div>
+  <svg class="chart" viewBox="0 0 260 110" role="img" aria-label="Biểu đồ 66 phiên">
+<line x1="0" y1="14" x2="260" y2="14" class="grid"/><line x1="0" y1="92" x2="260" y2="92" class="grid"/>
+<polygon points="0,92 0.0,23.1 4.0,26.7 8.0,26.7 12.0,22.6 16.0,21.7 20.0,21.7 24.0,19.5 28.0,26.0 32.0,33.3 36.0,46.1 40.0,39.9 44.0,41.4 48.0,29.8 52.0,36.7 56.0,27.1 60.0,24.6 64.0,15.8 68.0,14.0 72.0,18.4 76.0,27.6 80.0,30.8 84.0,34.9 88.0,34.0 92.0,28.7 96.0,31.7 100.0,28.1 104.0,27.2 108.0,25.9 112.0,26.2 116.0,28.8 120.0,42.9 124.0,35.7 128.0,27.4 132.0,31.3 136.0,35.2 140.0,38.1 144.0,34.9 148.0,34.4 152.0,28.8 156.0,31.8 160.0,33.2 164.0,34.7 168.0,28.9 172.0,29.1 176.0,24.0 180.0,30.2 184.0,29.6 188.0,29.9 192.0,43.7 196.0,57.3 200.0,71.3 204.0,81.2 208.0,92.0 212.0,74.6 216.0,64.1 220.0,60.0 224.0,53.6 228.0,41.0 232.0,51.0 236.0,55.0 240.0,44.1 244.0,44.6 248.0,37.0 252.0,36.8 256.0,27.5 260.0,27.5 260,92" class="area"/><polyline points="0.0,23.1 4.0,26.7 8.0,26.7 12.0,22.6 16.0,21.7 20.0,21.7 24.0,19.5 28.0,26.0 32.0,33.3 36.0,46.1 40.0,39.9 44.0,41.4 48.0,29.8 52.0,36.7 56.0,27.1 60.0,24.6 64.0,15.8 68.0,14.0 72.0,18.4 76.0,27.6 80.0,30.8 84.0,34.9 88.0,34.0 92.0,28.7 96.0,31.7 100.0,28.1 104.0,27.2 108.0,25.9 112.0,26.2 116.0,28.8 120.0,42.9 124.0,35.7 128.0,27.4 132.0,31.3 136.0,35.2 140.0,38.1 144.0,34.9 148.0,34.4 152.0,28.8 156.0,31.8 160.0,33.2 164.0,34.7 168.0,28.9 172.0,29.1 176.0,24.0 180.0,30.2 184.0,29.6 188.0,29.9 192.0,43.7 196.0,57.3 200.0,71.3 204.0,81.2 208.0,92.0 212.0,74.6 216.0,64.1 220.0,60.0 224.0,53.6 228.0,41.0 232.0,51.0 236.0,55.0 240.0,44.1 244.0,44.6 248.0,37.0 252.0,36.8 256.0,27.5 260.0,27.5" class="line"/>
+<circle cx="260.0" cy="27.5" r="3" class="dot"/>
+<text x="2" y="10" class="lbl">cao 3.886</text>
+<text x="2" y="106" class="lbl">thấp 3.823</text>
+<text x="258" y="106" class="lbl" text-anchor="end">28/08 → 27/11</text>
+</svg><p class="note">Biểu đồ: tỷ giá thị trường quốc tế (Yahoo Finance)</p>
+</div><div class="chart-card">
+  <div class="chart-head"><b>KRW/VND</b><span class="chart-chg">30 ngày: +0,38%</span></div>
+  <svg class="chart" viewBox="0 0 260 110" role="img" aria-label="Biểu đồ 67 phiên">
+<line x1="0" y1="14" x2="260" y2="14" class="grid"/><line x1="0" y1="92" x2="260" y2="92" class="grid"/>
+<polygon points="0,92 0.0,80.2 3.9,76.0 7.9,61.5 11.8,70.1 15.8,49.9 19.7,45.6 23.6,32.3 27.6,32.8 31.5,29.5 35.5,34.7 39.4,46.4 43.3,41.4 47.3,38.0 51.2,65.4 55.2,81.1 59.1,83.8 63.0,90.3 67.0,74.9 70.9,42.7 74.8,60.3 78.8,68.4 82.7,51.5 86.7,59.0 90.6,46.1 94.5,55.9 98.5,59.7 102.4,33.6 106.4,34.8 110.3,29.2 114.2,29.2 118.2,41.3 122.1,38.2 126.1,25.1 130.0,35.7 133.9,35.7 137.9,39.7 141.8,27.5 145.8,22.2 149.7,14.8 153.6,18.5 157.6,19.6 161.5,14.0 165.5,18.4 169.4,22.1 173.3,40.3 177.3,40.8 181.2,22.4 185.2,54.3 189.1,50.7 193.0,51.3 197.0,75.8 200.9,92.0 204.8,70.9 208.8,61.8 212.7,49.4 216.7,44.1 220.6,40.6 224.5,40.9 228.5,40.7 232.4,38.0 236.4,40.3 240.3,51.1 244.2,47.0 248.2,49.3 252.1,46.1 256.1,46.9 260.0,33.0 260,92" class="area"/><polyline points="0.0,80.2 3.9,76.0 7.9,61.5 11.8,70.1 15.8,49.9 19.7,45.6 23.6,32.3 27.6,32.8 31.5,29.5 35.5,34.7 39.4,46.4 43.3,41.4 47.3,38.0 51.2,65.4 55.2,81.1 59.1,83.8 63.0,90.3 67.0,74.9 70.9,42.7 74.8,60.3 78.8,68.4 82.7,51.5 86.7,59.0 90.6,46.1 94.5,55.9 98.5,59.7 102.4,33.6 106.4,34.8 110.3,29.2 114.2,29.2 118.2,41.3 122.1,38.2 126.1,25.1 130.0,35.7 133.9,35.7 137.9,39.7 141.8,27.5 145.8,22.2 149.7,14.8 153.6,18.5 157.6,19.6 161.5,14.0 165.5,18.4 169.4,22.1 173.3,40.3 177.3,40.8 181.2,22.4 185.2,54.3 189.1,50.7 193.0,51.3 197.0,75.8 200.9,92.0 204.8,70.9 208.8,61.8 212.7,49.4 216.7,44.1 220.6,40.6 224.5,40.9 228.5,40.7 232.4,38.0 236.4,40.3 240.3,51.1 244.2,47.0 248.2,49.3 252.1,46.1 256.1,46.9 260.0,33.0" class="line"/>
+<circle cx="260.0" cy="33.0" r="3" class="dot"/>
+<text x="2" y="10" class="lbl">cao 19,55</text>
+<text x="2" y="106" class="lbl">thấp 18,77</text>
+<text x="258" y="106" class="lbl" text-anchor="end">28/08 → 28/11</text>
+</svg><p class="note">Biểu đồ: tỷ giá thị trường quốc tế (Yahoo Finance)</p>
+</div></div><details class="more"><summary>Xem thêm 7 biểu đồ (vàng, VN-Index, dầu, DXY…)</summary><div class="charts"><div class="chart-card">
+  <div class="chart-head"><b>Vàng SJC</b><span class="chart-chg">30 ngày: −3,82%</span></div>
+  <svg class="chart" viewBox="0 0 260 110" role="img" aria-label="Biểu đồ 35 phiên">
+<line x1="0" y1="14" x2="260" y2="14" class="grid"/><line x1="0" y1="92" x2="260" y2="92" class="grid"/>
+<polygon points="0,92 0.0,19.7 7.6,19.7 15.3,19.7 22.9,24.7 30.6,24.7 38.2,24.7 45.9,24.7 53.5,14.0 61.2,16.5 68.8,27.1 76.5,46.8 84.1,38.6 91.8,28.8 99.4,28.8 107.1,30.4 114.7,30.4 122.4,30.4 130.0,22.2 137.6,42.7 145.3,46.8 152.9,55.1 160.6,59.2 168.2,59.2 175.9,59.2 183.5,57.5 191.2,61.6 198.8,65.7 206.5,86.3 214.1,92.0 221.8,92.0 229.4,79.7 237.1,87.1 244.7,75.6 252.4,71.5 260.0,71.5 260,92" class="area"/><polyline points="0.0,19.7 7.6,19.7 15.3,19.7 22.9,24.7 30.6,24.7 38.2,24.7 45.9,24.7 53.5,14.0 61.2,16.5 68.8,27.1 76.5,46.8 84.1,38.6 91.8,28.8 99.4,28.8 107.1,30.4 114.7,30.4 122.4,30.4 130.0,22.2 137.6,42.7 145.3,46.8 152.9,55.1 160.6,59.2 168.2,59.2 175.9,59.2 183.5,57.5 191.2,61.6 198.8,65.7 206.5,86.3 214.1,92.0 221.8,92.0 229.4,79.7 237.1,87.1 244.7,75.6 252.4,71.5 260.0,71.5" class="line"/>
+<circle cx="260.0" cy="71.5" r="3" class="dot"/>
+<text x="2" y="10" class="lbl">cao 143,00</text>
+<text x="2" y="106" class="lbl">thấp 133,50</text>
+<text x="258" y="106" class="lbl" text-anchor="end">21/10 → 29/11</text>
+</svg>
+</div><div class="chart-card">
+  <div class="chart-head"><b>Vàng thế giới</b><span class="chart-chg">30 ngày: −9,00%</span></div>
+  <svg class="chart" viewBox="0 0 260 110" role="img" aria-label="Biểu đồ 65 phiên">
+<line x1="0" y1="14" x2="260" y2="14" class="grid"/><line x1="0" y1="92" x2="260" y2="92" class="grid"/>
+<polygon points="0,92 0.0,14.8 4.1,18.4 8.1,24.9 12.2,23.5 16.2,14.0 20.3,18.8 24.4,21.7 28.4,20.0 32.5,24.1 36.6,24.0 40.6,28.3 44.7,29.8 48.8,25.6 52.8,24.7 56.9,22.8 60.9,25.9 65.0,26.4 69.1,30.9 73.1,32.4 77.2,30.7 81.2,42.3 85.3,41.4 89.4,40.9 93.4,39.7 97.5,42.7 101.6,43.2 105.6,40.9 109.7,44.4 113.8,43.2 117.8,38.6 121.9,40.6 125.9,41.6 130.0,46.9 134.1,42.2 138.1,41.3 142.2,42.9 146.2,44.2 150.3,43.7 154.4,50.5 158.4,54.5 162.5,52.2 166.6,49.4 170.6,51.2 174.7,52.7 178.8,62.8 182.8,57.4 186.9,59.6 190.9,49.5 195.0,46.5 199.1,49.4 203.1,46.4 207.2,52.8 211.2,55.1 215.3,63.8 219.4,63.8 223.4,66.3 227.5,65.4 231.6,74.8 235.6,79.0 239.7,92.0 243.8,81.6 247.8,88.5 251.9,90.4 255.9,82.5 260.0,80.3 260,92" class="area"/><polyline points="0.0,14.8 4.1,18.4 8.1,24.9 12.2,23.5 16.2,14.0 20.3,18.8 24.4,21.7 28.4,20.0 32.5,24.1 36.6,24.0 40.6,28.3 44.7,29.8 48.8,25.6 52.8,24.7 56.9,22.8 60.9,25.9 65.0,26.4 69.1,30.9 73.1,32.4 77.2,30.7 81.2,42.3 85.3,41.4 89.4,40.9 93.4,39.7 97.5,42.7 101.6,43.2 105.6,40.9 109.7,44.4 113.8,43.2 117.8,38.6 121.9,40.6 125.9,41.6 130.0,46.9 134.1,42.2 138.1,41.3 142.2,42.9 146.2,44.2 150.3,43.7 154.4,50.5 158.4,54.5 162.5,52.2 166.6,49.4 170.6,51.2 174.7,52.7 178.8,62.8 182.8,57.4 186.9,59.6 190.9,49.5 195.0,46.5 199.1,49.4 203.1,46.4 207.2,52.8 211.2,55.1 215.3,63.8 219.4,63.8 223.4,66.3 227.5,65.4 231.6,74.8 235.6,79.0 239.7,92.0 243.8,81.6 247.8,88.5 251.9,90.4 255.9,82.5 260.0,80.3" class="line"/>
+<circle cx="260.0" cy="80.3" r="3" class="dot"/>
+<text x="2" y="10" class="lbl">cao 4.539,9</text>
+<text x="2" y="106" class="lbl">thấp 3.515,4</text>
+<text x="258" y="106" class="lbl" text-anchor="end">28/08 → 28/11</text>
+</svg>
+</div><div class="chart-card">
+  <div class="chart-head"><b>Chênh SJC – thế giới</b><span class="chart-chg">30 ngày: +35,85%</span></div>
+  <svg class="chart" viewBox="0 0 260 110" role="img" aria-label="Biểu đồ 35 phiên">
+<line x1="0" y1="14" x2="260" y2="14" class="grid"/><line x1="0" y1="92" x2="260" y2="92" class="grid"/>
+<polygon points="0,92 0.0,92.0 7.6,90.2 15.3,71.2 22.9,66.8 30.6,66.3 38.2,65.0 45.9,72.1 53.5,69.7 61.2,73.9 68.8,70.6 76.5,57.2 84.1,57.5 91.8,52.6 99.4,54.2 107.1,78.8 114.7,78.7 122.4,77.7 130.0,85.2 137.6,83.9 145.3,75.5 152.9,65.6 160.6,65.7 168.2,65.4 175.9,65.9 183.5,61.9 191.2,46.6 198.8,32.6 206.5,14.0 214.1,19.3 221.8,14.1 229.4,24.4 237.1,17.1 244.7,33.5 252.4,31.8 260.0,31.8 260,92" class="area"/><polyline points="0.0,92.0 7.6,90.2 15.3,71.2 22.9,66.8 30.6,66.3 38.2,65.0 45.9,72.1 53.5,69.7 61.2,73.9 68.8,70.6 76.5,57.2 84.1,57.5 91.8,52.6 99.4,54.2 107.1,78.8 114.7,78.7 122.4,77.7 130.0,85.2 137.6,83.9 145.3,75.5 152.9,65.6 160.6,65.7 168.2,65.4 175.9,65.9 183.5,61.9 191.2,46.6 198.8,32.6 206.5,14.0 214.1,19.3 221.8,14.1 229.4,24.4 237.1,17.1 244.7,33.5 252.4,31.8 260.0,31.8" class="line"/>
+<circle cx="260.0" cy="31.8" r="3" class="dot"/>
+<text x="2" y="10" class="lbl">cao 23,40</text>
+<text x="2" y="106" class="lbl">thấp 12,32</text>
+<text x="258" y="106" class="lbl" text-anchor="end">21/10 → 29/11</text>
+</svg>
+</div><div class="chart-card">
+  <div class="chart-head"><b>VN-Index</b><span class="chart-chg">30 ngày: −5,69%</span></div>
+  <svg class="chart" viewBox="0 0 260 110" role="img" aria-label="Biểu đồ 40 phiên">
+<line x1="0" y1="14" x2="260" y2="14" class="grid"/><line x1="0" y1="92" x2="260" y2="92" class="grid"/>
+<polygon points="0,92 0.0,60.7 6.7,35.6 13.3,22.2 20.0,14.0 26.7,14.0 33.3,14.0 40.0,20.4 46.7,21.5 53.3,18.6 60.0,26.5 66.7,33.8 73.3,33.8 80.0,33.8 86.7,53.9 93.3,62.9 100.0,32.2 106.7,46.1 113.3,43.7 120.0,43.7 126.7,47.1 133.3,37.1 140.0,32.1 146.7,36.4 153.3,44.0 160.0,37.8 166.7,37.8 173.3,36.7 180.0,43.1 186.7,51.1 193.3,66.7 200.0,76.1 206.7,65.9 213.3,65.9 220.0,75.6 226.7,60.8 233.3,59.4 240.0,82.3 246.7,92.0 253.3,87.1 260.0,87.1 260,92" class="area"/><polyline points="0.0,60.7 6.7,35.6 13.3,22.2 20.0,14.0 26.7,14.0 33.3,14.0 40.0,20.4 46.7,21.5 53.3,18.6 60.0,26.5 66.7,33.8 73.3,33.8 80.0,33.8 86.7,53.9 93.3,62.9 100.0,32.2 106.7,46.1 113.3,43.7 120.0,43.7 126.7,47.1 133.3,37.1 140.0,32.1 146.7,36.4 153.3,44.0 160.0,37.8 166.7,37.8 173.3,36.7 180.0,43.1 186.7,51.1 193.3,66.7 200.0,76.1 206.7,65.9 213.3,65.9 220.0,75.6 226.7,60.8 233.3,59.4 240.0,82.3 246.7,92.0 253.3,87.1 260.0,87.1" class="line"/>
+<circle cx="260.0" cy="87.1" r="3" class="dot"/>
+<text x="2" y="10" class="lbl">cao 1.774,15</text>
+<text x="2" y="106" class="lbl">thấp 1.645,82</text>
+<text x="258" y="106" class="lbl" text-anchor="end">21/10 → 29/11</text>
+</svg>
+</div><div class="chart-card">
+  <div class="chart-head"><b>Xăng RON 95</b><span class="chart-chg">30 ngày: −27,54%</span></div>
+  <svg class="chart" viewBox="0 0 260 110" role="img" aria-label="Biểu đồ 40 phiên">
+<line x1="0" y1="14" x2="260" y2="14" class="grid"/><line x1="0" y1="92" x2="260" y2="92" class="grid"/>
+<polygon points="0,92 0.0,14.0 6.7,14.0 13.3,14.0 20.0,14.0 26.7,14.0 33.3,14.0 40.0,14.0 46.7,14.0 53.3,14.0 60.0,14.0 66.7,14.0 73.3,14.0 80.0,14.0 86.7,14.0 93.3,61.0 100.0,61.0 106.7,76.4 113.3,76.4 120.0,76.4 126.7,76.4 133.3,76.4 140.0,76.4 146.7,76.4 153.3,84.3 160.0,84.3 166.7,84.3 173.3,84.3 180.0,84.3 186.7,84.3 193.3,84.3 200.0,91.5 206.7,91.5 213.3,91.5 220.0,91.5 226.7,91.5 233.3,91.5 240.0,91.5 246.7,92.0 253.3,92.0 260.0,92.0 260,92" class="area"/><polyline points="0.0,14.0 6.7,14.0 13.3,14.0 20.0,14.0 26.7,14.0 33.3,14.0 40.0,14.0 46.7,14.0 53.3,14.0 60.0,14.0 66.7,14.0 73.3,14.0 80.0,14.0 86.7,14.0 93.3,61.0 100.0,61.0 106.7,76.4 113.3,76.4 120.0,76.4 126.7,76.4 133.3,76.4 140.0,76.4 146.7,76.4 153.3,84.3 160.0,84.3 166.7,84.3 173.3,84.3 180.0,84.3 186.7,84.3 193.3,84.3 200.0,91.5 206.7,91.5 213.3,91.5 220.0,91.5 226.7,91.5 233.3,91.5 240.0,91.5 246.7,92.0 253.3,92.0 260.0,92.0" class="line"/>
+<circle cx="260.0" cy="92.0" r="3" class="dot"/>
+<text x="2" y="10" class="lbl">cao 29.050</text>
+<text x="2" y="106" class="lbl">thấp 21.050</text>
+<text x="258" y="106" class="lbl" text-anchor="end">21/10 → 29/11</text>
+</svg>
+</div><div class="chart-card">
+  <div class="chart-head"><b>Dầu Brent</b><span class="chart-chg">30 ngày: −20,93%</span></div>
+  <svg class="chart" viewBox="0 0 260 110" role="img" aria-label="Biểu đồ 65 phiên">
+<line x1="0" y1="14" x2="260" y2="14" class="grid"/><line x1="0" y1="92" x2="260" y2="92" class="grid"/>
+<polygon points="0,92 0.0,92.0 4.1,88.8 8.1,77.3 12.2,74.6 16.2,74.9 20.3,72.8 24.4,68.3 28.4,59.2 32.5,41.6 36.6,49.9 40.6,46.9 44.7,38.5 48.8,46.5 52.8,49.3 56.9,51.9 60.9,61.6 65.0,64.6 69.1,54.1 73.1,44.4 77.2,50.7 81.2,48.0 85.3,55.4 89.4,52.8 93.4,56.2 97.5,56.4 101.6,61.7 105.6,61.0 109.7,62.0 113.8,50.8 117.8,49.6 121.9,44.3 125.9,46.9 130.0,45.9 134.1,46.3 138.1,35.4 142.2,36.3 146.2,38.4 150.3,38.3 154.4,26.3 158.4,16.5 162.5,19.0 166.6,24.4 170.6,20.4 174.7,21.6 178.8,14.0 182.8,49.4 186.9,52.7 190.9,77.4 195.0,67.3 199.1,67.2 203.1,83.0 207.2,86.0 211.2,82.5 215.3,74.1 219.4,74.0 223.4,83.4 227.5,81.5 231.6,84.7 235.6,84.6 239.7,83.0 243.8,91.8 247.8,86.2 251.9,77.4 255.9,75.1 260.0,87.8 260,92" class="area"/><polyline points="0.0,92.0 4.1,88.8 8.1,77.3 12.2,74.6 16.2,74.9 20.3,72.8 24.4,68.3 28.4,59.2 32.5,41.6 36.6,49.9 40.6,46.9 44.7,38.5 48.8,46.5 52.8,49.3 56.9,51.9 60.9,61.6 65.0,64.6 69.1,54.1 73.1,44.4 77.2,50.7 81.2,48.0 85.3,55.4 89.4,52.8 93.4,56.2 97.5,56.4 101.6,61.7 105.6,61.0 109.7,62.0 113.8,50.8 117.8,49.6 121.9,44.3 125.9,46.9 130.0,45.9 134.1,46.3 138.1,35.4 142.2,36.3 146.2,38.4 150.3,38.3 154.4,26.3 158.4,16.5 162.5,19.0 166.6,24.4 170.6,20.4 174.7,21.6 178.8,14.0 182.8,49.4 186.9,52.7 190.9,77.4 195.0,67.3 199.1,67.2 203.1,83.0 207.2,86.0 211.2,82.5 215.3,74.1 219.4,74.0 223.4,83.4 227.5,81.5 231.6,84.7 235.6,84.6 239.7,83.0 243.8,91.8 247.8,86.2 251.9,77.4 255.9,75.1 260.0,87.8" class="line"/>
+<circle cx="260.0" cy="87.8" r="3" class="dot"/>
+<text x="2" y="10" class="lbl">cao 117,64</text>
+<text x="2" y="106" class="lbl">thấp 89,31</text>
+<text x="258" y="106" class="lbl" text-anchor="end">28/08 → 28/11</text>
+</svg>
+</div><div class="chart-card">
+  <div class="chart-head"><b>Chỉ số USD (DXY)</b><span class="chart-chg">30 ngày: +1,96%</span></div>
+  <svg class="chart" viewBox="0 0 260 110" role="img" aria-label="Biểu đồ 65 phiên">
+<line x1="0" y1="14" x2="260" y2="14" class="grid"/><line x1="0" y1="92" x2="260" y2="92" class="grid"/>
+<polygon points="0,92 0.0,78.9 4.1,82.7 8.1,79.4 12.2,80.9 16.2,88.8 20.3,86.5 24.4,91.0 28.4,92.0 32.5,87.5 36.6,87.1 40.6,82.3 44.7,79.6 48.8,70.4 52.8,71.6 56.9,71.6 60.9,68.7 65.0,66.3 69.1,59.3 73.1,56.6 77.2,61.1 81.2,57.8 85.3,55.5 89.4,54.3 93.4,45.2 97.5,47.6 101.6,44.2 105.6,49.0 109.7,43.2 113.8,44.6 117.8,43.7 121.9,38.5 125.9,44.1 130.0,38.9 134.1,46.6 138.1,48.9 142.2,46.9 146.2,50.4 150.3,49.7 154.4,52.1 158.4,49.3 162.5,47.2 166.6,42.1 170.6,43.9 174.7,46.0 178.8,48.3 182.8,50.1 186.9,48.4 190.9,53.5 195.0,52.9 199.1,42.4 203.1,51.5 207.2,43.4 211.2,33.8 215.3,30.2 219.4,26.8 223.4,24.8 227.5,25.7 231.6,20.5 235.6,19.9 239.7,21.2 243.8,14.0 247.8,21.2 251.9,23.1 255.9,18.4 260.0,18.0 260,92" class="area"/><polyline points="0.0,78.9 4.1,82.7 8.1,79.4 12.2,80.9 16.2,88.8 20.3,86.5 24.4,91.0 28.4,92.0 32.5,87.5 36.6,87.1 40.6,82.3 44.7,79.6 48.8,70.4 52.8,71.6 56.9,71.6 60.9,68.7 65.0,66.3 69.1,59.3 73.1,56.6 77.2,61.1 81.2,57.8 85.3,55.5 89.4,54.3 93.4,45.2 97.5,47.6 101.6,44.2 105.6,49.0 109.7,43.2 113.8,44.6 117.8,43.7 121.9,38.5 125.9,44.1 130.0,38.9 134.1,46.6 138.1,48.9 142.2,46.9 146.2,50.4 150.3,49.7 154.4,52.1 158.4,49.3 162.5,47.2 166.6,42.1 170.6,43.9 174.7,46.0 178.8,48.3 182.8,50.1 186.9,48.4 190.9,53.5 195.0,52.9 199.1,42.4 203.1,51.5 207.2,43.4 211.2,33.8 215.3,30.2 219.4,26.8 223.4,24.8 227.5,25.7 231.6,20.5 235.6,19.9 239.7,21.2 243.8,14.0 247.8,21.2 251.9,23.1 255.9,18.4 260.0,18.0" class="line"/>
+<circle cx="260.0" cy="18.0" r="3" class="dot"/>
+<text x="2" y="10" class="lbl">cao 104,32</text>
+<text x="2" y="106" class="lbl">thấp 98,77</text>
+<text x="258" y="106" class="lbl" text-anchor="end">28/08 → 28/11</text>
+</svg>
+</div></div></details></section>
+
+<section><h2>Đáng chú ý cho ngành ĐTDĐ</h2><div class="card watch"><ul class="news-list"><li class="news">
+  <a class="news-title" href="https://www.gsmarena.com/realme_17_ultra_specs_design-news-75684.php" target="_blank" rel="noopener">Thông số kỹ thuật và hình ảnh của Realme 17 Ultra</a>
+  <p class="news-sum">Gần đây, chúng ta đã nghe nói về chiếc Realme 17 Ultra, được cho là sẽ ra mắt với tư cách là chiếc điện thoại thông minh Ultra đầu tiên trong dòng sản phẩm đánh số của Realme. Theo rò rỉ, thiết bị này sẽ có mã model RMX5341, đi kèm RAM 12GB và dung lượng…</p>
+  <div class="tags"><span class="tag">realme</span><span class="tag">Smartphone</span></div>
+  <div class="news-meta">GSMArena · 10:09 29/11 · <span class="rel ">1 nguồn</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://www.gsmarena.com/the_iphone_air_2_wont_bring_the_upgrades_everyone_is_hoping_for-news-75685.php" target="_blank" rel="noopener">iPhone Air 2 sẽ không có những nâng cấp mà mọi người đang mong đợi</a>
+  <p class="news-sum">Theo một nguồn tin từ Hàn Quốc, Apple không có kế hoạch thực hiện những nâng cấp lớn cho chiếc iPhone Air 2 mà mọi người đang mong đợi. Những tin đồn trước đây cho rằng công ty đang có kế hoạch trang bị thêm một loa thứ hai và làm cho điện thoại thậm chí…</p>
+  <div class="tags"><span class="tag">Apple</span><span class="tag">Smartphone</span></div>
+  <div class="news-meta">GSMArena · 07:09 29/11 · <span class="rel warn">Tin đồn</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://vnexpress.net/apple-co-the-phat-trien-ipad-gap-gia-5-000-usd-5150090.html" target="_blank" rel="noopener">Apple có thể phát triển iPad gập giá 5.000 USD</a>
+  <p class="news-sum">Sau khi gia nhập thị trường smartphone gập với iPhone Duo, Apple được cho là đang nghiên cứu một mẫu iPad gập kích thước lớn mang mã Project J312.</p>
+  <div class="tags"><span class="tag">Apple</span><span class="tag">Smartphone</span></div>
+  <div class="news-meta">VnExpress Số Hóa · 07:00 29/11 · <span class="rel ">1 nguồn</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://www.gsmarena.com/deal_the_apple_airpods_pro_3_are_40_off_the_samsung_galaxy_buds4_pro_are_32_off-news-75674.php" target="_blank" rel="noopener">Ưu đãi: Apple AirPods Pro 3 giảm giá 40%, Samsung Galaxy Buds4 Pro giảm giá 32%</a>
+  <p class="news-sum">Apple AirPods Pro 3 là một bản nâng cấp đáng kể so với Pro 2 với hiệu suất ANC gấp đôi, âm trầm sâu hơn và thời lượng pin dài hơn. Samsung Galaxy Buds4 Pro đi kèm với hộp sạc được thiết kế lại, giúp việc cất giữ và lấy tai nghe ra dễ dàng hơn. Bản thân tai…</p>
+  <div class="tags"><span class="tag">Apple</span><span class="tag">Samsung</span></div>
+  <div class="news-meta">GSMArena · 22:09 28/11 · <span class="rel ">1 nguồn</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://tinhte.vn/thread/pgytech-ra-mat-retrova-4x-cho-iphone-tele-tuong-duong-400mm-grip-kieu-may-anh-gia-319-95-usd.4196756/" target="_blank" rel="noopener">PGYTECH ra mắt RetroVa 4X cho iPhone: tele tương đương 400mm, grip kiểu máy ảnh, giá 319.95 USD</a>
+  <p class="news-sum">PGYTECH vừa ra mắt phiên bản mới của bộ RetroVa cho iPhone 17 Pro/Pro Max và 18 Pro/Pro Max, tiêu điểm là ống tele 4X đưa máy lên tầm tương đương 400mm, đi kèm grip và case cho cảm giác cầm như...</p>
+  <div class="tags"><span class="tag">Apple</span></div>
+  <div class="news-meta">Tinhte.vn · 03:57 29/11 · <span class="rel ">1 nguồn</span></div>
+</li></ul><details class="more"><summary>Xem thêm 3 tin</summary><ul class="news-list"><li class="news">
+  <a class="news-title" href="https://www.gsmarena.com/report_apple_to_offer_the_iphone_20_pro_in_a_special_ceramic_version-news-75686.php" target="_blank" rel="noopener">Tin đồn: Apple sẽ ra mắt iPhone 20 Pro phiên bản gốm đặc biệt</a>
+  <p class="news-sum">Theo một người rò rỉ thông tin trên Weibo, Apple đang chuẩn bị dốc toàn lực cho chiếc iPhone 20 Pro mới. Theo báo cáo, nhà sản xuất sẽ một lần nữa trì hoãn việc ra mắt phiên bản tiêu chuẩn, có khả năng sẽ dời thời điểm ra mắt sang năm 2028, để có thể dồn…</p>
+  <div class="tags"><span class="tag">Apple</span></div>
+  <div class="news-meta">GSMArena · 01:09 29/11 · <span class="rel warn">Tin đồn</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://tinhte.vn/thread/chung-ta-can-biet-ve-tai-nghe-open-ear-mot-kieu-co-the-deo-ca-ngay.4196555/" target="_blank" rel="noopener">Chúng ta cần biết về tai nghe open ear, một kiểu có thể đeo cả ngày</a>
+  <p class="news-sum">Mình để ý một chuyện: vài năm trước, tai nghe open-ear còn là món đồ lạ, chỉ dân chạy bộ mới dùng, còn bây giờ thì Bose, Anker, Huawei, Samsung đều có tai nghe kẹp vành tai của riêng mình. Nó...</p>
+  <div class="tags"><span class="tag">Samsung</span></div>
+  <div class="news-meta">Tinhte.vn · 10:24 29/11 · <span class="rel ">1 nguồn</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://tinhte.vn/thread/minh-nghi-kinh-thong-minh-kieu-meta-rayban-can-duoc-quan-tam-nhieu-hon.4196537/" target="_blank" rel="noopener">Mình nghĩ kính thông minh kiểu Meta Rayban cần được quan tâm nhiều hơn</a>
+  <p class="news-sum">Mình để ý một chuyện lạ: điện thoại gập, kính VR, đồng hồ thông minh, tai nghe, cái nào ra mắt cũng ồn ào cả tháng. Còn kính thông minh thì cứ lặng lẽ bán, lặng lẽ đeo, rồi lặng lẽ trở thành món...</p>
+  <div class="tags"><span class="tag">Smartphone</span></div>
+  <div class="news-meta">Tinhte.vn · 22:51 28/11 · <span class="rel ">1 nguồn</span></div>
+</li></ul></details></div></section>
+
+<section><h2>Tin các hãng tại Việt Nam · 3 ngày</h2><div class="card"><ul class="news-list"><li class="news">
+  <a class="news-title" href="https://news.google.com/rss/articles/CBMirgFBVV95cUxPb2JiQ0N2VXV1RXhkZVNBVm9kNFp6dElLVWMxM2NlTl81SHFEeDRMQW9RRGY5MXJuUmNwbjkwV0pjOTRlMFJtamVTVlJsV3dfZUpDRjI0ZUFobEt5MDNwSUxVOHRzNTl4QzBRUDMyNzFRZ2lJd25fRExVclhuVVVyV2JJM0NVUHh1ZzRwSElERTJUUzN0SHRMOXg3dm5yS0hLYUJSY1N0SUhEV3FhZmc?oc=5" target="_blank" rel="noopener">Điện thoại Samsung giảm giá nhưng không &quot;mất giá&quot;: Công bố cập nhật đến 7 năm</a>
+  
+  <div class="tags"><span class="tag">Samsung</span></div>
+  <div class="news-meta">Baolangson.vn · 05:33 29/11 · <span class="rel ">1 nguồn</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWXcxLVA5cm9raEZRV3BWdVlSZk5MN0E2cjBzN1MxMmJKbHBsa19oNXJkY1BuZHcydE1VcGdyQnhrMkgtNkJEaHl5bHdETmQtNU1lRDdJR2V5ZzZzbGx4SkMtb21tOEpGdGw5WU1maFp3b2FRbFJJTHhQM05wVzRIOUZGaFMwWWNzUlcya25meUVXelBHTzgxSFhDY215bDZtOGZSSElENWZ5S2dSRndzTTJtTXJpTnBKZm1mc2VubklRdWVLZlB4dUFMU0JTU2czLVdV?oc=5" target="_blank" rel="noopener">Người dùng điện thoại Samsung khóc ròng vì pin mất 6% dung lượng sau một tháng</a>
+  
+  <div class="tags"><span class="tag">Samsung</span></div>
+  <div class="news-meta">Tin tức 24h · 18:00 28/11 · <span class="rel ">1 nguồn</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://news.google.com/rss/articles/CBMiigFBVV95cUxPWm5XUFVXVFEzdjJmaHJNS1gxZUhORXVMVHdhZWxoZ0duWGVZZEJiYzFxdmFlT3lObE9panBuSmNLNU1OR0tKaS1aVWZ1X252V2hTODBuRDZuaWR0Y0thZEdtSmdNRlVlYkkzazdMQWh3UkRrUllVNzI2UExtUXNZdU1WX3VYelI0WEE?oc=5" target="_blank" rel="noopener">Khi nào có thể đặt hàng iPhone Duo tại Việt Nam?</a>
+  
+  <div class="tags"><span class="tag">Apple</span></div>
+  <div class="news-meta">Baolangson.vn · 10:00 28/11 · <span class="rel ">1 nguồn</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSHAtY1dORXoxV29GSWhCUUFJQlBjMGV3YnhxT0xPUlFmSl9LZGVCU1FVMjl0YWp6Z2pveWZua1JrbEh3enZSTkRpOTk2MjRpaXQtdE5qRjZtZ3ZvS0JzZnlDN1lUYTBCb2JENi1TODgwaFlXaW5Vano5UUVJSHU2WWc4bVVDcHBrWHdMUlU4Z2MxUF9NeVVUN3MwcThXWFllUzdiRUlZbXc5QnVnWHE3LW5HTW1rVHduaG5LTDFtc1NJRXRuaVE4c1p1STdaOVJuZzkyeVVqVmR0b204VFRxZDlRdndKQ0FVUzNOWFhjMzIzZw?oc=5" target="_blank" rel="noopener">Vietcombank, VietinBank, BIDV, Agribank đồng loạt cảnh báo: iPhone chưa làm điều này có thể bị lấy sạch tiền trong tài khoản</a>
+  
+  <div class="tags"><span class="tag">Apple</span></div>
+  <div class="news-meta">CafeF · 09:55 29/11 · <span class="rel ">1 nguồn</span></div>
+</li></ul><details class="more"><summary>Xem thêm 10 tin</summary><ul class="news-list"><li class="news">
+  <a class="news-title" href="https://news.google.com/rss/articles/CBMilwFBVV95cUxPeHRtV2hFQ19rbVdZNmhBYUVTcW50ejhLRER0MU5yR2JNR2ZfUGY3WkM2Rm1vZ3ZhcHp4amdVQXVvRjdTeGdVMHJNMkU5LS15bS1ObmJpRTR0eW5qVTZOWDhsQ3hjMi13bm44SnRYTFFodGpMQ1Q2cURCbUE5MTJxRHFSZDZFZnBLMWstWjBDZEZjQ2VkY0Mw?oc=5" target="_blank" rel="noopener">Cập nhật các mẫu điện thoại Android mới, bán chạy hiện nay</a>
+  
+  <div class="tags"><span class="tag">OPPO</span></div>
+  <div class="news-meta">Baolangson.vn · 19:35 28/11 · <span class="rel ">1 nguồn</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://news.google.com/rss/articles/CBMirAFBVV95cUxQTE0wd3BoSG1DUDdhQWRIQjJvSlFkVmZMLUlXQXVMUXQwR3VGTXJtejRjVzF5Zm5sWmlkbk9McVo4cDFtNjBteVF4TlQ0dmtUTXZSbVc3ZmMtNUhXYXJOT093TFhhYWxDRnpEM2V1SHJ3RVdWdDN0dFlNc3U1MTNNZl9meHhOZFp2NXF4Z3ZyTjNrR1ZJbDhCZlh0eDhzZ1RCa3hYZWE0WExOWUpI?oc=5" target="_blank" rel="noopener">Công an xã Vĩnh Hậu trao trả điện thoại bị đánh rơi cho người dân .CÔNG AN BẠC LIÊU</a>
+  
+  <div class="tags"><span class="tag">OPPO</span></div>
+  <div class="news-meta">CÔNG AN TỈNH CÀ MAU · 09:43 28/11 · <span class="rel ">1 nguồn</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://news.google.com/rss/articles/CBMixAFBVV95cUxNcHJNaklpRTJNcXBkWjRyLUp6d2lmMm5tQXNhUkZ6U2hzdlNxU1R4T3dHb3BQNWdzRHhMTXR5bHJVN0dhZWp5YWhkVGMxZFdMOHNpRURCbGR4YUVxd3NCZGw4X3ZhSXU4TUlvWEtGRTloQ1MzZVJjRm5KSGtZaW85TEdiMzFEWTc5Y0FoXzVKeUR3UVUxME9uMFd4Y1VsUTVES3Jnalo0MlBQYklTMkNmbGxfWWk2bG41dVd2TzIzalhpdXRh?oc=5" target="_blank" rel="noopener">Xiaomi hay Samsung: Hai smartphone đáng cân nhắc làm quà Giáng sinh</a>
+  
+  <div class="tags"><span class="tag">Xiaomi</span></div>
+  <div class="news-meta">Tin tức 24h · 10:00 29/11 · <span class="rel ">1 nguồn</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxNamJ4YUpuRUZXbWdzZFExcnFOdUhvRWZjaE9yelpJamNUQnFORnFMV2VBWWVxTUpyNzdtOTRXNUpfVkpvSWdpRmZjVmFWYmItN0d5bk1PWXRHVFNBWTNDaGhLaHNWNGg0OVRaQnZaOUdOOFRvZU5QT0tKd051ZnZPeVUyQ3VsUDFQMEhmbFVsaV9IVmlkWkxzS2tnc29zdWRTbk9INUpHZUdGUGs?oc=5" target="_blank" rel="noopener">Xiaomi ra mắt TV Redmi 55 inch giá chỉ 6 triệu, màn hình 4K tới 165Hz</a>
+  
+  <div class="tags"><span class="tag">Xiaomi</span></div>
+  <div class="news-meta">GenK.vn · 09:25 29/11 · <span class="rel ">1 nguồn</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdFRTWENJXzNJUm5HZXdkMXpQQVJwMkh6b3prajdrVVJidkpfNDZmSlYxV0l5YkhXenVybHhFLUY2a2xsWjRPeVlBcFgycnRycmFhTmhSZkJNLWgyNDM5Nkc3WHREMkdVbWlscXFxRWZxUDJ6SVY4QXVwYjVLUDIwWXA1eUFEVmdGbTZ4dmRhdWpvM2VJblZqeXF5UmtEWHg4Q2hTMlhzYlBtZ0Etbk1pczhxSWtPU19MMzZ3YjdYRjZTMmxKMTl4SWxlaHJLOFQ1MGhUZWI2R0VNNjliMU9SN2NvREI0akU?oc=5" target="_blank" rel="noopener">Điện thoại vivo X500 E chính thức ra mắt với viên pin khủng 7.200 mAh cùng camera tiềm vọng 50 MP trong một thân máy siêu mỏng</a>
+  
+  <div class="tags"><span class="tag">vivo</span></div>
+  <div class="news-meta">NgheNhinVietNam · 07:00 29/11 · <span class="rel ">1 nguồn</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nVDhOZEZFYjQ0Vm5sbGFfa1dXOTVYZkFISVphQndCbEVWTElNbnVfNDJOZnA4QlhOY3c2WU40RmtvSXR0V2M5bHAxell3RVBhT0h6Y0Ffbl9iQmZNMlVZSQ?oc=5" target="_blank" rel="noopener">vivo X500 E ra mắt: Pin 7,200 mAh, chip Snapdragon 7 Gen 4 và camera 50MP</a>
+  
+  <div class="tags"><span class="tag">vivo</span></div>
+  <div class="news-meta">CellphoneS · 20:29 28/11 · <span class="rel ">1 nguồn</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://news.google.com/rss/articles/CBMisgFBVV95cUxNVTBTS1VNN3ZMaS1PRG5Rc3gxZDBlUUdWSXVUOWVyY0k4UWtoWWlmVmJXLW1NLV9WVmtna3ZvVktCUzVhcUpsc0JGN055SGU3ajR6MWltZGRPRzJLR2lMQTQ1anp4VTFxREtqY0FOMWRodlNXSjRBZmMzLV9zTGh5RW1mczdLTTEwajFabnFRMXVOTlJQSU5TTnFIZE0yQUswVVI0eVN6MjlDbmtESXpoTkVR?oc=5" target="_blank" rel="noopener">Tin nóng công nghệ 29/11: Realme 17 Ultra có thể được trang bị quạt tản nhiệt</a>
+  
+  <div class="tags"><span class="tag">realme</span></div>
+  <div class="news-meta">VIETTIMES · 09:53 29/11 · <span class="rel ">1 nguồn</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxQczFXZEFmb2FNaEc1UjJ3cjNha3pSYzY4R3lBR1QwVGJGQmZ2emZncXZLMndVd2FDaUFiU010UTdCdm0wNXdzblgzaXRocVhVUXJHdXRnLWxzb3I5SGgwQ3dfWjdTOV85eTdUSUhJNHN4ZHMyTUlFRU9fVkU4U3Z6MWdhMWZQMWJsT3RDSFFZdTZNWVEtZWQ2X1dpR2g1TFFpMlQzQ1BZR0ZTZEI3MmlKTENfaFZGMmVG?oc=5" target="_blank" rel="noopener">realme 17 Pro lộ ảnh thực tế: mặt lưng nhám, cụm camera vuông và tin đồn pin 10.000mAh</a>
+  
+  <div class="tags"><span class="tag">realme</span></div>
+  <div class="news-meta">Báo Lâm Đồng · 14:08 26/11 · <span class="rel warn">Tin đồn</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOY3dNTDlseWpkNWo0VlIxS1VVSU81b18wQ2JGSVFmMy1lSnl0VGpMUDlQd0M4V2xycUJCTzlNSGJaZF81VWVyaFpRcGFHeG5SQVIxM3FlaGs0ZC03eUliVTE5TUVvakQzQ0d5TkRtbTV0Umd4aC1KdnZEck9yOVVBQk0xTTk?oc=5" target="_blank" rel="noopener">Honor gây sốc với điện thoại 3 camera 200MP?</a>
+  
+  <div class="tags"><span class="tag">Honor</span></div>
+  <div class="news-meta">Báo VietNamNet · 07:51 27/11 · <span class="rel ">1 nguồn</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://news.google.com/rss/articles/CBMivgFBVV95cUxQSzV4TnJEYThybDJOUkxfRHJ2YWpEVERab0p1Ykgtd0xGeGVjdFVoT3ZNTG45R1BDSmpMTnVoZmxKa1BManVaY2syUGI0dk9PRnVWS3NReE9qRzRxLXVhc0NPM1NsZUY3N2ZyaklkZnN5eXpJTklEeGZfMTV1VzctNWtWN1EyX19WTEh4ak8waHAyLUhoeWVpMlRHU2J1OGlqOWhLVjdxdkpiWm1PT3ZEajlkWW4wLWNoUTBiMVFB?oc=5" target="_blank" rel="noopener">Honor Magic9 Lite+ ra mắt với pin 9.530mAh cực lớn, camera 108MP</a>
+  
+  <div class="tags"><span class="tag">Honor</span></div>
+  <div class="news-meta">Tin tức 24h · 08:00 27/11 · <span class="rel ">1 nguồn</span></div>
+</li></ul></details></div></section><section><h2>Chuỗi cung ứng & linh kiện · 7 ngày</h2><div class="card"><ul class="news-list"><li class="news">
+  <a class="news-title" href="https://news.google.com/rss/articles/CBMicEFVX3lxTE1tZVpaelZWSGxZX1JYM1llUzdKemowZVpWa0V6NTUwTUF6ZjdicVBMQjUyUEtqMDNvMWNQQ2VlMmNqVE5EM1NHNFpnZzlLTDBERDJpUU14TlNzVW02RHdtUFNOYVZuQ18xZzNaWTgyUGg?oc=5" target="_blank" rel="noopener">TrendForce cho biết khả năng dự báo nhu cầu hạn chế và sự thận trọng ngày càng tăng trong chuỗi cung ứng làm gia tăng rủi ro giảm giá hợp đồng DRAM vào năm 2028</a>
+  
+  <div class="tags"><span class="tag">Bộ nhớ DRAM/NAND</span></div>
+  <div class="news-meta">TrendForce · 14:48 27/11 · <span class="rel ">1 nguồn</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://news.google.com/rss/articles/CBMi_wFBVV95cUxOMlF4RHBRMmdFYXBBU0xjaDBPcGNrVXZ0SXNxN2o5ZFNjR2hvYklnQzRQRV9iSE15aHFaNWNUN2lQZHFncUtuZjIyWFBEeHRIRUZiaG5Dak1ZRFJmNXVneGNtaHlENGpUWnZINnVZb1U5OExkSGFUYk9lWkhmZElJSmVOY1BFMjl5LTh0X2NrdHdZYVJvbG00N2c3VUxDSm42RGZSc3pJUUNwRGtqVHFRMk1wamd4eU5rdko2VEl2RVlSaENJQ3VqeWhIRTI0VlIxY0VocVFOeDlWa3RTUmJpSWlOZzhTVjIxM3NxeHBkTTIzSkZMdWdJNWhCT3o4U1U?oc=5" target="_blank" rel="noopener">Giá bộ nhớ NAND cuối cùng có thể sẽ giảm, đây là tin vui đầu tiên cho những người quan tâm đến linh kiện sau một thời gian dài — nhưng giá bộ nhớ DRAM vẫn chưa có dấu hiệu thay đổi cho đến nay</a>
+  
+  <div class="tags"><span class="tag">Bộ nhớ DRAM/NAND</span></div>
+  <div class="news-meta">TechRadar · 06:15 25/11 · <span class="rel ">1 nguồn</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://news.google.com/rss/articles/CBMijAFBVV95cUxNVGVpb3FBc0VZTENoUGI2WUFzcl9zdlpvUVVHZll4WXRWRjRFbmRCLTlTam1YUVNnbVUyQzlLRkJidF9mYmJJZEJyX2pseHNrUm1JYjFET2JUbG9JVF95N3VvenllOVpOQnFXOGRjOEY4SFprT3R2VG9kT1ZnRlFaVFlDdVBmaWw1TVBzSw?oc=5" target="_blank" rel="noopener">Vẫn còn hy vọng! Giá RAM DDR4 giảm và dự báo giá DDR5 cũng giảm, do chính sách về trung tâm dữ liệu của Hoa Kỳ gây ra sự không chắc chắn</a>
+  
+  <div class="tags"><span class="tag">Bộ nhớ DRAM/NAND</span></div>
+  <div class="news-meta">Club386 · 17:26 25/11 · <span class="rel ">1 nguồn</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://news.google.com/rss/articles/CBMizgFBVV95cUxPOEU0UkhURDdOSFRESUF3ZFFJR1AyeFJSUVJWdVFfMjNiTEJtM1ZWc0lHNkNQUE9NRDhRc3BSOV94bW9MSkRRYWgtUlhTWW91cmVpN0JDOGdDVjc3QW16azc2d05EMGRuelV5YUlTYUZMbldEOXhXODBDT0VrS3MzUU1RcTZNeV84ZlRwcU9YSXJZVVRmcVp3T3lGcnBtSk9xUFMtRmprSENKVGRyZ21FdUJ2TDgyS0lYM1NRR3N1NnQ5dlA1THZYekE0TE9fUQ?oc=5" target="_blank" rel="noopener">Smartphone shipments face another bleak year before modest 2028 comeback</a>
+  
+  <div class="tags"><span class="tag">Thị trường smartphone</span></div>
+  <div class="news-meta">The Register · 22:33 27/11 · <span class="rel warn">Tin đồn</span></div>
+</li></ul><details class="more"><summary>Xem thêm 5 tin</summary><ul class="news-list"><li class="news">
+  <a class="news-title" href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPblhHcExyQnFWZzgtWWt4Qmx2SlpUZnRkNV9mUHplUjF6Wmo5ejBzQ19aUmZKODZKdU5GQjh5QXJ4bUk3RUlsOG5tNnlIUUVSVFI2Z29STGtRVWpDZUJpQnJBeldBalBwNGtFSWdxRWxmRXZuTUlpRWVXTEVTVEd6VDBqdFg?oc=5" target="_blank" rel="noopener">Thị phần doanh số điện thoại thông minh toàn cầu theo hệ điều hành</a>
+  
+  <div class="tags"><span class="tag">Thị trường smartphone</span></div>
+  <div class="news-meta">Counterpoint Research · 15:00 25/11 · <span class="rel ">1 nguồn</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zRFlEUjYtc25VcjRmb3BYbUxkdW43dXhaUFgtcldzZEEyOHFlR205Zmo5dk4wbklHODBicTNEUi10VlEyQUtKZnNGVQ?oc=5" target="_blank" rel="noopener">Omdia: Sản lượng điện thoại thông minh xuất xưởng tại châu Phi giảm 40% trong quý 3 năm 2026, dự kiến sẽ giảm thêm 25% vào năm 2027</a>
+  
+  <div class="tags"><span class="tag">Thị trường smartphone</span></div>
+  <div class="news-meta">AFP.com · 13:06 23/11 · <span class="rel ">1 nguồn</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://news.google.com/rss/articles/CBMixgJBVV95cUxOdGtOVnNvTVh4Z2R4dkZnUVlXTThveFFlT0dxVjFuQnB1Rjd1X3RzRDJtRDd2SEF1WkR0ZDBWQi1fT3A3anBLUmJwbVBSSUd1UFY3ZXdOZllwTURpTzVxTjYwM1dlYm1CcE5pMFhGeTJ4b0VLNTRTeG1EaHRwQ3hCX3hHTGFhME0wX2ozZTM5bmNHcXBucVdfVG1QQmVDS3VVRWtwQkkybTFiSWtUNTZmZGF4SWh0SjlzdEVqWHlNS2cyM3hrVmZoNDRKdEF0aGhtZVpOcURQTE8wTWdRbkg3UGd0UmtDbERwTmNtb1NDWnh3YjhvQ3JUVWdHVk15QjZKamRIMUhNMmpGeEFfbElCRUZhTmdsZWkxdy1Lc2NtSldKeXc5eVVFYjA0X2liR20xMVo0RWV4ZERtd1h6M194ZjZCZVR0QQ?oc=5" target="_blank" rel="noopener">Theo báo cáo, TSMC tạm dừng các lô hàng giao cho các nhà thiết kế Trung Quốc sau khi các quy tắc xuất khẩu của Hoa Kỳ gắn cờ các nút công nghệ 16nm và 14nm đã có từ một thập kỷ trước — các biện pháp kiểm soát mới của BIS đe dọa các loại chip dùng cho điện thoại thông minh, TV và ô tô</a>
+  
+  <div class="tags"><span class="tag">Chip di động</span></div>
+  <div class="news-meta">Tom&#x27;s Hardware · 20:30 22/11 · <span class="rel ">1 nguồn</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://news.google.com/rss/articles/CBMijgFBVV95cUxQYjFERGdLY0xwaVdRX0NkTm94ZGZLY2FvNmdGN0UxWnc3NnUyd0ppSndDSjFUZ3BoeEZHODc0NWthak1sLTBZb3hIbkpRRDlPQkhZRXBlZG5VZUJHVzQ1c0lxV0ZjcVcxLVVCdGJKT1RXdXpDdTB0dDlsdXJjNjhtVDFiWTNEVFRNNU1VOXhB?oc=5" target="_blank" rel="noopener">TSMC: Ông trùm AI đang giao dịch với mức giá hời (NYSE:TSM)</a>
+  
+  <div class="tags"><span class="tag">Chip di động</span></div>
+  <div class="news-meta">Seeking Alpha · 16:10 25/11 · <span class="rel ">1 nguồn</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://news.google.com/rss/articles/CBMikgFBVV95cUxQbXhOQzdET2JRZlYyemk1N3RidDFfY1NMMnhTNVJrdVhqNXlrQmtrOFBZX2lKRHB3eHU3VkcyS1JKbUJ0cEVSOVRNLWJmaTBfNjhVeUM4VHhlLWk0c3BDeXMzNWZSZHQ2T0RsQl9HZm1iOENhUWhwVmp6R1ZQT3JHQW1rdm9USjZobDYwWXNBVVRXQQ?oc=5" target="_blank" rel="noopener">Cổ phiếu Qualcomm tăng 9,8% khi cổ phiếu ngành chip tăng giá nhờ tin tức về Nvidia vào thứ Hai</a>
+  
+  <div class="tags"><span class="tag">Chip di động</span></div>
+  <div class="news-meta">Yahoo Finance · 00:04 24/11 · <span class="rel ">1 nguồn</span></div>
+</li></ul></details></div></section>
+
+<section><h2>Khuyến mãi các chuỗi bán lẻ · 30 ngày</h2><div class="card"><ul class="news-list"><li class="news">
+  <div class="tags"><span class="tag">Thế Giới Di Động</span></div>
+  <a class="news-title" href="https://news.google.com/rss/articles/CBMimAFBVV95cUxNMTZLbnozamxRMGVvdVNDZ2ZUY3pkNzRucjlwNEVnQmRzZnN2c1Y0U1FMUWJzMFU5bEVCN3FtMzJyQmNnSk9NQmFJdTRoWThocnNXaU5tSGMzdnkzZFdSRC0zTkVjQmxFWGc2SEVJNkh1eElpWE5vZDZEdGhfLUJ6RDFndmc0Vzk1dnhqWS1QTzVTTmV1c1VTRA?oc=5" target="_blank" rel="noopener">iPhone 18 Pro Max giảm giá sâu nhất từ trước đến nay - Kenh14.vn</a>
+  <div class="news-meta">Đăng 11:52 27/11</div>
+</li><li class="news">
+  <div class="tags"><span class="tag">Thế Giới Di Động</span></div>
+  <a class="news-title" href="https://news.google.com/rss/articles/CBMipgFBVV95cUxNZmQ0bWJZemVwVktmMWZRM3o3Z2RzRDFVdjNrUmNnb0puUVJ4STRGTGJxZExMUGVKZ052TzFMT01qb2o0MWNlTUhjVWhHc0c4TlJVWFhLWmZySUlrUFlHb2hVamxRN2E3QkRfRXRSWU9VV213X3plYlFfeURGTER5eUxObVNQeXVWcm40N2t4YXlmN0toZjMzYVBSbW9Gbi14TmdpWnNR?oc=5" target="_blank" rel="noopener">Thế Giới Di Động tung loạt ưu đãi công nghệ cho sinh viên - Laodong.vn</a>
+  <div class="news-meta">Đăng 15:00 15/11</div>
+</li><li class="news">
+  <div class="tags"><span class="tag">Thế Giới Di Động</span></div>
+  <a class="news-title" href="https://news.google.com/rss/articles/CBMipgFBVV95cUxPc1BkMTVhYW9sT3NJSWJqbnkxT291eUdWam9WLW9iZVFlbTVtSmk3U0gyU21WYklVYVU1VUk0bndIMkFMQldCdUIya1VPQmJ4a1lCT05sVVJDSG5NZld1ZjR2LXdfWTlubGprc1QwakdnUXZvVzhtVUVfcmQxQ3Vkd1VORGtvUFZUTG1aLXZLUkViZnBNOG9RcVhFd01FMDNMaDQtRVJB?oc=5" target="_blank" rel="noopener">Black Friday Ngày Đen Bật Đèn tại TGDĐ và ĐMX: 4 ngày sale không ngủ, săn voucher - Thế Giới Di Động</a>
+  <div class="news-meta">Đăng 16:20 18/11</div>
+</li><li class="news">
+  <div class="tags"><span class="tag">FPT Shop</span><span class="tag deal">Giảm đến 50%</span></div>
+  <a class="news-title" href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY2RMOUhvTUctZ09zbncxNFRCUm1QbGdFODVOekswSzVFZE8ydC1rQW9vYnJGdDc5UlFTV29CeXl0Tm9KTFVlVm15bmd5SlRTUGUzT2l3SzMzS0JtOWNCaHI0UUtfZnFheDlneHhJUzZseUVLdkxlQjFQazQ0cm1tendSd2NYOHR4SVJtQm9hTmpBNzF3ak0wVVFFOF9vZy02cU14SlMyYnp3aFVwejNaUkFMM3F5WGM4QUVR?oc=5" target="_blank" rel="noopener">FPT Shop tung ưu đãi dịp Black Friday, giảm đến 50% cho nhiều sản phẩm công nghệ - Kenh14.vn</a>
+  <div class="news-meta">Đăng 12:00 27/11</div>
+</li><li class="news">
+  <div class="tags"><span class="tag">FPT Shop</span></div>
+  <a class="news-title" href="https://news.google.com/rss/articles/CBMikgFBVV95cUxQbVprU21qR3FFQnhTekRiS3VnQ05Zd2MyUVB4V19HTzZsV0FyRVRzMmVOaG93Z2NIOUVNSzNZQU9aMnc3V3RSbkpkZFRjXzREQUtseDcyOW93X2RXc3U4LUJGOEhaN3VrcGVQcVhfZmx6d09MX0Jtam5SUjJ0Z3dnOUJXUDZPT2dLZUxJWU92UVpUdw?oc=5" target="_blank" rel="noopener">Chào mùa tựu trường, nhận ưu đãi đến 10% tại FPT Shop - FPT Shop</a>
+  <div class="news-meta">Đăng 14:00 31/10</div>
+</li><li class="news">
+  <div class="tags"><span class="tag">CellphoneS</span></div>
+  <a class="news-title" href="https://news.google.com/rss/articles/CBMikwFBVV95cUxPeTJubTB0b21QYk45SDFiaHdCN0J1RmR4QUtUNldIaEdqUnY2VWV4UjA4VXRvUERDbGVJei1ndV9BNEh0NkllOTNqQ01KS2JSRUU2VHFFdXdYQUFUbU5DTnVNb3h1Mi11eUdqMUpLY092SmJ1QjNQcFU3VWk1bUc3QVoxemNYRkJkc2thZnFFYmdjOWM?oc=5" target="_blank" rel="noopener">CellphoneS triển khai chương trình ưu đãi lớn nhất năm - VnExpress</a>
+  <div class="news-meta">Đăng 09:00 27/11</div>
+</li><li class="news">
+  <div class="tags"><span class="tag">CellphoneS</span></div>
+  <a class="news-title" href="https://news.google.com/rss/articles/CBMinAFBVV95cUxOSVJRWU42VDB0TEI0cEZqa05FbnROM3I1RGNwU0hselpDTU9WUzBybmpmU0RVZ1pJek5xZVhqemJvWTFlaWZ6cmZTX1ZFaDdCU1J0YWlaQnJmR2FLTXFZY3dKcmg4aWZtaGtobkxXUXEyUzBvMzgxeW9oc3QxTXdHYU1mclp4UndPMm1MS0t5dGhCZTNobkpWZ3p6b0I?oc=5" target="_blank" rel="noopener">Bảng giá iPhone 11 cũ năm 2026 tại CellphoneS, chi tiết ưu đãi - Baolangson.vn</a>
+  <div class="news-meta">Đăng 21:16 24/11</div>
+</li><li class="news">
+  <div class="tags"><span class="tag">CellphoneS</span></div>
+  <a class="news-title" href="https://news.google.com/rss/articles/CBMivAFBVV95cUxNR1hIdEI4cmpMN0Q2UEFMYW1EaW4wbk0zaUJJUEF0eU9Dd2IxWWlIbU1iVzZKZXh6Y3pCelN6S2UyTWlHS1pEdFVlYzNwdUpqbUx2LWpuMUZsSVVXelJKT3JHd05qeElZX3hqNHY3ZWljMU9NMmhqVlprRXpRa1dLU2k5YkVndC03ZE5sX0U2NUVCY2JNWmxVRWVOMW8yU2pGZ2xJZEJfaXNwUXNZNjlKTnIxZ2J5Vjc5UFZDMQ?oc=5" target="_blank" rel="noopener">iPhone cũ giảm giá dịp Black Friday, có mẫu chưa đến 9 triệu đồng - Hangthat.vn</a>
+  <div class="news-meta">Đăng 06:40 28/11</div>
+</li><li class="news">
+  <div class="tags"><span class="tag">Di Động Việt</span></div>
+  <a class="news-title" href="https://news.google.com/rss/articles/CBMinAFBVV95cUxObjExMmRrQzA4OXh3SUhCYzVqOUNkSzZtaTJ0ODJaLTRNT1pTZFU3dlZZX2xFMjgxSXNERTNvenJTc3oteGxDNFdqSFhVdV8zcWVWbkdVc2lKTnMzakd3WE50RmdNZlFjdjVsRDN5cDAxVkIyX3h4azZLSzBpUlBQWHM3cEVzZ2x4SU9ydHVzV00xUnhGLVB6ME5iMzk?oc=5" target="_blank" rel="noopener">Black Friday, Di Động Việt tung loạt ưu đãi cho iPhone cũ - BÁO SÀI GÒN GIẢI PHÓNG</a>
+  <div class="news-meta">Đăng 12:27 27/11</div>
+</li><li class="news">
+  <div class="tags"><span class="tag">Di Động Việt</span></div>
+  <a class="news-title" href="https://news.google.com/rss/articles/CBMilgFBVV95cUxNQlUwZWsxeWEydE9lRF9IVUIwaGVtSWpGcThCSGJfSFZlcmtpN2JldzFGbzlmaVQ3QnNkdGhXcmMxNTBjU3VTZllqbjBPb19Xd1MzZDQ3Sk1Gdm9vN043OFhrTTllRmNpdHluNnZyUnQtN2hSRlpHeEtHWE9DNmdjR0t3WEt3UWpRMGd5UEs2OUthQmdNcHc?oc=5" target="_blank" rel="noopener">iPhone 18 Pro và iPhone 18 Pro Max đồng loạt giảm giá 1 triệu đồng - Báo VietNamNet</a>
+  <div class="news-meta">Đăng 12:08 27/11</div>
+</li><li class="news">
+  <div class="tags"><span class="tag">Di Động Việt</span></div>
+  <a class="news-title" href="https://news.google.com/rss/articles/CBMilwFBVV95cUxPT0d3TnkzWEstckFDLVVjTzVjYlZtOFE2bm1wYjdVdHVXT2hSY3BDQW1nSndHU1RZMlN0bXowX1d4cWZWMUxqbFB2LVV4dkNDUDhDbHlOUDkzNG9fQjFLSkhoUG0wemRkdGlUcE0yRGZ2NVVWVThYTzU0WUxsUjJQNkZKMHhRNTR3eF83TDRZQUpMeGswWVpR?oc=5" target="_blank" rel="noopener">iPhone 18 Pro Max giảm giá sâu nhất từ trước đến nay - CafeF</a>
+  <div class="news-meta">Đăng 13:33 27/11</div>
+</li><li class="news">
+  <div class="tags"><span class="tag">Hoàng Hà Mobile</span></div>
+  <a class="news-title" href="https://news.google.com/rss/articles/CBMipgFBVV95cUxOUTlzZXNVck5sbDZTQTh1cWJEcHd6TnBVUm1HUmpCVkJXSGNNcXAzV3ZnMXBQdXhuMG00SExoam9kcW9xcFpNNFY3YzY2ZVNEOTAwVDdaZXlHODl6TDJ3Vm9CNHJhR1FHUTdIZVhNeXI1REhPeW96UnF1TUpKaDBhUlg3bEthQjdub0JKQUxndEN6WFhEdkJzelNTb3lVMDdFSnhxNmJ3?oc=5" target="_blank" rel="noopener">Thu cũ laptop, MacBook cuối năm 2026: máy nào còn được giá? - Thuonghieucongluan.com.vn</a>
+  <div class="news-meta">Đăng 11:12 17/11</div>
+</li></ul></div></section>
+
+<section><h2>Thời sự & kinh tế trong nước</h2><div class="card"><ul class="news-list"><li class="news">
+  <a class="news-title" href="https://cafef.vn/vietcombank-vietinbank-bidv-agribank-dong-loat-canh-bao-iphone-chua-lam-dieu-nay-co-the-bi-lay-sach-tien-trong-tai-khoan-188261129092154079.chn" target="_blank" rel="noopener">Vietcombank, VietinBank, BIDV, Agribank đồng loạt cảnh báo: iPhone chưa làm điều này có thể bị lấy sạch tiền trong tài khoản</a>
+  <p class="news-sum">Vietcombank, VietinBank, BIDV, Agribank cùng nhiều ngân hàng khác đã cảnh báo về hai bộ công cụ tấn công DarkSword và Coruna. Chúng có thể xâm nhập iPhone chạy iOS cũ chỉ qua một lần mở trang web, rồi lấy mật khẩu, tin nhắn và ảnh.</p>
+  
+  <div class="news-meta">CafeF Tài Chính · 09:55 29/11 · <span class="rel ">1 nguồn</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://vnexpress.net/cua-long-trung-quoc-tu-kho-mua-thanh-mon-pho-bien-cho-online-5149837.html" target="_blank" rel="noopener">Cua lông Trung Quốc từ khó mua thành món phổ biến chợ online</a>
+  <p class="news-sum">Cua lông đang dần rời khỏi nhóm đặc sản chỉ dành cho những người sẵn sàng chi mạnh, khi xuất hiện trên nhiều kênh bán lẻ ở Việt Nam với mức giá phù hợp hơn.</p>
+  
+  <div class="news-meta">VnExpress Kinh Doanh · 00:02 29/11 · <span class="rel ">1 nguồn</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://cafef.vn/nghich-canh-xang-dau-mien-tay-tiet-lo-chieu-bai-thoat-chet-188261129075400273.chn" target="_blank" rel="noopener">Nghịch cảnh xăng dầu miền Tây: Tiết lộ &#x27;chiêu bài&#x27; thoát chết</a>
+  <p class="news-sum">TPO - &quot;Cửa hàng bán lẻ phải gồng lỗ kéo dài trên từng lít xăng bán ra, lỗ khoảng 150-200 đồng/lít nếu chiết khấu chạm đáy, chủ yếu còn lợi nhuận từ chiết khấu từ dầu. Do đó, nhiều cửa hàng chọn cách bán cầm chừng, hoặc chỉ duy trì bán dầu để giảm lỗ, hoặc…</p>
+  
+  <div class="news-meta">CafeF Doanh Nghiệp · 07:53 29/11 · <span class="rel ">1 nguồn</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://vnexpress.net/loat-nha-dau-tu-dien-rac-kien-nghi-giu-gia-fit-trong-20-nam-5150050.html" target="_blank" rel="noopener">Loạt nhà đầu tư điện rác kiến nghị giữ giá FIT trong 20 năm</a>
+  <p class="news-sum">Trước đề xuất giảm giá trần phát điện rác năm 2026, nhóm nhà đầu tư kiến nghị giữ giá mua điện ưu đãi trong 20 năm cho các dự án đã được chấp thuận chủ trương đầu tư</p>
+  
+  <div class="news-meta">VnExpress Kinh Doanh · 06:00 29/11 · <span class="rel ">1 nguồn</span></div>
+</li></ul><details class="more"><summary>Xem thêm 4 tin</summary><ul class="news-list"><li class="news">
+  <a class="news-title" href="https://tuoitre.vn/gia-ca-tra-tang-manh-nguoi-nuoi-thang-lon-100261129074708085.htm" target="_blank" rel="noopener">Giá cá tra tăng mạnh, người nuôi thắng lớn</a>
+  <p class="news-sum">Nông dân nuôi cá tra ở An Giang, Đồng Tháp, Cần Thơ… phấn khởi vì giá bán đang ở mức khá cao, từ 35.000 - 38.000 đồng/kg. Sau khi trừ chi phí, người nuôi đạt lợi nhuận khá cao.</p>
+  
+  <div class="news-meta">Tuổi Trẻ Kinh Doanh · <span class="rel ">1 nguồn</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://tuoitre.vn/tphcm-cham-chut-tung-nguon-luc-de-co-tang-truong-hai-con-so-100261128211329062.htm" target="_blank" rel="noopener">TP.HCM chăm chút từng nguồn lực để có tăng trưởng hai con số</a>
+  <p class="news-sum">TP.HCM quyết liệt thực hiện mục tiêu năm 2026 tăng trưởng hai con số và nỗ lực ấy sẽ đem lại trái ngọt. Qua đó cũng có nhiều kinh nghiệm quý cần phát huy để chinh phục mục tiêu tăng trưởng 2027.</p>
+  
+  <div class="news-meta">Tuổi Trẻ Thời Sự · <span class="rel ok">Nhiều nguồn</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://cafef.vn/gia-vang-tuan-toi-lieu-da-phuc-hoi-co-duoc-duy-tri-188261129074705366.chn" target="_blank" rel="noopener">Giá vàng tuần tới: Liệu đà phục hồi có được duy trì?</a>
+  <p class="news-sum">Khảo sát giá vàng hằng tuần mới nhất của Kitco News cho thấy, tâm lý của giới chuyên gia đã cải thiện sau khi giá vàng phục hồi trở lại trên ngưỡng 3.500 USD/oz. Trong khi đó, các nhà đầu tư cá nhân vẫn nghiêng về triển vọng giảm giá, bất chấp đà phục hồi…</p>
+  
+  <div class="news-meta">CafeF Tài Chính · 08:31 29/11 · <span class="rel ">Nhận định</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://vnexpress.net/ky-uc-ve-kien-truc-su-giup-hoi-an-hoi-sinh-5149792.html" target="_blank" rel="noopener">Ký ức về kiến trúc sư giúp Hội An hồi sinh</a>
+  <p class="news-sum">Thập niên 1980, kiến trúc sư Kazimierz Kwiatkowski tình cờ đến Hội An rồi say mê, kiên trì đo vẽ và bảo vệ các nếp nhà cổ trước nguy cơ bị lãng quên.</p>
+  
+  <div class="news-meta">VnExpress Thời Sự · 00:00 29/11 · <span class="rel ">1 nguồn</span></div>
+</li></ul></details></div></section><section><h2>Công nghệ trong nước</h2><div class="card"><ul class="news-list"><li class="news">
+  <a class="news-title" href="https://tinhte.vn/thread/canon-g7-x-mark-iii-dan-dau-top-10-compact-tai-nhat-ricoh-gr-iv-ban-30-nam-6-000-chiec-lot-top.4196752/" target="_blank" rel="noopener">Canon G7 X Mark III dẫn đầu top 10 compact tại Nhật, Ricoh GR IV bản 30 năm 6.000 chiếc lọt top</a>
+  <p class="news-sum">Bảng xếp hạng máy compact ống liền bán chạy nhất tại Nhật cho nửa cuối tháng 10/2026 vừa được công bố, dựa trên số liệu doanh số của Yodobashi, chuỗi bán lẻ máy ảnh lớn nhất Nhật Bản, gộp cả trang...</p>
+  
+  <div class="news-meta">Tinhte.vn · 09:38 29/11 · <span class="rel ">1 nguồn</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://vnexpress.net/singapore-dam-phan-voi-my-de-duy-tri-nguon-chip-ai-tien-tien-5150013.html" target="_blank" rel="noopener">Singapore đàm phán với Mỹ để duy trì nguồn chip AI tiên tiến</a>
+  <p class="news-sum">Sau thông tin Nvidia dừng vận chuyển chip đến Singapore, Phó thủ tướng nước này thông báo đang trao đổi với Mỹ và doanh nghiệp trong nước.</p>
+  
+  <div class="news-meta">VnExpress Số Hóa · 16:10 28/11 · <span class="rel ">1 nguồn</span></div>
+</li></ul></div></section><section><h2>Kinh tế & địa chính trị quốc tế</h2><div class="card"><ul class="news-list"><li class="news">
+  <a class="news-title" href="https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">OpenAI kiện ngược Apple vì cáo buộc đánh cắp bí mật thương mại</a>
+  <p class="news-sum">Công ty phát triển ChatGPT cáo buộc rằng gã khổng lồ công nghệ Apple đã đánh cắp bí mật thương mại thông qua một cựu nhân viên.</p>
+  
+  <div class="news-meta">BBC World News · 18:35 28/11 · <span class="rel ">1 nguồn</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html" target="_blank" rel="noopener">Cuộc chiến Iran có thể làm tan vỡ kỳ vọng đang dâng cao về nguồn cung dầu dư thừa trong những tháng tới</a>
+  <p class="news-sum">Giá dầu đã giảm mạnh trong tháng 11 khi các nhà đầu tư nhận thấy xuất khẩu của Trung Đông đang phục hồi, dẫn đến tình trạng dư cung lần đầu tiên kể từ khi chiến tranh nổ ra.</p>
+  
+  <div class="news-meta">CNBC Economy · 21:34 28/11 · <span class="rel ok">Nhiều nguồn</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://vnexpress.net/ong-zelensky-ra-lenh-cam-dua-tin-ve-thiet-hai-ha-tang-trong-yeu-5150153.html" target="_blank" rel="noopener">Ông Zelensky ra lệnh cấm đưa tin về thiệt hại hạ tầng trọng yếu</a>
+  <p class="news-sum">Tổng thống Zelensky ký sắc lệnh cấm truyền thông tiết lộ hậu quả của các cuộc tập kích do Nga tiến hành nhằm vào hạ tầng trọng yếu.</p>
+  
+  <div class="news-meta">VnExpress Thế Giới · 09:42 29/11 · <span class="rel ">1 nguồn</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://vnexpress.net/elon-musk-noi-gian-vi-iran-dung-starlink-de-tap-kich-luc-luong-my-5150140.html" target="_blank" rel="noopener">&#x27;Elon Musk nổi giận&#x27; vì Iran dùng Starlink để tập kích lực lượng Mỹ</a>
+  <p class="news-sum">Iran từng sử dụng dịch vụ Starlink để tập kích lực lượng của Mỹ sau khi xung đột Trung Đông bùng phát, khiến Elon Musk nổi giận.</p>
+  
+  <div class="news-meta">VnExpress Thế Giới · 08:45 29/11 · <span class="rel ">1 nguồn</span></div>
+</li></ul><details class="more"><summary>Xem thêm 4 tin</summary><ul class="news-list"><li class="news">
+  <a class="news-title" href="https://vnexpress.net/dong-dat-du-chan-lam-rung-chuyen-los-angeles-5150131.html" target="_blank" rel="noopener">Động đất, dư chấn làm rung chuyển Los Angeles</a>
+  <p class="news-sum">Trận động đất mạnh 5 độ xảy ra ngoài khơi bang California, làm rung lắc cửa sổ ở Los Angeles và buộc một máy bay hủy hạ cánh.</p>
+  
+  <div class="news-meta">VnExpress Thế Giới · 06:51 29/11 · <span class="rel ">1 nguồn</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://vnexpress.net/chien-thuat-danh-boi-cua-iran-voi-tau-dau-qua-hormuz-5150107.html" target="_blank" rel="noopener">Chiến thuật &#x27;đánh bồi&#x27; của Iran với tàu dầu qua Hormuz</a>
+  <p class="news-sum">Iran tăng cường áp dụng chiến thuật đánh bồi, tập kích nhiều lần vào một mục tiêu, nhằm ngăn các tàu dầu né tránh sự kiểm soát của Tehran khi qua Hormuz.</p>
+  
+  <div class="news-meta">VnExpress Thế Giới · 06:00 29/11 · <span class="rel ">1 nguồn</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://vnexpress.net/cuoc-phong-van-ve-ukraine-khien-con-re-ong-trump-hung-chi-trich-5149844.html" target="_blank" rel="noopener">Cuộc phỏng vấn về Ukraine khiến con rể ông Trump hứng chỉ trích</a>
+  <p class="news-sum">Kushner ca ngợi ông Putin và đưa ra quan điểm gây tranh cãi về chiến sự Ukraine, khiến giới chức Kiev và nhiều chính trị gia châu Âu bất bình.</p>
+  
+  <div class="news-meta">VnExpress Thế Giới · 05:00 29/11 · <span class="rel ">Nhận định</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://vnexpress.net/viet-nam-cung-4-nuoc-nghien-cuu-xay-dung-thuong-hieu-chung-nong-san-mekong-5150064.html" target="_blank" rel="noopener">Việt Nam cùng 4 nước nghiên cứu xây dựng thương hiệu chung &#x27;Nông sản Mekong&#x27;</a>
+  <p class="news-sum">Thủ tướng Lê Minh Hưng đề nghị xây dựng thương hiệu chung &quot;Nông sản Mekong&quot;, khi dự hội nghị ACMECS của lãnh đạo 5 nước lưu vực sông Mekong.</p>
+  
+  <div class="news-meta">VnExpress Thế Giới · 22:33 28/11 · <span class="rel ">1 nguồn</span></div>
+</li></ul></details></div></section><section><h2>Công nghệ & di động quốc tế</h2><div class="card"><ul class="news-list"><li class="news">
+  <a class="news-title" href="https://www.gsmarena.com/apple_homepod_mini_2_product_red_images-news-75687.php" target="_blank" rel="noopener">Phiên bản (Product) Red của Apple HomePod mini 2 xuất hiện trước khi ra mắt theo tin đồn</a>
+  <p class="news-sum">Apple đã công bố HomePod mini 2 vào tháng 10, với năm màu sắc: trắng, xanh dương, xanh lá, hồng và đen thẫm. Gần đây, chúng tôi được biết rằng Apple đang có kế hoạch ra mắt phiên bản (Product) Red của HomePod mini 2 vào ngày 1 tháng 12, bổ sung thêm một…</p>
+  
+  <div class="news-meta">GSMArena · 19:03 28/11 · <span class="rel ">1 nguồn</span></div>
+</li><li class="news">
+  <a class="news-title" href="https://www.androidauthority.com/iphone-18-pro-settings-for-android-users-3738127/" target="_blank" rel="noopener">Là một người dùng Android, đây là 5 cài đặt đầu tiên mà tôi đã thay đổi trên iPhone 18 Pro</a>
+  <p class="news-sum">Một chiếc Apple với &quot;tâm lý&quot; Pixel.</p>
+  
+  <div class="news-meta">Android Authority · 19:00 28/11 · <span class="rel ">1 nguồn</span></div>
+</li></ul></div></section>
+
+<section><h2>Google Trends Việt Nam</h2><div class="chips"><span class="chip">đất <small>1000+</small></span><span class="chip">đại hội thể thao toàn quốc <small>200+</small></span><span class="chip">tàu chở hàng <small>500+</small></span><span class="chip">game gta6 <small>200+</small></span><span class="chip">엘에이 fc 대 세인트루이스 시티 sc <small>200+</small></span><span class="chip">harry maguire <small>100+</small></span><span class="chip">lafc đấu với st. louis <small>500+</small></span><span class="chip">the masked singer <small>200+</small></span><span class="chip">xsmn hôm xổ số miền nam 27 11 <small>5000+</small></span><span class="chip">hoa hậu trái đất <small>200+</small></span></div><p class="note">Viền đậm: từ khóa liên quan ICT / điện thoại.</p></section>
+
+<section><h2>Thị phần smartphone Việt Nam</h2><table class="share">
+<thead><tr><th>Hãng</th><th class="num">Bán lẻ (GfK)</th><th class="num">Xuất xưởng (Counterpoint)</th></tr></thead>
+<tbody><tr><td>Samsung</td><td class='num'>31.2%</td><td class='num'>29.5%</td></tr><tr><td>OPPO</td><td class='num'>22.8%</td><td class='num'>23.0%</td></tr><tr><td>Apple</td><td class='num'>18.5%</td><td class='num'>17.8%</td></tr><tr><td>Xiaomi</td><td class='num'>13.8%</td><td class='num'>14.2%</td></tr><tr><td>Vivo</td><td class='num'>9.2%</td><td class='num'>8.5%</td></tr><tr><td>Realme</td><td class='num'>4.1%</td><td class='num'>4.5%</td></tr></tbody></table>
+<p class="note">Quý 2/2026 (Số liệu công bố kỳ gần nhất: Tháng 08/2026). ⚠ Số liệu nhập tay, chưa đối chiếu báo cáo gốc.</p></section>
+
+<footer>
+  <details><summary>Trạng thái nguồn dữ liệu</summary><ul class='status'><li class="ok"><b>USD/VND</b> — Vietcombank</li><li class="ok"><b>CNY/VND</b> — Vietcombank</li><li class="ok"><b>KRW/VND</b> — Vietcombank</li><li class="ok"><b>Vàng SJC</b> — 24h.com.vn (bảng giá SJC)</li><li class="ok"><b>Vàng thế giới</b> — Yahoo Finance</li><li class="ok"><b>Chênh SJC – thế giới</b> — Tính từ Vàng SJC, Vàng thế giới, USD/VND</li><li class="ok"><b>VN-Index</b> — Yahoo Finance</li><li class="ok"><b>Xăng RON 95</b> — Petrolimex (qua webgia.com)</li><li class="ok"><b>Dầu Brent</b> — Yahoo Finance</li><li class="ok"><b>Chỉ số USD (DXY)</b> — Yahoo Finance</li><li class="ok"><b>Tin các hãng tại Việt Nam · 3 ngày</b> — 14 tin</li><li class="ok"><b>Chuỗi cung ứng & linh kiện · 7 ngày</b> — 9 tin</li><li class="ok"><b>Thời sự & kinh tế trong nước</b> — 8 tin</li><li class="ok"><b>Công nghệ trong nước</b> — 6 tin</li><li class="ok"><b>Kinh tế & địa chính trị quốc tế</b> — 8 tin</li><li class="ok"><b>Công nghệ & di động quốc tế</b> — 6 tin</li><li class="ok"><b>Google Trends</b> — 10 từ khóa</li><li class="ok"><b>Khuyến mãi đối thủ</b> — 17 bài trong 30 ngày</li></ul></details>
+  <p>Tự động tổng hợp từ RSS báo chí và nguồn số liệu công khai. Nhãn "Nhiều nguồn / 1 nguồn" theo số báo cùng đưa tin.</p>
+</footer>
+</div>
+<div id="toast">Đã sao chép bản tin</div>
+<textarea id="plain" hidden readonly>BẢN TIN 24H — Chủ Nhật, 29/11/2026
+
+CHỈ SỐ
+- USD/VND: 26.030 đ (+0,00%)
+- CNY/VND: 3.940 đ (+0,00%)
+- KRW/VND: 20,09 đ (+0,00%)
+- Vàng SJC: 136,00 tr.đ/lượng (+0,00%)
+- Vàng thế giới: 3.668,5 USD/oz (+0,79%)
+- Chênh SJC – thế giới: 20,87 tr.đ/lượng (+0,00%)
+- VN-Index: 1.653,90 điểm (+1,49%)
+- Xăng RON 95: 21.050 đ/lít (+0,00%)
+- Dầu Brent: 90,84 USD/thùng (−4,82%)
+- Chỉ số USD (DXY): 104,03 điểm (+0,02%)
+
+ĐÁNG CHÚ Ý NGÀNH ĐTDĐ
+- Thông số kỹ thuật và hình ảnh của Realme 17 Ultra (GSMArena) https://www.gsmarena.com/realme_17_ultra_specs_design-news-75684.php
+- iPhone Air 2 sẽ không có những nâng cấp mà mọi người đang mong đợi (GSMArena) https://www.gsmarena.com/the_iphone_air_2_wont_bring_the_upgrades_everyone_is_hoping_for-news-75685.php
+- Apple có thể phát triển iPad gập giá 5.000 USD (VnExpress Số Hóa) https://vnexpress.net/apple-co-the-phat-trien-ipad-gap-gia-5-000-usd-5150090.html
+- Ưu đãi: Apple AirPods Pro 3 giảm giá 40%, Samsung Galaxy Buds4 Pro giảm giá 32% (GSMArena) https://www.gsmarena.com/deal_the_apple_airpods_pro_3_are_40_off_the_samsung_galaxy_buds4_pro_are_32_off-news-75674.php
+- PGYTECH ra mắt RetroVa 4X cho iPhone: tele tương đương 400mm, grip kiểu máy ảnh, giá 319.95 USD (Tinhte.vn) https://tinhte.vn/thread/pgytech-ra-mat-retrova-4x-cho-iphone-tele-tuong-duong-400mm-grip-kieu-may-anh-gia-319-95-usd.4196756/
+- Tin đồn: Apple sẽ ra mắt iPhone 20 Pro phiên bản gốm đặc biệt (GSMArena) https://www.gsmarena.com/report_apple_to_offer_the_iphone_20_pro_in_a_special_ceramic_version-news-75686.php
+- Chúng ta cần biết về tai nghe open ear, một kiểu có thể đeo cả ngày (Tinhte.vn) https://tinhte.vn/thread/chung-ta-can-biet-ve-tai-nghe-open-ear-mot-kieu-co-the-deo-ca-ngay.4196555/
+- Mình nghĩ kính thông minh kiểu Meta Rayban cần được quan tâm nhiều hơn (Tinhte.vn) https://tinhte.vn/thread/minh-nghi-kinh-thong-minh-kieu-meta-rayban-can-duoc-quan-tam-nhieu-hon.4196537/</textarea>
+<script>
+function copyBrief(){
+  const t=document.getElementById('plain').value;
+  const done=()=>{const el=document.getElementById('toast');el.classList.add('show');setTimeout(()=>el.classList.remove('show'),1800)};
+  if(navigator.clipboard){navigator.clipboard.writeText(t).then(done)}else{
+    const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();done()}
+}
+</script>
+</body>
+</html>
