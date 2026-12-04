@@ -506,15 +506,15 @@
   "vnindex": 1669.74
  },
  "2026-12-04": {
-  "brent": 90.17,
-  "cny_vnd": 4013.34,
-  "dxy": 105.056,
-  "gold_sjc": 136.0,
-  "gold_spread": 15.990718593877574,
-  "gold_world": 3757.6,
-  "krw_vnd": 20.75,
+  "brent": 91.08,
+  "cny_vnd": 3974.1,
+  "dxy": 105.291,
+  "gold_sjc": 135.5,
+  "gold_spread": 19.15746140637242,
+  "gold_world": 3671.9,
+  "krw_vnd": 20.56,
   "ron95": 20880.0,
-  "usd_vnd": 26490.0,
-  "vnindex": 1649.74
+  "usd_vnd": 26280.0,
+  "vnindex": 1659.55
  }
 }
