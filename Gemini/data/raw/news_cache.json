@@ -1,1518 +1,2058 @@
 {
   "domestic_economy": [
     {
-      "title": "Thủ tướng: Nhà nước phải thực sự kiến tạo, mở đường cho đổi mới sáng tạo",
-      "link": "https://tuoitre.vn/thu-tuong-nha-nuoc-phai-thuc-su-kien-tao-mo-duong-cho-doi-moi-sang-tao-100261211171658687.htm",
-      "summary": "Phát biểu tại lễ khai mạc TECHFEST Việt Nam 2026, Thủ tướng Lê Minh Hưng đề nghị Nhà nước chủ động đặt hàng, tạo lập thị trường, mở đường cho đổi mới sáng tạo, còn doanh nghiệp phải coi đổi mới sáng tạo là khoản đầu tư chiến lược.",
-      "pub_date": "12/11/2026 6:07:00 PM",
+      "title": "Khách đi sân bay Đà Nẵng sẽ biết số phút chờ thủ tục",
+      "link": "https://vnexpress.net/khach-di-san-bay-da-nang-se-biet-so-phut-cho-thu-tuc-5155453.html",
+      "summary": "Hành khách làm thủ tục tại nhà ga quốc tế T2 sẽ biết chính xác thời gian chờ xuất nhập cảnh qua màn hình AI và đánh giá chất lượng phục vụ của 14 đơn vị tại sân bay.",
+      "pub_date": "Sat, 12 Dec 2026 17:39:52 +0700",
+      "source_name": "VnExpress Thời Sự",
+      "category": "domestic_politics",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:04"
+    },
+    {
+      "title": "Quân khuyển trổ tài tại Triển lãm Quốc phòng quốc tế",
+      "link": "https://vnexpress.net/quan-khuyen-tro-tai-tai-trien-lam-quoc-phong-quoc-te-5155416.html",
+      "summary": "Những màn vượt chướng ngại vật, tìm đồ vật qua mùi hơi, truy bắt và khống chế tội phạm của quân khuyển biên phòng thu hút đông đảo khách tham quan Triển lãm Quốc phòng quốc tế Việt Nam 2026.",
+      "pub_date": "Sat, 12 Dec 2026 16:36:13 +0700",
+      "source_name": "VnExpress Thời Sự",
+      "category": "domestic_politics",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:04"
+    },
+    {
+      "title": "Khối Chính phủ dự kiến giảm 8% biên chế",
+      "link": "https://vnexpress.net/khoi-chinh-phu-du-kien-giam-8-bien-che-5155420.html",
+      "summary": "Đảng ủy Chính phủ đã báo cáo Ban Tổ chức Trung ương phương án giảm 8,11% biên chế công chức, viên chức khối Chính phủ giai đoạn 2027-2031.",
+      "pub_date": "Sat, 12 Dec 2026 15:44:51 +0700",
+      "source_name": "VnExpress Thời Sự",
+      "category": "domestic_politics",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:04"
+    },
+    {
+      "title": "'Nhiều vũ khí Việt Nam đã tiệm cận trình độ công nghệ thế giới'",
+      "link": "https://vnexpress.net/nhieu-vu-khi-viet-nam-da-tiem-can-trinh-do-cong-nghe-the-gioi-5155401.html",
+      "summary": "Thiếu tướng Nguyễn Hồng Sơn cho biết Việt Nam đã làm chủ nhiều công nghệ nền, công nghệ lõi trong chế tạo tên lửa, phương tiện không người lái, xe thiết giáp và tàu quân sự.",
+      "pub_date": "Sat, 12 Dec 2026 15:18:23 +0700",
+      "source_name": "VnExpress Thời Sự",
+      "category": "domestic_politics",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:04"
+    },
+    {
+      "title": "Đường dẫn về Triển lãm Quốc phòng quốc tế tắc nhiều km",
+      "link": "https://vnexpress.net/duong-dan-ve-trien-lam-quoc-phong-quoc-te-tac-nhieu-km-5155404.html",
+      "summary": "Ngày đầu Triển lãm Quốc phòng quốc tế Việt Nam mở cửa đón người dân, lưu lượng phương tiện tăng đột biến khiến đường Nguyễn Văn Linh ùn tắc hơn 3 km.",
+      "pub_date": "Sat, 12 Dec 2026 14:35:09 +0700",
+      "source_name": "VnExpress Thời Sự",
+      "category": "domestic_politics",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:04"
+    },
+    {
+      "title": "Người dân chen chân khám phá khí tài quân sự",
+      "link": "https://vnexpress.net/nguoi-dan-chen-chan-kham-pha-khi-tai-quan-su-5155381.html",
+      "summary": "Hàng nghìn người dân đến sân bay Gia Lâm tham quan, trải nghiệm, lấp kín các khu trưng bày vũ khí, khí tài, trong ngày đầu Triển lãm Quốc phòng quốc tế Việt Nam 2026 mở cửa cho công chúng.",
+      "pub_date": "Sat, 12 Dec 2026 13:52:27 +0700",
+      "source_name": "VnExpress Thời Sự",
+      "category": "domestic_politics",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:04"
+    },
+    {
+      "title": "Ngành dừa tìm dư địa tỷ USD từ những phần từng bị bỏ đi",
+      "link": "https://vnexpress.net/nganh-dua-tim-du-dia-ty-usd-tu-nhung-phan-tung-bi-bo-di-5155441.html",
+      "summary": "Từ mật hoa làm đường đến gáo dừa thành than hoạt tính, ngành dừa Việt Nam tìm cách tăng giá trị từ những phần trước đây bỏ đi hoặc ít được khai thác.",
+      "pub_date": "Sat, 12 Dec 2026 18:11:36 +0700",
+      "source_name": "VnExpress Kinh Doanh",
+      "category": "finance_economy",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:04"
+    },
+    {
+      "title": "Green SM sẽ ngừng mảng giao đồ ăn từ ngày 11/1/2027 để nâng cấp nền tảng",
+      "link": "https://vnexpress.net/green-sm-se-ngung-mang-giao-do-an-tu-ngay-11-1-2027-de-nang-cap-nen-tang-5155394.html",
+      "summary": "Dịch vụ giao đồ ăn của Green SM sẽ tạm ngừng hoạt động từ ngày 11/1/2027 để nâng cấp nền tảng, sau khoảng một năm rưỡi vận hành.",
+      "pub_date": "Sat, 12 Dec 2026 13:30:20 +0700",
+      "source_name": "VnExpress Kinh Doanh",
+      "category": "finance_economy",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:04"
+    },
+    {
+      "title": "Giá đầu vào giảm, nhiều hàng quán vẫn tăng giá",
+      "link": "https://vnexpress.net/gia-dau-vao-giam-nhieu-hang-quan-van-tang-gia-5154181.html",
+      "summary": "Rau củ, thịt, cà phê và xăng dầu đồng loạt hạ nhiệt từ tháng 11, nhưng nhiều hàng quán tại TP HCM vẫn tăng giá bán, có nơi thêm 5.000-10.000 đồng mỗi phần ăn.",
+      "pub_date": "Sat, 12 Dec 2026 05:00:00 +0700",
+      "source_name": "VnExpress Kinh Doanh",
+      "category": "finance_economy",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:04"
+    },
+    {
+      "title": "'Hiệu quả thu nợ thuế qua tạm hoãn xuất cảnh chưa cao'",
+      "link": "https://vnexpress.net/hieu-qua-thu-no-thue-qua-tam-hoan-xuat-canh-chua-cao-5155231.html",
+      "summary": "Ngành thuế ban hành gần 91.700 thông báo tạm hoãn xuất cảnh với tổng nợ hơn 97.600 tỷ đồng, nhưng mới thu hồi được 6,1%, theo Kiểm toán Nhà nước.",
+      "pub_date": "Sat, 12 Dec 2026 04:29:28 +0700",
+      "source_name": "VnExpress Kinh Doanh",
+      "category": "finance_economy",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:04"
+    },
+    {
+      "title": "Gia đình ông Đặng Phước Thành kiểm soát hãng taxi Vinasun",
+      "link": "https://vnexpress.net/gia-dinh-ong-dang-phuoc-thanh-kiem-soat-hang-taxi-vinasun-5155154.html",
+      "summary": "Gia đình ông Đặng Phước Thành chính thức kiểm soát hãng taxi Vinasun sau khi con trai ông mua thỏa thuận 6 triệu cổ phiếu, nâng sở hữu cả gia đình vượt 51%.",
+      "pub_date": "Sat, 12 Dec 2026 04:04:33 +0700",
+      "source_name": "VnExpress Kinh Doanh",
+      "category": "finance_economy",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:04"
+    },
+    {
+      "title": "Những CEO lương 1 USD như Jensen Huang",
+      "link": "https://vnexpress.net/nhung-ceo-luong-1-usd-nhu-jensen-huang-5155117.html",
+      "summary": "Câu lạc bộ CEO lương 1 USD vừa có thêm ông Jensen Huang bên cạnh các tên tuổi kỳ cựu như Mark Zuckerberg, Brian Chesky hay Toby Rice.",
+      "pub_date": "Sat, 12 Dec 2026 00:15:00 +0700",
+      "source_name": "VnExpress Kinh Doanh",
+      "category": "finance_economy",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:04"
+    },
+    {
+      "title": "Việt Nam đã đóng được tàu hộ vệ tên lửa chống ngầm đa năng",
+      "link": "https://tuoitre.vn/viet-nam-da-dong-duoc-tau-ho-ve-ten-lua-chong-ngam-da-nang-100261212151813441.htm",
+      "summary": "Việt Nam đã đóng được các loại tàu hộ vệ tên lửa, trong đó có tàu hộ vệ chống ngầm đa năng với lượng giãn nước 2.100 tấn, cùng hỏa lực rất lớn.",
+      "pub_date": "12/12/2026 5:21:00 PM",
       "source_name": "Tuổi Trẻ Thời Sự",
       "category": "domestic_politics",
       "weight": 29,
-      "fetched_at": "2026-12-11 18:53"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Nghệ An thu hồi khu 'đất vàng' BMC bỏ hoang gần 20 năm",
-      "link": "https://tuoitre.vn/nghe-an-thu-hoi-khu-dat-vang-bmc-bo-hoang-gan-20-nam-100261211160406275.htm",
-      "summary": "Do vi phạm pháp luật về đất đai, khu đất vàng rộng hơn 11.200m² tại đô thị Vinh được giao cho BMC sẽ được tỉnh Nghệ An thu hồi.",
-      "pub_date": "12/11/2026 6:07:00 PM",
+      "title": "Chủ tịch Quốc hội Trần Thanh Mẫn gặp gỡ cộng đồng người Việt Nam tại Nga",
+      "link": "https://tuoitre.vn/chu-tich-quoc-hoi-tran-thanh-man-gap-go-cong-dong-nguoi-viet-nam-tai-nga-100261212143515102.htm",
+      "summary": "Chủ tịch Quốc hội mong cộng đồng 80.000 người Việt Nam tại Nga phát huy vai trò cầu nối, góp phần củng cố và phát triển quan hệ Việt - Nga.",
+      "pub_date": "12/12/2026 5:15:00 PM",
       "source_name": "Tuổi Trẻ Thời Sự",
       "category": "domestic_politics",
       "weight": 29,
-      "fetched_at": "2026-12-11 18:53"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Thủ tướng Lê Minh Hưng tham quan Triển lãm Quốc phòng quốc tế Việt Nam 2026",
-      "link": "https://tuoitre.vn/thu-tuong-le-minh-hung-tham-quan-trien-lam-quoc-phong-quoc-te-viet-nam-2026-100261211171828769.htm",
-      "summary": "Chiều 11-12, tại Hà Nội, Thủ tướng Chính phủ Lê Minh Hưng tham quan Triển lãm Quốc phòng quốc tế Việt Nam 2026.",
-      "pub_date": "12/11/2026 6:04:00 PM",
+      "title": "Bộ đội biên phòng hỗ trợ trục vớt tàu cá bị sóng đánh chìm tại cửa biển",
+      "link": "https://tuoitre.vn/bo-doi-bien-phong-ho-tro-truc-vot-tau-ca-bi-song-danh-chim-tai-cua-bien-100261212165339233.htm",
+      "summary": "Một tàu cá dài gần 10m của ngư dân xã Tuy An Đông, Đắk Lắk bị sóng đánh dạt vào bãi bồi, vỡ đáy và chìm khi đang di chuyển vào cửa biển Lễ Thịnh đã được lực lượng biên phòng, người dân phối hợp trục vớt, kéo lên bờ.",
+      "pub_date": "12/12/2026 5:13:00 PM",
       "source_name": "Tuổi Trẻ Thời Sự",
       "category": "domestic_politics",
       "weight": 29,
-      "fetched_at": "2026-12-11 18:53"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Đồng Nai tạm giữ gần 4 tấn thịt, nội tạng trâu bò nghi ngâm tẩm hóa chất, vôi bột",
-      "link": "https://tuoitre.vn/dong-nai-tam-giu-gan-4-tan-thit-noi-tang-trau-bo-nghi-ngam-tam-hoa-chat-voi-bot-100261211173018198.htm",
-      "summary": "Lực lượng chức năng Đồng Nai tạm giữ gần 4 tấn thịt, nội tạng trâu bò nghi ngâm tẩm hóa chất, vôi bột, trong đó có nhiều thực phẩm đông lạnh nhập khẩu.",
-      "pub_date": "12/11/2026 5:41:00 PM",
+      "title": "Hơn 20.000 lương y đang bị 'vướng' khâu cấp chứng nhận, làm gì để gỡ?",
+      "link": "https://tuoitre.vn/hon-20000-luong-y-dang-bi-vuong-khau-cap-chung-nhan-lam-gi-de-go-100261212162154452.htm",
+      "summary": "Theo ông Nguyễn Tuấn Hưng, Viện trưởng Viện Đông Y Việt Nam, hiện có trên 20.000 lương y chờ được cấp chứng nhận, nhiều người trong số này đang hành nghề chẩn trị y học cổ truyền, bốc thuốc và chờ đợi cấp chứng nhận để hành nghề hợp pháp.",
+      "pub_date": "12/12/2026 5:10:00 PM",
       "source_name": "Tuổi Trẻ Thời Sự",
       "category": "domestic_politics",
       "weight": 29,
-      "fetched_at": "2026-12-11 18:53"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Thường trực Thành ủy Hà Nội yêu cầu không phá dỡ, thay thế đồng loạt các công trình còn bảo đảm chất lượng",
-      "link": "https://tuoitre.vn/thuong-truc-thanh-uy-ha-noi-yeu-cau-khong-pha-do-thay-the-dong-loat-cac-cong-trinh-con-bao-dam-chat-luong-100261211154245144.htm",
-      "summary": "Thường trực Thành ủy Hà Nội yêu cầu chấn chỉnh việc đầu tư, cải tạo, chỉnh trang đường giao thông, hè phố, chiếu sáng, cây xanh, không phá dỡ, thay thế đồng loạt các bộ phận công trình còn bảo đảm chất lượng.",
-      "pub_date": "12/11/2026 4:51:00 PM",
+      "title": "Phát hiện bình tông khắc chữ 'Ngọc Tình' chôn cùng hài cốt liệt sĩ ở đồi 500",
+      "link": "https://tuoitre.vn/phat-hien-binh-tong-khac-chu-ngoc-tinh-chon-cung-hai-cot-liet-si-o-doi-500-100261212134934465.htm",
+      "summary": "Đội quy tập hài cốt liệt sĩ Đoàn Kinh tế - Quốc phòng 337 tại Quảng Trị vừa phát hiện một hài cốt liệt sĩ chôn cùng một chiếc bình tông có khắc chữ \"Ngọc Tịnh\" hoặc \"Ngọc Tình\" ở đồi 500, gần chiến địa làng Vây.",
+      "pub_date": "12/12/2026 5:03:00 PM",
       "source_name": "Tuổi Trẻ Thời Sự",
       "category": "domestic_politics",
       "weight": 29,
-      "fetched_at": "2026-12-11 18:53"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Tủ cứu sinh bên dòng sông Ba thêm cơ hội sống cho người gặp nạn",
-      "link": "https://tuoitre.vn/tu-cuu-sinh-ben-dong-song-ba-them-co-hoi-song-cho-nguoi-gap-nan-100261211154647621.htm",
-      "summary": "Tủ cứu sinh với áo phao, phao tròn, dây cứu hộ, đèn pin và các dụng cụ cần thiết được đặt ngay bên cầu Dinh Ông, đoạn qua xã Tây Hòa, tỉnh Đắk Lắk (trước là Phú Yên), giúp người dân có dụng cụ ứng cứu kịp thời khi xảy ra đuối nước, mưa lũ.",
-      "pub_date": "12/11/2026 4:26:00 PM",
+      "title": "Hiện trạng 2 tuyến cao tốc Bắc - Nam phía đông tăng phí từ 1-1-2027",
+      "link": "https://tuoitre.vn/hien-trang-2-tuyen-cao-toc-bac-nam-phia-dong-tang-phi-tu-1-1-2027-100261212154757664.htm",
+      "summary": "Kể từ 1-1-2027, hai tuyến cao tốc qua tỉnh Khánh Hòa gồm Nha Trang - Cam Lâm; Cam Lâm - Vĩnh Hảo sẽ tăng mức phí sử dụng đường bộ.",
+      "pub_date": "12/12/2026 4:54:00 PM",
       "source_name": "Tuổi Trẻ Thời Sự",
       "category": "domestic_politics",
       "weight": 29,
-      "fetched_at": "2026-12-11 18:53"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Cơ quan thuế dỡ lệnh tạm hoãn xuất cảnh với ông Lê Trường Anh từ hôm nay",
-      "link": "https://tuoitre.vn/co-quan-thue-do-lenh-tam-hoan-xuat-canh-voi-ong-le-truong-anh-tu-hom-nay-100261211163352143.htm",
-      "summary": "Chiều 11-12, Thuế cơ sở 15 thuộc Thuế TP.HCM đã ký thông báo hủy bỏ tạm hoãn xuất cảnh đối với ông Lê Trường Anh, sau khi ông trình báo Công an phường An Nhơn, TP.HCM.",
-      "pub_date": "12/11/2026 5:09:00 PM",
+      "title": "Phó Thủ tướng Hồ Quốc Dũng: Đặt nông dân ở vị trí trung tâm chuỗi giá trị ngành dừa",
+      "link": "https://tuoitre.vn/pho-thu-tuong-ho-quoc-dung-dat-nong-dan-o-vi-tri-trung-tam-chuoi-gia-tri-nganh-dua-100261212113151112.htm",
+      "summary": "Phó Thủ tướng Hồ Quốc Dũng dự Hội thảo quốc tế ngành Dừa CocoNext 2026 tại Vĩnh Long, đề nghị đẩy mạnh liên kết chuỗi giá trị, ứng dụng công nghệ, chế biến sâu và đặt nông dân ở vị trí trung tâm để phát triển ngành dừa bền vững.",
+      "pub_date": "12/12/2026 5:37:00 PM",
       "source_name": "Tuổi Trẻ Kinh Doanh",
       "category": "finance_economy",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:53"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Kiểm toán Nhà nước: Hiệu quả biện pháp tạm hoãn xuất cảnh chưa cao",
-      "link": "https://tuoitre.vn/kiem-toan-nha-nuoc-hieu-qua-bien-phap-tam-hoan-xuat-canh-chua-cao-100261211161714686.htm",
-      "summary": "Dù cơ quan thuế đã ban hành hơn 91.600 thông báo tạm hoãn xuất cảnh với số tiền thuế nợ hơn 97.600 tỉ đồng, số tiền thuế thu được mới hơn 6.000 tỉ đồng.",
-      "pub_date": "12/11/2026 4:22:00 PM",
+      "title": "Quỹ đầu tư phát triển Cần Thơ gặp khó trong thu hồi nợ",
+      "link": "https://tuoitre.vn/quy-dau-tu-phat-trien-can-tho-gap-kho-trong-thu-hoi-no-100261212121158032.htm",
+      "summary": "Dù triển khai 38 dự án với tổng giá trị hợp đồng gần 747 tỉ đồng, Quỹ đầu tư phát triển TP Cần Thơ vẫn gặp khó trong thu hồi nợ, khi tỉ lệ nợ xấu lên đến 27,42%.",
+      "pub_date": "12/12/2026 5:29:00 PM",
       "source_name": "Tuổi Trẻ Kinh Doanh",
       "category": "finance_economy",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:53"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Hậu Black Friday, doanh nghiệp bán lẻ làm gì để hút khách?",
-      "link": "https://tuoitre.vn/hau-black-friday-doanh-nghiep-ban-le-lam-gi-de-hut-khach-100261211152316335.htm",
-      "summary": "Không chỉ lấy mùa Black Friday làm trọng điểm cho doanh thu, nhiều tổ hợp mua sắm và doanh nghiệp tại TP.HCM đang chọn lối đi riêng.",
-      "pub_date": "12/11/2026 4:07:00 PM",
+      "title": "Cholimex Food góp thêm hương vị mới cho Ngày của Phở 2026",
+      "link": "https://tuoitre.vn/cholimex-food-gop-them-huong-vi-moi-cho-ngay-cua-pho-2026-10026121214121912.htm",
+      "summary": "Trong sáng khai mạc Ngày của Phở 2026 (12-12) tại Công viên Lê Văn Tám (TP.HCM), gian hàng của Công ty Cổ phần Thực phẩm Cholimex (Cholimex Food) thu hút đông đảo khách tham quan và mua sắm.",
+      "pub_date": "12/12/2026 5:07:00 PM",
       "source_name": "Tuổi Trẻ Kinh Doanh",
       "category": "finance_economy",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:53"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "PNJ bất ngờ hút dòng tiền, một cổ phiếu dược giảm sàn 17 phiên liên tiếp",
-      "link": "https://tuoitre.vn/pnj-bat-ngo-hut-dong-tien-mot-co-phieu-duoc-giam-san-17-phien-lien-tiep-10026121115411661.htm",
-      "summary": "VN-Index giảm gần 12 điểm trong phiên cuối tuần. Cổ phiếu PNJ ngược dòng tăng kịch trần, trong khi DCL giảm sàn phiên thứ 17 liên tiếp.",
-      "pub_date": "12/11/2026 3:49:00 PM",
+      "title": "Khách hào hứng săn topping, rinh quà cùng Phở Đệ Nhất tại Ngày của Phở",
+      "link": "https://tuoitre.vn/khach-hao-hung-san-topping-rinh-qua-cung-pho-de-nhat-tai-ngay-cua-pho-100261212130451526.htm",
+      "summary": "Bên cạnh trải nghiệm hương vị phở Việt, nhiều khách tham gia Ngày của Phở 2026 còn hào hứng thử tài săn topping, nhận quà và check-in tại gian hàng của nhãn hàng Phở Đệ Nhất từ nhà sản xuất Acecook Việt Nam.",
+      "pub_date": "12/12/2026 4:58:00 PM",
       "source_name": "Tuổi Trẻ Kinh Doanh",
       "category": "finance_economy",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:53"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Siêu thị tung khuyến mãi giỏ quà Tết, mua sớm lợi hơn",
-      "link": "https://tuoitre.vn/sieu-thi-tung-khuyen-mai-gio-qua-tet-mua-som-loi-hon-100261211143950025.htm",
-      "summary": "Còn gần hai tháng nữa mới đến Tết Nguyên đán 2027, các siêu thị tại TP.HCM đã triển khai nhiều chương trình giảm giá, chiết khấu giỏ quà Tết, trong đó khách đặt hàng từ tháng 12 có thể hưởng mức ưu đãi cao hơn thời điểm cận Tết.",
-      "pub_date": "12/11/2026 3:39:00 PM",
+      "title": "Các gian hàng tấp nập tại Ngày của Phở, có điểm đã phục vụ hơn 1.000 tô",
+      "link": "https://tuoitre.vn/cac-gian-hang-tap-nap-tai-ngay-cua-pho-co-diem-da-phuc-vu-hon-1000-to-100261212135322952.htm",
+      "summary": "Ngay trong buổi sáng đầu tiên diễn ra Ngày của Phở 2026 (12-12) tại Công viên Lê Văn Tám (TP.HCM), nhiều gian hàng phở đã ghi nhận lượng khách thưởng thức tăng cao, có gian hàng phục vụ hơn 1.000 tô phở.",
+      "pub_date": "12/12/2026 4:57:00 PM",
       "source_name": "Tuổi Trẻ Kinh Doanh",
       "category": "finance_economy",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:53"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Quy định mới nhất về khu vực để xe điện ở chung cư, siết điều kiện bán lại nhà ở xã hội",
-      "link": "https://tuoitre.vn/quy-dinh-moi-nhat-ve-khu-vuc-de-xe-dien-o-chung-cu-siet-dieu-kien-ban-lai-nha-o-xa-hoi-10026121113342876.htm",
-      "summary": "Về quản lý, sử dụng nhà chung cư, Luật Nhà ở mới yêu cầu bố trí khu vực để xe điện, khu vực sạc điện, khu vực đổi pin của nhà chung cư bảo đảm an toàn theo quy chuẩn kỹ thuật quốc gia.",
-      "pub_date": "12/11/2026 2:36:00 PM",
+      "title": "Nông dân đất mỏ 'hái ra tiền' nhờ na trái vụ",
+      "link": "https://tuoitre.vn/nong-dan-dat-mo-hai-ra-tien-nho-na-trai-vu-10026121214064807.htm",
+      "summary": "Áp dụng kỹ thuật để na ra hoa, đậu quả trái vụ, nhiều hộ nông dân ở phường An Sinh, TP Quảng Ninh thu thêm hàng trăm triệu đồng nhờ giá bán cao hơn chính vụ.",
+      "pub_date": "12/12/2026 4:24:00 PM",
       "source_name": "Tuổi Trẻ Kinh Doanh",
       "category": "finance_economy",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:53"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Ông Chu Khánh Lân làm Phó Vụ trưởng Vụ Chính sách tiền tệ từ ngày 12/12/2026",
-      "link": "https://cafef.vn/ong-chu-khanh-lan-lam-pho-vu-truong-vu-chinh-sach-tien-te-tu-ngay-12-12-2026-188261211174915737.chn",
-      "summary": "Ngân hàng Nhà nước vừa điều động, bổ nhiệm ông Chu Khánh Lân giữ chức Phó Vụ trưởng Vụ Chính sách tiền tệ – đơn vị có vai trò quan trọng trong công tác tham mưu điều hành tín dụng, lãi suất, tỷ giá và thanh khoản hệ thống ngân hàng. Quyết định có hiệu lực từ ngày 12/12/2026.",
-      "pub_date": "Fri, 11 Dec 26 17:48:00 +0700",
+      "title": "Ngày 12/12, gửi dưới 500 triệu đồng kỳ hạn 3 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
+      "link": "https://cafef.vn/ngay-12-12-gui-duoi-500-trieu-dong-ky-han-3-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261212163738326.chn",
+      "summary": "Lãi suất tiết kiệm kỳ hạn 3 tháng tại 7 ngân hàng được khảo sát dao động từ 3,6% đến 4,65%/năm. Với khoản tiền gửi 400 triệu đồng, khách hàng có thể nhận được từ 3,6 triệu đến 4,65 triệu đồng tiền lãi khi đáo hạn.",
+      "pub_date": "Sat, 12 Dec 26 16:35:00 +0700",
       "source_name": "CafeF Tài Chính",
       "category": "finance",
       "weight": 27,
-      "fetched_at": "2026-12-11 18:53"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Khi ngân hàng biến ưu đãi thành những giá trị thiết thực cho cuộc sống",
-      "link": "https://cafef.vn/khi-ngan-hang-bien-uu-dai-thanh-nhung-gia-tri-thiet-thuc-cho-cuoc-song-188261211154647122.chn",
-      "summary": "Không chỉ cạnh tranh bằng lãi suất hay những giải thưởng giá trị lớn, các ngân hàng đang hướng đến những ưu đãi gắn liền với nhu cầu thực tế của khách hàng, từ tích lũy tài sản, tối ưu chi phí đón Tết đến gia tăng lợi ích trong hoạt động kinh doanh.",
-      "pub_date": "Fri, 11 Dec 26 16:46:00 +0700",
+      "title": "Đề xuất ngân hàng tư nhân được nhận tiền gửi của Kho bạc Nhà nước",
+      "link": "https://cafef.vn/de-xuat-ngan-hang-tu-nhan-duoc-nhan-tien-gui-cua-kho-bac-nha-nuoc-188261212161146514.chn",
+      "summary": "TPBank đề xuất mở rộng đối tượng ngân hàng được nhận tiền gửi có kỳ hạn từ nguồn ngân quỹ nhà nước tạm thời nhàn rỗi, bao gồm cả ngân hàng thương mại cổ phần tư nhân đáp ứng yêu cầu về năng lực tài chính và quản trị rủi ro. Tuy nhiên, một số ngân hàng có vốn nhà nước lại đề nghị ...",
+      "pub_date": "Sat, 12 Dec 26 16:11:00 +0700",
       "source_name": "CafeF Tài Chính",
       "category": "finance",
       "weight": 27,
-      "fetched_at": "2026-12-11 18:53"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Tài khoản ngân hàng không giao dịch từ 3 năm có thể bị đóng",
-      "link": "https://cafef.vn/tai-khoan-ngan-hang-khong-giao-dich-tu-3-nam-co-the-bi-dong-188261211153025857.chn",
-      "summary": "Từ ngày 1/3/2027, tài khoản ngân hàng không phát sinh giao dịch từ 3 năm trở lên có thể bị đóng.",
-      "pub_date": "Fri, 11 Dec 26 16:23:00 +0700",
+      "title": "Giá vàng miếng, vàng nhẫn chiều trưa 12/12 tại SJC, PNJ, DOJI, Bảo Tín Minh Châu, Bảo Tín Mạnh Hải và Phú Quý",
+      "link": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-12-12-tai-sjc-pnj-doji-bao-tin-minh-chau-bao-tin-manh-hai-va-phu-quy-188261212070834148.chn",
+      "summary": "Giá vàng chiều ngày 12/12: SJC tăng 700.000 đồng/lượng, vàng nhẫn PNJ bật tăng 3 triệu đồng.",
+      "pub_date": "Sat, 12 Dec 26 14:21:00 +0700",
       "source_name": "CafeF Tài Chính",
       "category": "finance",
       "weight": 27,
-      "fetched_at": "2026-12-11 18:53"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Moody’s nâng xếp hạng rủi ro đối tác của OCB lên Ba2",
-      "link": "https://cafef.vn/moodys-nang-xep-hang-rui-ro-doi-tac-cua-ocb-len-ba2-188261211143028147.chn",
-      "summary": "Moody’s Ratings vừa nâng xếp hạng rủi ro đối tác của ngân hàng Phương Đông (OCB) từ Ba3 lên Ba2, đồng thời duy trì xếp hạng tiền gửi và nhà phát hành dài hạn ở mức Ba3, triển vọng ổn định.",
-      "pub_date": "Fri, 11 Dec 26 15:30:00 +0700",
+      "title": "Kế toán trưởng Eximbank nộp đơn xin thôi việc",
+      "link": "https://cafef.vn/ke-toan-truong-eximbank-nop-don-xin-thoi-viec-188261212123147493.chn",
+      "summary": "Kế toán trưởng Eximbank Lã Quang Trung vừa xin từ nhiệm vì nguyện vọng cá nhân, sau hơn 6 năm giữ vị trí này.",
+      "pub_date": "Sat, 12 Dec 26 12:31:00 +0700",
       "source_name": "CafeF Tài Chính",
       "category": "finance",
       "weight": 27,
-      "fetched_at": "2026-12-11 18:53"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Chân dung Tiến sĩ Công nghệ thông tin đang làm nhiệm vụ quan trọng về Trí tuệ nhân tạo ở Vietcombank",
-      "link": "https://cafef.vn/chan-dung-tien-si-cong-nghe-thong-tin-dang-lam-nhiem-vu-quan-trong-ve-tri-tue-nhan-tao-o-vietcombank-188261211145247162.chn",
-      "summary": "Vị Tiến sĩ Công nghệ thông tin được bổ nhiệm làm Giám đốc Khối Dữ liệu kiêm Giám đốc Trí tuệ nhân tạo của ngân hàng hồi đầu năm 2026.",
-      "pub_date": "Fri, 11 Dec 26 14:52:00 +0700",
+      "title": "Từ Beyond Success - Vượt trên thành công tới góc nhìn mới về sự thịnh vượng của VPBank Diamond",
+      "link": "https://cafef.vn/tu-beyond-success-vuot-tren-thanh-cong-toi-goc-nhin-moi-ve-su-thinh-vuong-cua-vpbank-diamond-188261212105407239.chn",
+      "summary": "Từ những đặc quyền tài chính, chăm sóc sức khỏe, phong cách sống đến các trải nghiệm nghệ thuật được cá nhân hóa, VPBank Diamond không ngừng đồng hành cùng khách hàng trên hành trình nâng tầm chất lượng cuộc sống.",
+      "pub_date": "Sat, 12 Dec 26 11:00:00 +0700",
       "source_name": "CafeF Tài Chính",
       "category": "finance",
       "weight": 27,
-      "fetched_at": "2026-12-11 18:53"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Giá vàng miếng, vàng nhẫn trơn chiều 11/12 tại SJC, PNJ, DOJI, Bảo Tín Minh Châu, Bảo Tín Mạnh Hải, Phú Quý",
-      "link": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-11-12-tai-sjc-pnj-doji-bao-tin-minh-chau-bao-tin-manh-hai-va-phu-quy-188261211052724139.chn",
-      "summary": "Chiều 11/12, giá vàng miếng SJC giữ ở mức 135,3 triệu đồng/lượng, một số thương hiệu tiếp tục giảm giá.",
-      "pub_date": "Fri, 11 Dec 26 13:42:00 +0700",
+      "title": "Chiến lược 2027–2035: KienlongBank hướng tới phát triển mô hình Private Banking theo chuẩn mực Thụy Sĩ",
+      "link": "https://cafef.vn/chien-luoc-20272035-kienlongbank-huong-toi-phat-trien-mo-hinh-private-banking-theo-chuan-muc-thuy-si-188261212093108735.chn",
+      "summary": "Từ mô hình ngân hàng thương mại truyền thống, Ngân hàng TMCP Kiên Long (KienlongBank, mã: KLB) đang hướng đến trở thành định chế tài chính quản trị tài sản theo chuẩn mực Thuỵ Sỹ, đồng hành cùng bài toán tích lũy và chuyển giao thịnh vượng của khách hàng Việt Nam.",
+      "pub_date": "Sat, 12 Dec 26 09:30:00 +0700",
       "source_name": "CafeF Tài Chính",
       "category": "finance",
       "weight": 27,
-      "fetched_at": "2026-12-11 18:53"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Kiều bào bị mạo danh, hoãn xuất cảnh: Đề xuất xử lý trong 24 giờ",
-      "link": "https://cafef.vn/kieu-bao-bi-mao-danh-hoan-xuat-canh-de-xuat-xu-ly-trong-24-gio-188261211172555414.chn",
-      "summary": "TPO - Luật sư cho rằng cần có cơ chế ưu tiên giải quyết các trường hợp kiều bào bị mạo danh, dẫn đến bị tạm hoãn xuất cảnh, với thời hạn xử lý liên thông không quá 24 giờ trong tình huống cấp thiết, kể cả ngày nghỉ, ngày lễ.",
-      "pub_date": "Fri, 11 Dec 26 18:05:00 +0700",
+      "title": "Trải nghiệm công nghệ an ninh mạng \"Make in Vietnam\" của Viettel tại Triển lãm Quốc phòng",
+      "link": "https://cafef.vn/trai-nghiem-cong-nghe-an-ninh-mang-make-in-vietnam-cua-viettel-tai-trien-lam-quoc-phong-188261212181201593.chn",
+      "summary": "Triển lãm Quốc phòng quốc tế Việt Nam 2026 diễn ra từ ngày 10-13/12/2026, Viettel Cyber Security trong không gian trưng bày của Tập đoàn Viettel với các hoạt động trình diễn thực tế giải pháp giám sát an ninh mạng doanh nghiệp và bảo vệ an toàn số cho tổ chức, doanh nghiệp và ngư...",
+      "pub_date": "Sat, 12 Dec 26 17:30:00 +0700",
       "source_name": "CafeF Doanh Nghiệp",
       "category": "business",
       "weight": 26,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Tổ chức quốc tế dự báo GDP Việt Nam tăng trưởng 9,6% năm 2027, đứng đầu châu Á",
-      "link": "https://cafef.vn/to-chuc-quoc-te-du-bao-gdp-viet-nam-tang-truong-96-nam-2027-dung-dau-chau-a-188261211143546293.chn",
-      "summary": "Trong số 62 nền kinh tế được đưa vào báo cáo triển vọng mới nhất, chỉ có một nền kinh tế được dự báo tăng trưởng nhanh hơn Việt Nam.",
-      "pub_date": "Fri, 11 Dec 26 15:42:00 +0700",
+      "title": "Crystal Bay Việt Nam bị hạ triển vọng tín nhiệm giữa vụ điều tra hợp đồng kỳ nghỉ, nợ tăng gấp đôi lên gần 2.100 tỷ đồng",
+      "link": "https://cafef.vn/crystal-bay-viet-nam-bi-ha-trien-vong-tin-nhiem-giua-vu-dieu-tra-hop-dong-ky-nghi-no-tang-gap-doi-len-gan-2100-ty-dong-18826121216351132.chn",
+      "summary": "Saigon Ratings lưu ý những tác động tiềm tàng của vụ việc hợp đồng kỳ nghỉ đến hoạt động kinh doanh và khả năng trả nợ của doanh nghiệp.",
+      "pub_date": "Sat, 12 Dec 26 16:35:00 +0700",
       "source_name": "CafeF Doanh Nghiệp",
       "category": "business",
       "weight": 26,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Công ty Việt Nam đưa 7.000 tấn thép sang xây \"quả sầu riêng\" khổng lồ cao 73 m giữa lòng Trung Đông",
-      "link": "https://cafef.vn/cong-ty-viet-nam-dua-7000-tan-thep-sang-xay-qua-sau-rieng-khong-lo-cao-73-m-giua-long-trung-dong-188261211143335416.chn",
-      "summary": "Công trình trị giá khoảng 18.000 tỷ đồng đã dần lộ diện với lớp vỏ được tạo thành từ 3.000 mảnh kính, dự kiến mở cửa đón khách vào năm 2027.",
-      "pub_date": "Fri, 11 Dec 26 15:31:00 +0700",
+      "title": "Viettel, FPT, CMC và VNG muốn được hoàn tiền điện đã trả theo giá cao, Bộ Công Thương phản hồi ra sao?",
+      "link": "https://cafef.vn/viettel-fpt-cmc-va-vng-muon-duoc-hoan-tien-dien-da-tra-theo-gia-cao-bo-cong-thuong-phan-hoi-ra-sao-188261212163258059.chn",
+      "summary": "Chênh lệch giữa hai biểu giá điện lên tới 56%, từng khiến một số công ty công nghệ và ngành điện phát sinh bất đồng.",
+      "pub_date": "Sat, 12 Dec 26 16:32:00 +0700",
       "source_name": "CafeF Doanh Nghiệp",
       "category": "business",
       "weight": 26,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Suối Tiên trả lại 5.500m2 đất cho TP.HCM",
-      "link": "https://cafef.vn/suoi-tien-tra-lai-5500m2-dat-cho-tphcm-188261211144055592.chn",
-      "summary": "UBND TP.HCM đã ban hành Thông báo về việc thu hồi khu đất có diện tích 5.539,7m2 tại phường Tăng Nhơn Phú của Công ty CP Du lịch Văn hóa Suối Tiên. Tiền thân của khu du lịch này là một lâm trại nuôi trăn.",
-      "pub_date": "Fri, 11 Dec 26 14:40:00 +0700",
+      "title": "Người phụ nữ bị hoãn xuất cảnh vì bỗng dưng đứng tên 3 công ty 'ma'",
+      "link": "https://cafef.vn/nguoi-phu-nu-bi-hoan-xuat-canh-vi-bong-dung-dung-ten-3-cong-ty-ma-188261212144001784.chn",
+      "summary": "Công an Hà Nội nhận hơn 100 đơn tố giác về việc bị mạo danh đăng ký kinh doanh, trong đó một phụ nữ bị lấy thông tin cá nhân lập 3 doanh nghiệp khống.",
+      "pub_date": "Sat, 12 Dec 26 15:39:00 +0700",
       "source_name": "CafeF Doanh Nghiệp",
       "category": "business",
       "weight": 26,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Thương hiệu đồ mặc nhà 10 năm tuổi sắp đóng cửa hàng cuối cùng, founder tiết lộ mỗi tháng gánh gần 100 triệu đồng chi phí",
-      "link": "https://cafef.vn/thuong-hieu-do-mac-nha-10-nam-tuoi-sap-dong-cua-hang-cuoi-cung-founder-tiet-lo-moi-thang-ganh-gan-100-trieu-dong-chi-phi-188261211143652655.chn",
-      "summary": "Tea Store - thương hiệu chuyên đồ mặc nhà, pijama tại Hà Nội quyết định thanh lý toàn bộ hàng hóa tại cửa hàng vật lý cuối cùng. Founder cho biết thương hiệu sẽ chuyển sang mô hình kinh doanh tinh gọn hơn.",
-      "pub_date": "Fri, 11 Dec 26 14:36:00 +0700",
+      "title": "Sun PhuQuoc Airways đặt mục tiêu gì cho năm 2027?",
+      "link": "https://cafef.vn/sun-phuquoc-airways-dat-muc-tieu-gi-cho-nam-2027-188261212152214373.chn",
+      "summary": "Năm 2027, Sun PhuQuoc Airways (SPA) đặt mục tiêu khai thác 62 đường bay quốc tế và 22 đường bay nội địa, đồng thời nâng đội bay gần gấp đôi lên 58 tàu, trong đó có 8 tàu thân rộng Airbus A330.",
+      "pub_date": "Sat, 12 Dec 26 15:30:00 +0700",
       "source_name": "CafeF Doanh Nghiệp",
       "category": "business",
       "weight": 26,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Công ty họ dầu khí ước doanh thu năm 2026 kỷ lục gần 14.000 tỷ đồng, lãi gấp 2,2 lần",
-      "link": "https://cafef.vn/cong-ty-ho-dau-khi-uoc-doanh-thu-nam-2026-ky-luc-gan-14000-ty-dong-lai-gap-22-lan-188261211133329219.chn",
-      "summary": "Từng ghi nhận khoản lỗ theo quý lớn nhất trong nhiều năm, doanh nghiệp chuyên phân phối khí đốt này bất ngờ đảo chiều, ước lợi nhuận cả năm vượt gần 80% kế hoạch.",
-      "pub_date": "Fri, 11 Dec 26 14:27:00 +0700",
+      "title": "Tổng Giám đốc EY Việt Nam: Có doanh nghiệp trong lĩnh vực đầu tư lớn, Chủ tịch và Tổng Giám đốc phải đi thu xếp từ 10 triệu đồng lo lương, thưởng cho nhân viên",
+      "link": "https://cafef.vn/tong-giam-doc-ey-viet-nam-co-doanh-nghiep-trong-linh-vuc-dau-tu-lon-chu-tich-va-tong-giam-doc-phai-di-thu-xep-tu-10-trieu-dong-lo-luong-thuong-cho-nhan-vien-18826121214181468.chn",
+      "summary": "Theo Tổng Giám đốc EY Việt Nam, doanh thu giúp doanh nghiệp tăng trưởng, nhưng dòng tiền mới quyết định khả năng tồn tại, đặc biệt trong bối cảnh biến động khó lường.",
+      "pub_date": "Sat, 12 Dec 26 14:18:00 +0700",
       "source_name": "CafeF Doanh Nghiệp",
       "category": "business",
       "weight": 26,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:04"
     }
   ],
   "domestic_tech": [
     {
-      "title": "Hơn 50 chủ xe BYD DM-i tham gia buổi dã ngoại cuối năm",
-      "link": "https://tinhte.vn/thread/hon-50-chu-xe-byd-dm-i-tham-gia-buoi-da-ngoai-cuoi-nam.4200168/",
-      "summary": "Ngày 12/12, cộng đồng người dùng xe Super Hybrid DM-i của BYD tại Việt Nam sẽ có buổi tập trung quy mô lớn đầu tiên. Hơn 50 gia đình chủ xe tại TP.HCM sẽ cùng gặp gỡ trong buổi dã ngoại ngoài...",
-      "pub_date": "Fri, 11 Dec 2026 08:22:52 +0000",
+      "title": "Ý nghĩa lời bài hát \"Knockin' on Heaven's Door\" - Bob Dylan hát 1973",
+      "link": "https://tinhte.vn/thread/y-nghia-loi-bai-hat-knockin-on-heavens-door-bob-dylan-hat-1973.4200225/",
+      "summary": "Bài hát viết trên máy bay Đầu năm 1973, Bob Dylan đang ở Mexico, vừa đóng phim vừa viết nhạc cho phim cao bồi Pat Garrett and Billy the Kid của đạo diễn Sam Peckinpah. Dylan vào vai một nhân vật...",
+      "pub_date": "Sat, 12 Dec 2026 11:07:24 +0000",
       "source_name": "Tinhte.vn",
       "category": "local_tech_community",
       "weight": 30,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Nhìn lại Galaxy S8 sau 10 năm: từ màn hình vô cực 18,49 triệu đồng tới nút Bixby nhường cho Gemini",
-      "link": "https://tinhte.vn/thread/nhin-lai-galaxy-s8-sau-10-nam-tu-man-hinh-vo-cuc-18-49-trieu-dong-toi-nut-bixby-nhuong-cho-gemini.4199941/",
-      "summary": "Ngày 29/3/2017, Tinhte tường thuật trực tiếp lễ ra mắt Galaxy S8 và S8+ của Samsung tại New York (Mỹ). Đó là mẫu điện thoại mang áp lực nặng nhất với Samsung thời điểm ấy, bởi hãng vừa phải thu...",
-      "pub_date": "Fri, 11 Dec 2026 11:43:42 +0000",
+      "title": "iDroid: app Android chạy iOS 27 thật, không root, tới 120 FPS, cần 8 GB RAM và 50 GB trống",
+      "link": "https://tinhte.vn/thread/idroid-app-android-chay-ios-27-that-khong-root-toi-120-fps-can-8-gb-ram-va-50-gb-trong.4200428/",
+      "summary": "Ngày 11/12, nhà phát triển Weishu (tài khoản GitHub tiann), tác giả của KernelSU, phát hành bản 0.5 của iDroid, một app Android mã nguồn mở chạy hệ điều hành iOS 27.2.1 ngay trên điện thoại...",
+      "pub_date": "Sat, 12 Dec 2026 10:41:14 +0000",
       "source_name": "Tinhte.vn",
       "category": "local_tech_community",
       "weight": 30,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Google công bố Year in Search 2026: người Việt tìm gì nhiều nhất",
-      "link": "https://tinhte.vn/thread/google-cong-bo-year-in-search-2026-nguoi-viet-tim-gi-nhieu-nhat.4199900/",
-      "summary": "Google công bố danh sách Year in Search 2026 tại Việt Nam ngày 9/12, bao quát 9 chủ đề gồm xu hướng chung, tin tức, là gì, từ vựng Gen Z, cách làm, du lịch, phim ảnh, concert và lời bài hát....",
-      "pub_date": "Fri, 11 Dec 2026 11:53:09 +0000",
+      "title": "Mitsubishi Outlander hoàn toàn mới ra mắt Việt Nam, nhập khẩu từ Nhật, giá từ 1,106 tỷ đồng",
+      "link": "https://tinhte.vn/thread/mitsubishi-outlander-hoan-toan-moi-ra-mat-viet-nam-nhap-khau-tu-nhat-gia-tu-1-106-ty-dong.4200065/",
+      "summary": "Ngày 11/12/2026, Mitsubishi Outlander hoàn toàn mới chính thức ra mắt thị trường Việt Nam với hai phiên bản Luxury và Ultimate, đều là xe nhập khẩu nguyên chiếc từ Nhật Bản. Bản Luxury có giá...",
+      "pub_date": "Sat, 12 Dec 2026 11:23:13 +0000",
       "source_name": "Tinhte.vn",
       "category": "local_tech_community",
       "weight": 30,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Đi xem màn hình Samsung Spatial Signage: Chiếc màn hình 3D giả lập đổi cách xem quảng cáo",
-      "link": "https://tinhte.vn/thread/di-xem-man-hinh-samsung-spatial-signage-chiec-man-hinh-3d-gia-lap-doi-cach-xem-quang-cao.4198293/",
-      "summary": "Hôm nay mình tới Lotte Cinema nhưng không phải để coi phim. Mình tới để xem một cái màn hình rất mới, rất đặc biệt: Samsung Spatial Signage, màn hình quảng cáo 3D không cần kính, 85 inch, đang đặt...",
-      "pub_date": "Fri, 11 Dec 2026 09:00:28 +0000",
+      "title": "So sánh iPhone Duo vs ASUS ProArt GR1X 128GB: điện thoại gập và mini PC",
+      "link": "https://tinhte.vn/thread/so-sanh-iphone-duo-vs-asus-proart-gr1x-128gb-dien-thoai-gap-va-mini-pc.4197417/",
+      "summary": "Đặt iPhone Duo và ASUS ProArt GR1X lên cùng một cái bàn là thấy ngay hai món này không cùng một thế giới. Một bên là điện thoại gập cao cấp nhất của Apple, một bên là mini PC sinh ra để chạy AI...",
+      "pub_date": "Sat, 12 Dec 2026 10:56:14 +0000",
       "source_name": "Tinhte.vn",
       "category": "local_tech_community",
       "weight": 30,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Đằng sau cái nóng 34,3°C giữa tháng 12 ở Hà Nội: El Niño mạnh nhất từ 1950 kéo dài tới đầu 2027",
-      "link": "https://tinhte.vn/thread/dang-sau-cai-nong-34-3c-giua-thang-12-o-ha-noi-el-nino-manh-nhat-tu-1950-keo-dai-toi-dau-2027.4199942/",
-      "summary": "Đầu tháng 12, đúng lúc miền Bắc bước vào chính đông, nhiều người ở Hà Nội lại phải mặc áo thun ra đường. Ngày 6/12, có tới 39 trong 87 trạm khí tượng ở Bắc Bộ ghi nhận nhiệt độ cao nhất ngày vượt...",
-      "pub_date": "Fri, 11 Dec 2026 10:56:14 +0000",
+      "title": "Apple Watch hết pin nhanh: 3 chỗ cần chỉnh, từ Màn hình luôn bật tới Chế độ nguồn điện thấp",
+      "link": "https://tinhte.vn/thread/apple-watch-het-pin-nhanh-3-cho-can-chinh-tu-man-hinh-luon-bat-toi-che-do-nguon-dien-thap.4200221/",
+      "summary": "Đồng hồ đeo từ sáng mà chưa tới tối đã báo pin yếu. Trước khi nghĩ tới chuyện pin chai, anh em có thể kiểm tra ba thứ chạy suốt ngày trên đồng hồ: Màn hình luôn bật, các tính năng đo và nhận dữ...",
+      "pub_date": "Sat, 12 Dec 2026 10:26:23 +0000",
       "source_name": "Tinhte.vn",
       "category": "local_tech_community",
       "weight": 30,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "10 năm sau ngày khai tử IE 8, 9, 10: IE còn 0,01% nhưng lõi của nó vẫn chạy trong Edge tới 2029",
-      "link": "https://tinhte.vn/thread/10-nam-sau-ngay-khai-tu-ie-8-9-10-ie-con-0-01-nhung-loi-cua-no-van-chay-trong-edge-toi-2029.4199943/",
-      "summary": "Ngày 12/1/2016, Microsoft chính thức ngừng hỗ trợ Internet Explorer 8, 9 và 10. Kể từ hôm đó, người dùng các bản này trên Windows 7 và Windows Server 2008 R2 nhận được thông báo hết vòng đời hỗ...",
-      "pub_date": "Fri, 11 Dec 2026 09:12:12 +0000",
+      "title": "Tổng hợp kết quả Tinh tế Bình chọn 2026",
+      "link": "https://tinhte.vn/thread/tong-hop-ket-qua-tinh-te-binh-chon-2026.4200318/",
+      "summary": "Cổng bình chọn Tinh tế Bình chọn 2026 (TTBC26) đã đóng vào 0h ngày 11/12, ghi nhận sự tham gia của đông đảo anh em. Trong bài này mình tổng hợp kết quả của 113 hạng mục thuộc 11 nhóm, dựa trên...",
+      "pub_date": "Sat, 12 Dec 2026 11:48:53 +0000",
       "source_name": "Tinhte.vn",
       "category": "local_tech_community",
       "weight": 30,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:04"
+    },
+    {
+      "title": "Bill Gates cảnh báo kịch bản tồi tệ khi hacker tận dụng AI",
+      "link": "https://vnexpress.net/bill-gates-canh-bao-kich-ban-toi-te-khi-hacker-tan-dung-ai-5155306.html",
+      "summary": "Bill Gates cho rằng những vụ tấn công mạng có thể sẽ xảy ra hàng tuần, khi tin tặc tiếp cận những mô hình AI ngày càng tiên tiến.",
+      "pub_date": "Sat, 12 Dec 2026 18:00:00 +0700",
+      "source_name": "VnExpress Số Hóa",
+      "category": "tech_digital",
+      "weight": 29,
+      "fetched_at": "2026-12-12 19:05"
+    },
+    {
+      "title": "Apple có thể ra bốn phiên bản iPhone Pro 2027",
+      "link": "https://vnexpress.net/apple-co-the-ra-bon-phien-ban-iphone-pro-2027-5154808.html",
+      "summary": "Apple được cho là sẽ công bố song song hai phiên bản iPhone Pro và Pro Max với màn hình phẳng và hai điện thoại có màn hình cong bốn cạnh.",
+      "pub_date": "Sat, 12 Dec 2026 15:00:00 +0700",
+      "source_name": "VnExpress Số Hóa",
+      "category": "tech_digital",
+      "weight": 29,
+      "fetched_at": "2026-12-12 19:05"
+    },
+    {
+      "title": "Tàu Voyager 1 nối lại liên lạc với Trái Đất sau 4 tuần im lặng",
+      "link": "https://vnexpress.net/tau-voyager-1-noi-lai-lien-lac-voi-trai-dat-sau-4-tuan-im-lang-5155352.html",
+      "summary": "Voyager 1 bắt đầu chuyển dữ liệu về Trái Đất sau gần một tháng mất kết nối do sự cố bắt nguồn từ lỗi máy tính.",
+      "pub_date": "Sat, 12 Dec 2026 13:42:19 +0700",
+      "source_name": "VnExpress Số Hóa",
+      "category": "tech_digital",
+      "weight": 29,
+      "fetched_at": "2026-12-12 19:05"
+    },
+    {
+      "title": "iPhone Duo vẫn hoạt động sau một triệu lần gập mở",
+      "link": "https://vnexpress.net/iphone-duo-van-hoat-dong-sau-mot-trieu-lan-gap-mo-5154390.html",
+      "summary": "iPhone Duo, điện thoại màn hình gập của Apple, hoạt động ổn định sau hơn một triệu lần gập thử nghiệm, tương đương 27 năm sử dụng thực tế.",
+      "pub_date": "Sat, 12 Dec 2026 10:00:00 +0700",
+      "source_name": "VnExpress Số Hóa",
+      "category": "tech_digital",
+      "weight": 29,
+      "fetched_at": "2026-12-12 19:05"
+    },
+    {
+      "title": "CEO Anthropic: 'Huang, Zuckerberg không hiểu bản chất AI'",
+      "link": "https://vnexpress.net/ceo-anthropic-huang-zuckerberg-khong-hieu-ban-chat-ai-5155136.html",
+      "summary": "CEO Anthropic Dario Amodei bày tỏ lo ngại rằng nhiều lãnh đạo trong lĩnh vực công nghệ truyền thống không hiểu bản chất AI, vốn phức tạp và khó lường.",
+      "pub_date": "Sat, 12 Dec 2026 07:00:00 +0700",
+      "source_name": "VnExpress Số Hóa",
+      "category": "tech_digital",
+      "weight": 29,
+      "fetched_at": "2026-12-12 19:05"
+    },
+    {
+      "title": "7 dấu mốc đưa điện toán lượng tử tiến gần thực tế năm 2026",
+      "link": "https://vnexpress.net/7-dau-moc-dua-dien-toan-luong-tu-tien-gan-thuc-te-nam-2026-5153853.html",
+      "summary": "Sau nhiều năm đối mặt với những rào cản, điện toán lượng tử ghi nhận loạt đột phá trong năm 2026, mở ra triển vọng ứng dụng thực tế.",
+      "pub_date": "Sat, 12 Dec 2026 05:00:00 +0700",
+      "source_name": "VnExpress Số Hóa",
+      "category": "tech_digital",
+      "weight": 29,
+      "fetched_at": "2026-12-12 19:05"
     }
   ],
   "international_macro": [
     {
-      "title": "Tổng thống Trump mời tân Thủ tướng Israel tới Nhà Trắng",
-      "link": "https://tuoitre.vn/tong-thong-trump-moi-tan-thu-tuong-israel-toi-nha-trang-100261211160706813.htm",
-      "summary": "Tổng thống Mỹ Donald Trump cho biết ông đã mời tân Thủ tướng Israel Gadi Eisenkot đến Nhà Trắng để hội đàm.",
-      "pub_date": "12/11/2026 4:27:00 PM",
+      "title": "Hàng chục nghìn người Mỹ sẽ tuần hành đòi công lý cho đầu bếp gốc Hoa",
+      "link": "https://vnexpress.net/hang-chuc-nghin-nguoi-my-se-tuan-hanh-doi-cong-ly-cho-dau-bep-goc-hoa-5155439.html",
+      "summary": "Hàng chục nghìn người tại 85 thành phố Mỹ sẽ xuống đường để đòi công lý cho Jacky Liang và thể hiện sức mạnh đoàn kết của cộng đồng người gốc Á.",
+      "pub_date": "Sat, 12 Dec 2026 17:15:07 +0700",
+      "source_name": "VnExpress Thế Giới",
+      "category": "world_geopolitics",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:05"
+    },
+    {
+      "title": "Nhà máy thuốc súng nổ dữ dội, cả thị trấn sơ tán",
+      "link": "https://vnexpress.net/nha-may-thuoc-sung-no-du-doi-ca-thi-tran-so-tan-5155411.html",
+      "summary": "Nhà máy thuốc súng ở ngoại ô thủ đô Belgrade phát nổ dữ dội, khiến hàng trăm người bị thương, buộc thị trấn 6.000 dân gần đó phải sơ tán.",
+      "pub_date": "Sat, 12 Dec 2026 14:54:26 +0700",
+      "source_name": "VnExpress Thế Giới",
+      "category": "world_geopolitics",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:05"
+    },
+    {
+      "title": "Tổng thống Trump: Đã đến lúc ông Netanyahu rời đi",
+      "link": "https://vnexpress.net/tong-thong-trump-da-den-luc-ong-netanyahu-roi-di-5155280.html",
+      "summary": "Tổng thống Trump hoan nghênh ông Eisenkot thay thế ông Netanyahu, cho rằng tân Thủ tướng sẽ giúp quan hệ của Israel với thế giới trở nên tốt hơn.",
+      "pub_date": "Sat, 12 Dec 2026 14:11:00 +0700",
+      "source_name": "VnExpress Thế Giới",
+      "category": "world_geopolitics",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:05"
+    },
+    {
+      "title": "Vòng xoáy pháp lý cản trở ông Netanyahu giành lại ghế thủ tướng Israel",
+      "link": "https://vnexpress.net/vong-xoay-phap-ly-can-tro-ong-netanyahu-gianh-lai-ghe-thu-tuong-israel-5155276.html",
+      "summary": "Cựu thủ tướng Netanyahu đang đối mặt hàng loạt thách thức pháp lý và chính trị, phủ bóng đen lên tham vọng tái xuất chính trường của ông.",
+      "pub_date": "Sat, 12 Dec 2026 12:15:48 +0700",
+      "source_name": "VnExpress Thế Giới",
+      "category": "world_geopolitics",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:05"
+    },
+    {
+      "title": "Trung Quốc khoe nhà bảo vệ tiêm kích J-20 khỏi bom xuyên phá",
+      "link": "https://vnexpress.net/trung-quoc-khoe-nha-bao-ve-tiem-kich-j-20-khoi-bom-xuyen-pha-5155285.html",
+      "summary": "Trung Quốc giới thiệu nhà chứa máy bay kiên cố, được thiết kế để bảo vệ tiêm kích khỏi các loại bom xuyên phá nặng đến 2,3 tấn.",
+      "pub_date": "Sat, 12 Dec 2026 11:06:51 +0700",
+      "source_name": "VnExpress Thế Giới",
+      "category": "world_geopolitics",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:05"
+    },
+    {
+      "title": "Bán đấu giá bảo kiếm của Napoleon kèm điều kiện cấm rời Pháp",
+      "link": "https://vnexpress.net/ban-dau-gia-bao-kiem-cua-napoleon-kem-dieu-kien-cam-roi-phap-5155336.html",
+      "summary": "Thanh kiếm Napoleon Bonaparte mang theo trong trận Marengo năm 1800 được bán với giá 3,4 triệu USD kèm điều kiện không được mang ra khỏi Pháp.",
+      "pub_date": "Sat, 12 Dec 2026 11:05:28 +0700",
+      "source_name": "VnExpress Thế Giới",
+      "category": "world_geopolitics",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:05"
+    },
+    {
+      "title": "Nổ nhà máy sản xuất thuốc nổ ở Serbia, hơn 700 người bị thương, nhiều người chết",
+      "link": "https://tuoitre.vn/no-nha-may-san-xuat-thuoc-no-o-serbia-hon-700-nguoi-bi-thuong-nhieu-nguoi-chet-10026121215541364.htm",
+      "summary": "Vụ nổ nghiêm trọng ở Serbia đã phá hủy nhà máy sản xuất thuốc nổ ở Serbia và khu dân cư lân cận. Hơn 700 người bị thương, nhiều người chết.",
+      "pub_date": "12/12/2026 5:31:00 PM",
       "source_name": "Tuổi Trẻ Thế Giới",
       "category": "world_geopolitics",
       "weight": 29,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Tổng Bí thư, Chủ tịch Trung Quốc Tập Cận Bình sẽ tham dự hội nghị G20 tại Mỹ",
-      "link": "https://tuoitre.vn/tong-bi-thu-chu-tich-trung-quoc-tap-can-binh-se-tham-du-hoi-nghi-g20-tai-my-100261211153457488.htm",
-      "summary": "Bộ Ngoại giao Trung Quốc xác nhận Tổng Bí thư, Chủ tịch Trung Quốc Tập Cận Bình sẽ đến thành phố Miami (bang Florida, Mỹ) để dự hội nghị thượng đỉnh G20.",
-      "pub_date": "12/11/2026 3:47:00 PM",
+      "title": "Chủ tịch Quốc hội Trần Thanh Mẫn gặp gỡ cộng đồng người Việt Nam tại Nga",
+      "link": "https://tuoitre.vn/chu-tich-quoc-hoi-tran-thanh-man-gap-go-cong-dong-nguoi-viet-nam-tai-nga-100261212143515102.htm",
+      "summary": "Chủ tịch Quốc hội mong cộng đồng 80.000 người Việt Nam tại Nga phát huy vai trò cầu nối, góp phần củng cố và phát triển quan hệ Việt - Nga.",
+      "pub_date": "12/12/2026 5:15:00 PM",
       "source_name": "Tuổi Trẻ Thế Giới",
       "category": "world_geopolitics",
       "weight": 29,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Robot Trung Quốc đấu võ MMA khiến hàng ngàn kỹ sư SpaceX phải mắt tròn, mắt dẹt",
-      "link": "https://tuoitre.vn/robot-trung-quoc-dau-vo-mma-khien-hang-ngan-ky-su-spacex-phai-mat-tron-mat-det-100261211152631171.htm",
-      "summary": "Hai robot hình người liên tục đấm, đá, thậm chí bật nhảy tung cú đá vào đối thủ trong màn trình diễn trước hàng ngàn nhân viên SpaceX tại Texas, Mỹ.",
-      "pub_date": "12/11/2026 3:37:00 PM",
+      "title": "Tổng lãnh sự Trung Quốc tại TP.HCM: Mỗi tô phở là sự hài hòa giữa núi sông và con người",
+      "link": "https://tuoitre.vn/tong-lanh-su-trung-quoc-tai-tphcm-mot-to-pho-la-su-hai-hoa-giua-nui-song-va-con-nguoi-100261212120406743.htm",
+      "summary": "Tổng lãnh sự Trung Quốc tại TP.HCM đánh giá cao những giá trị văn hóa, dưỡng sinh và triết lý ngũ hành được gửi gắm trong món phở.",
+      "pub_date": "12/12/2026 3:34:00 PM",
       "source_name": "Tuổi Trẻ Thế Giới",
       "category": "world_geopolitics",
       "weight": 29,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Mất ghế Thủ tướng, ông Netanyahu đối mặt pháp đình",
-      "link": "https://tuoitre.vn/mat-ghe-thu-tuong-ong-netanyahu-doi-mat-phap-dinh-100261211151351637.htm",
-      "summary": "Ông Netanyahu đang phải đối mặt với phiên tòa xét xử tham nhũng và lệnh truy nã của Tòa án Hình sự quốc tế.",
-      "pub_date": "12/11/2026 3:32:00 PM",
+      "title": "Mỹ muốn viện trợ lượng thuốc trị giá 200-300 triệu USD cho Iran",
+      "link": "https://tuoitre.vn/my-muon-vien-tro-luong-thuoc-tri-gia-200-300-trieu-usd-cho-iran-100261212120533263.htm",
+      "summary": "Chính quyền Mỹ đề nghị tạo điều kiện vận chuyển tới Iran lượng thuốc trị giá 200 - 300 triệu USD, trong bối cảnh dịch cúm lan rộng ở quốc gia Tây Á này.",
+      "pub_date": "12/12/2026 2:50:00 PM",
       "source_name": "Tuổi Trẻ Thế Giới",
       "category": "world_geopolitics",
       "weight": 29,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Dario Amodei - điềm lành hay điềm dữ cho tương lai nhân loại?",
-      "link": "https://tuoitre.vn/dario-amodei-diem-lanh-hay-diem-du-cho-tuong-lai-nhan-loai-100261211130014163.htm",
-      "summary": "Dario Amodei, 'Nhân vật của năm 2026', chính là ẩn số mâu thuẫn kỳ lạ nhất của thời đại.",
-      "pub_date": "12/11/2026 1:33:00 PM",
+      "title": "Mỗi cái tên khí tài tại Triển lãm Quốc phòng quốc tế Việt Nam 2026 đều mang theo câu chuyện",
+      "link": "https://tuoitre.vn/moi-cai-ten-khi-tai-tai-trien-lam-quoc-phong-quoc-te-viet-nam-2026-deu-mang-theo-cau-chuyen-100261212122048617.htm",
+      "summary": "Bên cạnh dàn khí tài do Việt Nam sản xuất mang tên Cổ Loa, Sông Mã, Vân Phong…, Triển lãm Quốc phòng 2026 còn quy tụ nhiều vũ khí quốc tế sở hữu tên gọi đầy thú vị.",
+      "pub_date": "12/12/2026 2:34:00 PM",
       "source_name": "Tuổi Trẻ Thế Giới",
       "category": "world_geopolitics",
       "weight": 29,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Các chính đảng tại Đuma Quốc gia Nga đều ủng hộ phát triển quan hệ với Việt Nam",
-      "link": "https://tuoitre.vn/cac-chinh-dang-tai-duma-quoc-gia-nga-deu-ung-ho-phat-trien-quan-he-voi-viet-nam-10026121112540569.htm",
-      "summary": "Chủ tịch Đuma Quốc gia, Quốc hội Liên bang Nga Vyacheslav Volodin đã có cuộc hội đàm với Chủ tịch Quốc hội Trần Thanh Mẫn vào ngày 10-12.",
-      "pub_date": "12/11/2026 1:16:00 PM",
+      "title": "Cựu chiến binh 97 tuổi tự hào với khí tài hiện đại, người trẻ bất ngờ với tên lửa",
+      "link": "https://tuoitre.vn/cuu-chien-binh-97-tuoi-tu-hao-voi-khi-tai-hien-dai-nguoi-tre-bat-ngo-voi-ten-lua-100261212063737006.htm",
+      "summary": "Triển lãm Quốc phòng quốc tế Việt Nam 2026 tại sân bay Gia Lâm (Hà Nội) từ ngày 10 đến 13-12. Từ hôm nay (12-12), triển lãm chính thức mở cửa miễn phí, thu hút hàng vạn người dân và khách tham quan đến trải nghiệm, tìm hiểu các sản phẩm quốc phòng.",
+      "pub_date": "12/12/2026 2:06:00 PM",
       "source_name": "Tuổi Trẻ Thế Giới",
       "category": "world_geopolitics",
       "weight": 29,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-      "link": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-      "summary": "Oil prices fell sharply on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
-      "pub_date": "Fri, 11 Dec 2026 10:43:59 GMT",
+      "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+      "link": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+      "summary": "Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.",
+      "pub_date": "Fri, 11 Dec 2026 22:29:18 GMT",
       "source_name": "CNBC Economy",
       "category": "global_economy",
       "weight": 29,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
-      "link": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
-      "summary": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation.",
-      "pub_date": "Fri, 11 Dec 2026 11:34:51 GMT",
+      "title": "Senate passes funding bill, averting government shutdown with hours to spare",
+      "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+      "summary": "The government funding bill will extend funding at current levels through March 2027.",
+      "pub_date": "Sat, 12 Dec 2026 02:05:02 GMT",
       "source_name": "CNBC Economy",
       "category": "global_economy",
       "weight": 29,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
-      "link": "https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html",
-      "summary": "Football lovers are using the third quarter of the year to plug back into TV — and overturn historical cord-cutting trends.",
-      "pub_date": "Fri, 11 Dec 2026 11:34:34 GMT",
+      "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
+      "link": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+      "summary": "CNBC analysis finds a large concentration of Kalshi block trades involved sports contracts as institutions use the platform to hedge event-specific risks.",
+      "pub_date": "Sat, 12 Dec 2026 11:05:01 GMT",
       "source_name": "CNBC Economy",
       "category": "global_economy",
       "weight": 29,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
-      "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-      "summary": "Lawmakers on the House Intelligence Committee said they didn't like what they hard from Nvidia's Jensen Huang in his closed-door testimony.",
-      "pub_date": "Thu, 10 Dec 2026 22:53:34 GMT",
+      "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+      "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+      "summary": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.",
+      "pub_date": "Fri, 11 Dec 2026 21:41:41 GMT",
       "source_name": "CNBC Economy",
       "category": "global_economy",
       "weight": 29,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
-      "link": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
-      "summary": "The plan allocates $700 million to two Tennessee plants and $700 million to Nissan’s Canton, Mississippi, assembly plant.",
-      "pub_date": "Fri, 11 Dec 2026 09:00:01 GMT",
+      "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
+      "link": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
+      "summary": "European startups are raising capital for batteries, storage and synthetic fuels as AI power demand and clean-tech supply risks grow.",
+      "pub_date": "Sat, 12 Dec 2026 06:00:01 GMT",
       "source_name": "CNBC Economy",
       "category": "global_economy",
       "weight": 29,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
       "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
       "link": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
       "summary": "Cyber shortcomings appeared to allow a hacker access to passport scans, biometric data and travel records of dozens of high-profile people.",
-      "pub_date": "Fri, 11 Dec 2026 10:58:42 GMT",
+      "pub_date": "Fri, 11 Dec 2026 12:59:15 GMT",
       "source_name": "CNBC Economy",
       "category": "global_economy",
       "weight": 29,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-      "link": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-      "summary": "Oil prices fell sharply on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
-      "pub_date": "Fri, 11 Dec 2026 10:43:59 GMT",
+      "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+      "link": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+      "summary": "Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.",
+      "pub_date": "Fri, 11 Dec 2026 22:29:18 GMT",
       "source_name": "CNBC World News",
       "category": "world_politics",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
-      "link": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
-      "summary": "The White House has opposed the resolution, claiming \"immediate, material risks to U.S. forces and missions.\"",
-      "pub_date": "Fri, 11 Dec 2026 07:26:54 GMT",
+      "title": "Senate passes funding bill, averting government shutdown with hours to spare",
+      "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+      "summary": "The government funding bill will extend funding at current levels through March 2027.",
+      "pub_date": "Sat, 12 Dec 2026 02:05:02 GMT",
       "source_name": "CNBC World News",
       "category": "world_politics",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
-      "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-      "summary": "Lawmakers on the House Intelligence Committee said they didn't like what they hard from Nvidia's Jensen Huang in his closed-door testimony.",
-      "pub_date": "Thu, 10 Dec 2026 22:53:34 GMT",
+      "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
+      "link": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
+      "summary": "European startups are raising capital for batteries, storage and synthetic fuels as AI power demand and clean-tech supply risks grow.",
+      "pub_date": "Sat, 12 Dec 2026 06:00:01 GMT",
       "source_name": "CNBC World News",
       "category": "world_politics",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Indian investors pull out from domestic stock market as foreign capital makes record comeback",
-      "link": "https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html",
-      "summary": "Local investors play a significant role in Indian equity markets, together owning more than 43% of the free float market cap of companies listed on India's major exchange.",
-      "pub_date": "Fri, 11 Dec 2026 07:02:01 GMT",
+      "title": "A pro-business mayor is shaking up France’s presidential race",
+      "link": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html",
+      "summary": "David Lisnard wants to take an \"Elon Musk-like axe to the French state.\"",
+      "pub_date": "Sat, 12 Dec 2026 11:17:34 GMT",
       "source_name": "CNBC World News",
       "category": "world_politics",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
-      "link": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
-      "summary": "Cyber shortcomings appeared to allow a hacker access to passport scans, biometric data and travel records of dozens of high-profile people.",
-      "pub_date": "Fri, 11 Dec 2026 10:58:42 GMT",
+      "title": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
+      "link": "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html",
+      "summary": "About $107 billion in middle-market private credit loans comes due in 2027, nearly four times the 2026 total, as weaker borrowers face tougher lending terms.",
+      "pub_date": "Fri, 11 Dec 2026 12:03:29 GMT",
       "source_name": "CNBC World News",
       "category": "world_politics",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
-      "link": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
-      "summary": "The IEA cut its 2027 global oil supply forecast by 1.3 million barrels per day, citing rising security risks and a lack of OPEC+ production targets.",
-      "pub_date": "Fri, 11 Dec 2026 10:32:28 GMT",
+      "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+      "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+      "summary": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.",
+      "pub_date": "Fri, 11 Dec 2026 21:41:41 GMT",
       "source_name": "CNBC World News",
       "category": "world_politics",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-      "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-      "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
-      "pub_date": "Fri, 11 Dec 2026 11:40:39 GMT",
+      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+      "summary": "A number of people are dead and hundreds injured, local officials say.",
+      "pub_date": "Sat, 12 Dec 2026 11:33:13 GMT",
       "source_name": "BBC World News",
       "category": "world_geopolitics",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-      "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
-      "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
-      "pub_date": "Fri, 11 Dec 2026 00:12:22 GMT",
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+      "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+      "pub_date": "Sat, 12 Dec 2026 01:25:30 GMT",
       "source_name": "BBC World News",
       "category": "world_geopolitics",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
-      "link": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
-      "summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
-      "pub_date": "Fri, 11 Dec 2026 00:42:04 GMT",
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+      "pub_date": "Sat, 12 Dec 2026 11:25:39 GMT",
       "source_name": "BBC World News",
       "category": "world_geopolitics",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
-      "link": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
-      "summary": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.",
-      "pub_date": "Thu, 10 Dec 2026 23:43:05 GMT",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+      "pub_date": "Sat, 12 Dec 2026 11:14:55 GMT",
       "source_name": "BBC World News",
       "category": "world_geopolitics",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-      "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
-      "pub_date": "Fri, 11 Dec 2026 04:17:38 GMT",
+      "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+      "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
+      "pub_date": "Sat, 12 Dec 2026 07:42:08 GMT",
       "source_name": "BBC World News",
       "category": "world_geopolitics",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-      "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-      "pub_date": "Fri, 11 Dec 2026 11:15:53 GMT",
+      "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
+      "link": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
+      "summary": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.",
+      "pub_date": "Fri, 11 Dec 2026 17:48:41 GMT",
       "source_name": "BBC World News",
       "category": "world_geopolitics",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     }
   ],
   "international_tech": [
     {
-      "title": "Prices and chipsets for the entire Realme 17 series leak",
-      "link": "https://www.gsmarena.com/prices_and_chipsets_for_the_entire_realme_17_series_leak-news-75867.php",
-      "summary": "Realme officially confirmed the Realme 17 Ultra a couple of days ago, and a leak from the same day pointed to a January 2027 India launch for the standard Realme 17 5G. Today, a tipster on X has shared how much he expects the three main members of the Realme 17 series to cost in ...",
-      "pub_date": "Fri, 11 Dec 2026 12:43:02 +0100",
+      "title": "Deals: Pixel 11 Pro and Pixel 11 Pro XL are up to 20% off, come with a free Pixel Watch 5",
+      "link": "https://www.gsmarena.com/deals_pixel_11_pro_and_pixel_11_pro_xl_are_up_to_20_off_come_with_a_free_pixel_watch_5-news-75880.php",
+      "summary": "Amazon UK will throw in a free Pixel Watch 5 if you buy a Pixel 11 Pro or 11 Pro XL. It’s the Wi-Fi version of the watch, but you can pick between the 41mm and the 45mm versions – these normally cost £370 and £400, respectively. Pixel 11 Pro and Pixel 11 Pro XL • The Pixel 11 fam...",
+      "pub_date": "Sat, 12 Dec 2026 12:12:02 +0100",
       "source_name": "GSMArena",
       "category": "mobile_hardware",
       "weight": 30,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Huawei MatePad Air Z goes global",
-      "link": "https://www.gsmarena.com/huawei_matepad_air_z_goes_global-news-75871.php",
-      "summary": "Yesterday Huawei introduced a plethora of devices for the global market, including its Pura X Max foldable, Watch Air and three pairs of wireless earbuds. But those were not the only devices that took the stage, as we also got the global launch of the MatePad Air Z tablet. This o...",
-      "pub_date": "Fri, 11 Dec 2026 11:39:02 +0100",
+      "title": "Samsung may use Exynos more as Qualcomm and MediaTek chips get pricier",
+      "link": "https://www.gsmarena.com/samsung_may_use_exynos_more_as_qualcomm_and_mediatek_chips_get_pricier-news-75881.php",
+      "summary": "Rising memory prices have already been pushing up the cost of building smartphones, and now mobile chipset prices are climbing as well. According to Counterpoint Research, the latest flagship chipsets from Qualcomm and MediaTek have become more than 20% more expensive than their ...",
+      "pub_date": "Sat, 12 Dec 2026 09:39:02 +0100",
       "source_name": "GSMArena",
       "category": "mobile_hardware",
       "weight": 30,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Xiaomi to be the first to use Qualcomm's Firewheel AI coprocessor",
-      "link": "https://www.gsmarena.com/xiaomi_to_be_the_first_to_use_qualcomms_firewheel_ai_coprocessor-news-75864.php",
-      "summary": "Earlier this month, Qualcomm CEO Cristiano Amon revealed that the company will announce a dedicated AI coprocessor for phones and tablets at Mobile World Congress in March. Leaks have since named it CPN3050, codenamed \"Firewheel\", and said it comes with its own co-packaged memory...",
-      "pub_date": "Fri, 11 Dec 2026 10:36:02 +0100",
+      "title": "Motorola Signature 27 gets taken apart on video, here's how repairable it is",
+      "link": "https://www.gsmarena.com/motorola_signature_27_gets_taken_apart_on_video_heres_how_repairable_it_is-news-75882.php",
+      "summary": "The Motorola Signature 27 has been available for a few weeks now, so it's time for the YouTube channel PBKreviews to take it apart on video to show what's inside and how easy it is to repair. Spoiler alert: the phone gets a repairability score of 6.5 out of 10. It gets 1.5/2 for ...",
+      "pub_date": "Sat, 12 Dec 2026 07:07:02 +0100",
       "source_name": "GSMArena",
       "category": "mobile_hardware",
       "weight": 30,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "WhatsApp introduces Sound Stickers",
-      "link": "https://www.gsmarena.com/whatsapp_introduces_sound_stickers-news-75857.php",
-      "summary": "After the Sound Stickers rolled out to WhatsApp beta users some time ago, the company is officially introducing them to everyone. Sound Stickers are exactly what they sound like - stickers with sounds. The app allows you to convert videos into stickers and retain the video's orig...",
-      "pub_date": "Fri, 11 Dec 2026 09:33:02 +0100",
+      "title": "vivo S70 Flagship Edition's key specs confirmed ahead of launch",
+      "link": "https://www.gsmarena.com/vivo_s70_flagship_editions_key_specs_confirmed_ahead_of_launch-news-75878.php",
+      "summary": "The vivo S70 and S70 Flagship Edition are set to debut in China on December 14. Ahead of the launch, vivo has revealed the lineup's design and color options, and has now shared some of the key specs of the Flagship Edition. In a post on Weibo, vivo confirmed that the S70 Flagship...",
+      "pub_date": "Sat, 12 Dec 2026 04:31:02 +0100",
       "source_name": "GSMArena",
       "category": "mobile_hardware",
       "weight": 30,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Huawei teases the global launch of the Mate X8",
-      "link": "https://www.gsmarena.com/huawei_teases_the_global_launch_of_the_mate_x8-news-75862.php",
-      "summary": "Huawei's star of the day is the now-globally available Pura X Max (review out now!), but Huawei also had time to tease its conventional book style foldable, the Mate X8. The teaser on X focuses on the Mate X8's bigger, brighter, and flatter folding display. It's now a tandem OLED...",
-      "pub_date": "Fri, 11 Dec 2026 08:31:02 +0100",
+      "title": "Google Fitbit Air gets 12 new sports modes and improved tracking",
+      "link": "https://www.gsmarena.com/google_fitbit_air_gets_12_new_sports_modes_and_improved_tracking-news-75875.php",
+      "summary": "Google's screenless fitness tracker, the Fitbit Air, is getting several new sports modes and improved activity tracking with its latest software update. The update adds 12 new sports modes, including badminton, basketball, baseball, boxing, cricket, mountain biking, padel, pickle...",
+      "pub_date": "Sat, 12 Dec 2026 02:01:02 +0100",
       "source_name": "GSMArena",
       "category": "mobile_hardware",
       "weight": 30,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "OnePlus Turbo 7 Pro's design and colors revealed, to offer a pin connected fan",
-      "link": "https://www.gsmarena.com/oneplus_turbo_7_pros_design_and_colors_revealed_to_offer_a_pin_connected_fan-news-75855.php",
-      "summary": "We've been hearing quite a bit about the OnePlus Turbo 7 and Turbo 7 Pro lately, and the brand has now officially confirmed several details about the Pro model. OnePlus has revealed its design, color options, and details about a unique cooling accessory for the phone. The OnePlus...",
-      "pub_date": "Fri, 11 Dec 2026 07:02:03 +0100",
+      "title": "Samsung Galaxy Z Fold9 series to have a thinner design and a bigger battery",
+      "link": "https://www.gsmarena.com/samsung_galaxy_z_fold9_series_bigger_battery_thinner_design_tipped-news-75870.php",
+      "summary": "Multiple reports have suggested that next year's Galaxy Z Fold9 and Galaxy Z Fold9 Ultra will have the same cameras as their predecessors. While that's disappointing, the Fold9 series will improve in two areas: battery and thickness. According to a post on Naver by tipster Lanzuk...",
+      "pub_date": "Fri, 11 Dec 2026 23:59:02 +0100",
       "source_name": "GSMArena",
       "category": "mobile_hardware",
       "weight": 30,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "After outcry, Chamberlain decides it doesn’t own your data",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-      "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it...",
-      "pub_date": "2026-12-11T04:07:13-05:00",
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the late...",
+      "pub_date": "2026-12-11T17:14:33-05:00",
       "source_name": "The Verge Tech",
       "category": "tech_general",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
-      "link": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
-      "summary": "Big Walk games studio House House just won the Games for Impact award at The Game Awards, and developer Jake Strasser had a message for the crowd that received 25 seconds of applause: \"Free Palestine.\" After giving the audience nearly half a minute to clap and shout, he added a c...",
-      "pub_date": "2026-12-10T23:51:12-05:00",
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, ...",
+      "pub_date": "2026-12-11T18:13:05-05:00",
       "source_name": "The Verge Tech",
       "category": "tech_general",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Fallout season 3 streams in the summer",
-      "link": "https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video",
-      "summary": "It's looking like a post-apocalyptic summer in 2027. Amazon revealed that season 3 of its live-action Fallout series will debut next summer, and we also got a very brief teaser trailer hinting at what's in store. It's less than a minute long, but the clip shows the main cast of c...",
-      "pub_date": "2026-12-10T21:38:12-05:00",
+      "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
+      "link": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
+      "summary": "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the front of the card, as highlighted in the image above), microSD ...",
+      "pub_date": "2026-12-11T16:31:25-05:00",
       "source_name": "The Verge Tech",
       "category": "tech_general",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "The next BioShock is a new shooter called Memento Mori",
-      "link": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake",
-      "summary": "BioShock is back in a big way. At The Game Awards, 2K announced details about two upcoming BioShock titles: a new game called BioShock Memento Mori and a remake of the original that kicked off the franchise. Memento Mori doesn't have a release window, but the remake is set to lau...",
-      "pub_date": "2026-12-10T21:12:06-05:00",
+      "title": "Matic is making a robot with arms",
+      "link": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+      "summary": "The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline \"A helping hand.\" An accompanying image reveals the robo...",
+      "pub_date": "2026-12-11T15:51:33-05:00",
       "source_name": "The Verge Tech",
       "category": "tech_general",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "The Game Awards 2026: All the biggest news and trailers",
-      "link": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements",
-      "summary": "Another edition of The Game Awards has come and gone, and this year it was a jam-packed showcase in more ways than one. Big Walk developer House House made headlines not just by winning awards, but by using the opportunity onstage to say “Free Palestine” and call for a boycott of...",
-      "pub_date": "2026-12-10T23:29:36-05:00",
+      "title": "The Verge’s 2026 holiday gift guide",
+      "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direc...",
+      "pub_date": "2026-12-11T15:07:14-05:00",
       "source_name": "The Verge Tech",
       "category": "tech_general",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "The Odyssey 4K Blu-ray is supposed to look that way",
-      "link": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
-      "summary": "Christopher Nolan isn't a stranger to criticism when it comes to the choices made for the disc releases of his films. Even some theatrical decisions have sent the internet into rage: Tenet's dialogue was criticized for being low in the mix, and I remember missing most of what Tom...",
-      "pub_date": "2026-12-10T17:12:43-05:00",
+      "title": "Resident Evil Requiem is half off for the first time for a few more hours",
+      "link": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
+      "summary": "The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until 8:00PM ET. Originally $69.99, it’s down to $34.99 on PlayStation 5, Xbox Series X, and on Nintendo Switch 2 (Game-Key Card) at A...",
+      "pub_date": "2026-12-11T14:28:01-05:00",
       "source_name": "The Verge Tech",
       "category": "tech_general",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Galaxy Z Fold 9 could somehow fit a bigger battery while getting slimmer",
-      "link": "https://www.androidauthority.com/fold-9-battery-slim-rumor-3745568/",
-      "summary": "The Galaxy Z Fold 9's battery could cross the 5,000mAh mark, leaker claims.",
-      "pub_date": "Fri, 11 Dec 2026 11:27:08 +0000",
+      "title": "I tested three of the best flagship phone batteries, and I’d pick the Pixel 11 Pro XL",
+      "link": "https://www.androidauthority.com/iphone-galaxy-pixel-battery-test-3744670/",
+      "summary": "The iPhone 18 Pro Max has the biggest battery, but can it outlast the latest Pixel and Galaxy?",
+      "pub_date": "Sat, 12 Dec 2026 11:00:23 +0000",
       "source_name": "Android Authority",
       "category": "android_specialized",
       "weight": 27,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Google Play Store is making biometric purchase verification the default on Android",
-      "link": "https://www.androidauthority.com/google-play-store-biometric-purchase-verification-3745519/",
-      "summary": "The change will take effect over the coming weeks.",
-      "pub_date": "Fri, 11 Dec 2026 09:46:40 +0000",
+      "title": "Google is shutting down the Nest app: Do these 3 things before January 25",
+      "link": "https://www.androidauthority.com/google-nest-shutdown-january-25-3744851/",
+      "summary": "Once your data is safely backed up, there is no harm in letting Google handle the final device transfer.",
+      "pub_date": "Sat, 12 Dec 2026 10:00:44 +0000",
       "source_name": "Android Authority",
       "category": "android_specialized",
       "weight": 27,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Peanuts Native 0.2.0 brings Red Dead Redemption and 43 other Switch games to Android",
-      "link": "https://www.androidauthority.com/peanuts-native-0-2-0-switch-games-android-3745529/",
-      "summary": "The \"Peanut Butter\" update expands its game library to 197 titles alongside UI and controller upgrades.",
-      "pub_date": "Fri, 11 Dec 2026 09:41:24 +0000",
+      "title": "OpenAI launches GPT-6.3 Astra with new ways to understand sound and video",
+      "link": "https://www.androidauthority.com/gpt-6-3-astra-3745840/",
+      "summary": "OpenAI calls new GPT-6.3 Astra its fastest frontier model yet.",
+      "pub_date": "Fri, 11 Dec 2026 23:15:20 +0000",
       "source_name": "Android Authority",
       "category": "android_specialized",
       "weight": 27,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "YouTube’s custom app icons are reaching more people, but they’re still a Premium perk",
-      "link": "https://www.androidauthority.com/youtube-premium-app-icon-3745530/",
-      "summary": "You can now choose from eight YouTube icons, so long as you pay for Premium.",
-      "pub_date": "Fri, 11 Dec 2026 09:40:26 +0000",
+      "title": "Pixel 11 Pro 512GB is still $350 off at its Black Friday price",
+      "link": "https://www.androidauthority.com/pixel-11-pro-512gb-deal-3745837/",
+      "summary": "The 512GB Google Pixel 11 Pro is still 29% off on Amazon, holding its Black Friday price.",
+      "pub_date": "Fri, 11 Dec 2026 21:42:55 +0000",
       "source_name": "Android Authority",
       "category": "android_specialized",
       "weight": 27,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "ZWO marks its 15-year journey under the stars with up to 30% off its astrophotography gear",
-      "link": "https://www.androidauthority.com/zwo-15th-anniversary-sale-3745101/",
-      "summary": "We look back at how ZWO got started and highlight the best anniversary deals available right now.",
-      "pub_date": "Fri, 11 Dec 2026 09:25:29 +0000",
+      "title": "Qualcomm’s dedicated AI chip could debut in a Xiaomi phone destined for global markets",
+      "link": "https://www.androidauthority.com/xiaomi-qualcomm-dedicated-ai-chip-3745813/",
+      "summary": "The new chip could bring more powerful on-device AI to smartphones.",
+      "pub_date": "Fri, 11 Dec 2026 21:06:05 +0000",
       "source_name": "Android Authority",
       "category": "android_specialized",
       "weight": 27,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Yaber L3 brings 1,200 ISO lumens, JBL sound, and an OS that claims to be faster than your TV’s",
-      "link": "https://www.androidauthority.com/yaber-l3-projector-launch-3745499/",
-      "summary": "Yaber's custom VIDAA OS also offers 1,000+ free TV channels.",
-      "pub_date": "Fri, 11 Dec 2026 08:23:37 +0000",
+      "title": "YouTube Music’s new lyrics view keeps playback controls within reach",
+      "link": "https://www.androidauthority.com/youtube-music-split-screen-lyrics-3745802/",
+      "summary": "Full-screen lyrics aren't going away.",
+      "pub_date": "Fri, 11 Dec 2026 21:00:16 +0000",
       "source_name": "Android Authority",
       "category": "android_specialized",
       "weight": 27,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     }
   ],
   "social": [
     {
-      "title": "Kim Soo Hyun âm thầm chi 5,25 tỷ đồng",
-      "link": "https://kenh14.vn/kim-soo-hyun-am-tham-chi-525-ty-dong-21526121117181408.chn",
-      "summary": "Vì sao Kim Soo Hyun lại bất ngờ chi ra số tiền lớn như vậy?",
-      "pub_date": "Fri, 11 Dec 2026 17:59:00 +07",
-      "source_name": "Kenh14 Star",
-      "category": "viral_social",
-      "weight": 27,
-      "fetched_at": "2026-12-11 18:54"
+      "title": "Chàng trai 22 tuổi mang hình hài cậu bé gây sốt với video 'Gửi 10 năm sau'",
+      "link": "https://vnexpress.net/chang-trai-22-tuoi-mang-hinh-hai-cau-be-gay-sot-voi-video-gui-10-nam-sau-5155389.html",
+      "summary": "Trông như học sinh tiểu học vì bệnh thiếu hormone tăng trưởng bẩm sinh, Minh Nhựt, 22 tuổi, làm TikToker để truyền cảm hứng sống tích cực.",
+      "pub_date": "Sat, 12 Dec 2026 13:35:56 +0700",
+      "source_name": "VnExpress Giải Trí",
+      "category": "showbiz",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Cơ hội của hai người đẹp Việt ở chung kết MGI All Stars",
-      "link": "https://kenh14.vn/co-hoi-cua-hai-nguoi-dep-viet-o-chung-ket-mgi-all-stars-215261211172028633.chn",
-      "summary": "Chung kết MGI All Stars mùa hai diễn ra tối 12/12 tại Thái Lan. Hai đại diện Việt Nam tại mùa giải năm nay là Hà Tâm Như và Bùi Lý Thiên Hương. Trong khi Hà Tâm Như đạt số điểm cao sau hai đêm bán kết thì Bùi Lý Thiên Hương đang nằm trong nhóm nguy hiểm.",
-      "pub_date": "Fri, 11 Dec 2026 17:44:00 +07",
-      "source_name": "Kenh14 Star",
-      "category": "viral_social",
-      "weight": 27,
-      "fetched_at": "2026-12-11 18:54"
+      "title": "Đêm nhạc Huy Du: Hào hùng và sâu lắng",
+      "link": "https://vnexpress.net/dem-nhac-huy-du-hao-hung-va-sau-lang-5155287.html",
+      "summary": "Đêm nhạc \"Đường chúng ta đi\" khắc họa chân dung nhạc sĩ Huy Du qua những bản hùng ca thời chiến và các sáng tác trữ tình về quê hương, tình yêu.",
+      "pub_date": "Sat, 12 Dec 2026 12:26:35 +0700",
+      "source_name": "VnExpress Giải Trí",
+      "category": "showbiz",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Hơn hai thập kỷ sau \"Bản tình ca mùa đông\", Choi Ji Woo vẫn khiến bao người ngoái nhìn",
-      "link": "https://kenh14.vn/hon-hai-thap-ky-sau-ban-tinh-ca-mua-dong-choi-ji-woo-van-khien-bao-nguoi-ngoai-nhin-215261211172254501.chn",
-      "summary": "Nữ diễn viên 51 tuổi xuất hiện tại buổi chụp hình cho một thương hiệu trang sức Nhật Bản và thu hút sự chú ý nhờ vẻ ngoài trẻ trung đáng kinh ngạc.",
-      "pub_date": "Fri, 11 Dec 2026 17:33:00 +07",
-      "source_name": "Kenh14 Star",
-      "category": "viral_social",
-      "weight": 27,
-      "fetched_at": "2026-12-11 18:54"
+      "title": "Những màn biểu diễn khuấy động gala 'Vietnam iContent 2026'",
+      "link": "https://vnexpress.net/nhung-man-bieu-dien-khuay-dong-gala-vietnam-icontent-2026-5155281.html",
+      "summary": "Hồ Ngọc Hà, Hoàng Thùy Linh thể hiện vũ đạo sexy cùng hit mới trước hàng nghìn khán giả của gala \"Vietnam iContent 2026\", tối 11/12.",
+      "pub_date": "Sat, 12 Dec 2026 10:36:38 +0700",
+      "source_name": "VnExpress Giải Trí",
+      "category": "showbiz",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Diện mạo sau khi giảm còn 45 kg của phú bà showbiz có chồng lên TikTok \"thả thính\" hot girl",
-      "link": "https://kenh14.vn/dien-mao-sau-khi-giam-con-45-kg-cua-phu-ba-showbiz-co-chong-len-tiktok-tha-thinh-hot-girl-215261211161014025.chn",
-      "summary": "Ngoại hình hiện tại của nữ diễn viên này khiến ai cũng kinh ngạc.",
-      "pub_date": "Fri, 11 Dec 2026 16:15:00 +07",
-      "source_name": "Kenh14 Star",
-      "category": "viral_social",
-      "weight": 27,
-      "fetched_at": "2026-12-11 18:54"
+      "title": "Châu Tấn: 'Tôi khó tìm được bạn đời'",
+      "link": "https://vnexpress.net/chau-tan-toi-kho-tim-duoc-ban-doi-5155292.html",
+      "summary": "Diễn viên Trung Quốc Châu Tấn nói lập gia đình với cô là việc không dễ dàng vì người phù hợp chưa xuất hiện.",
+      "pub_date": "Sat, 12 Dec 2026 09:45:19 +0700",
+      "source_name": "VnExpress Giải Trí",
+      "category": "showbiz",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "\"Em gái quốc dân\" Kim Yoo Jung lộ hình xăm táo bạo",
-      "link": "https://kenh14.vn/em-gai-quoc-dan-kim-yoo-jung-lo-hinh-xam-tao-bao-215261211144217196.chn",
-      "summary": "Trong 20 năm sự nghiệp, Kim Yoo Jung nổi tiếng là \"em gái quốc dân\" thanh thuần, xinh đẹp.",
-      "pub_date": "Fri, 11 Dec 2026 15:28:00 +07",
-      "source_name": "Kenh14 Star",
-      "category": "viral_social",
-      "weight": 27,
-      "fetched_at": "2026-12-11 18:54"
+      "title": "7 hôn lễ đình đám nhất năm của làng sao quốc tế",
+      "link": "https://vnexpress.net/7-hon-le-dinh-dam-nhat-nam-cua-lang-sao-quoc-te-5154500.html",
+      "summary": "Nhiều sao lớn như ca sĩ Taylor Swift, Dua Lipa tổ chức hôn lễ xa hoa, danh thủ Ronaldo gây bất ngờ khi âm thầm kết hôn năm nay.",
+      "pub_date": "Sat, 12 Dec 2026 08:37:52 +0700",
+      "source_name": "VnExpress Giải Trí",
+      "category": "showbiz",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Lý do vợ cũ Huy Khánh rời Việt Nam",
-      "link": "https://kenh14.vn/ly-do-vo-cu-huy-khanh-roi-viet-nam-215261211134717123.chn",
-      "summary": "Câu chuyện chuyển sang nước ngoài sinh sống và làm việc của Mạc Anh Thư - vợ cũ Huy Khánh - nhận nhiều sự chú ý.",
-      "pub_date": "Fri, 11 Dec 2026 14:55:00 +07",
+      "title": "'Trại buôn người' và loạt phim Việt ăn khách nhất năm 2026",
+      "link": "https://vnexpress.net/trai-buon-nguoi-va-loat-phim-viet-an-khach-nhat-nam-2026-5154688.html",
+      "summary": "\"Trại buôn người\" vượt \"Thỏ ơi\" của Trấn Thành, dẫn đầu danh sách 10 phim ăn khách nhất năm nay với doanh thu gần 500 tỷ đồng.",
+      "pub_date": "Sat, 12 Dec 2026 05:00:00 +0700",
+      "source_name": "VnExpress Giải Trí",
+      "category": "showbiz",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:05"
+    },
+    {
+      "title": "Đám cưới của ngọc nữ showbiz và thiếu gia tập đoàn BĐS: 100 khách mời toàn sao và đại gia đổ bộ, trước cổng mở tiệc bánh dát vàng",
+      "link": "https://kenh14.vn/dam-cuoi-cua-ngoc-nu-showbiz-va-thieu-gia-tap-doan-bds-100-khach-moi-toan-sao-va-dai-gia-do-bo-truoc-cong-mo-tiec-banh-dat-vang-215261212185912357.chn",
+      "summary": "Chúc mừng đôi trai tài gái sắc!",
+      "pub_date": "Sat, 12 Dec 2026 18:59:00 +07",
       "source_name": "Kenh14 Star",
       "category": "viral_social",
       "weight": 27,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
+    },
+    {
+      "title": "Cân nặng hiện tại của Kim Nhã (BB&BG)",
+      "link": "https://kenh14.vn/can-nang-hien-tai-cua-kim-nha-bbbg-215261212160612831.chn",
+      "summary": "Những năm gần đây, Kim Nhã không còn xuất hiện thường xuyên trong các hoạt động nghệ thuật mà chuyển hướng sang kinh doanh và sáng tạo nội dung trên mạng xã hội.",
+      "pub_date": "Sat, 12 Dec 2026 18:03:00 +07",
+      "source_name": "Kenh14 Star",
+      "category": "viral_social",
+      "weight": 27,
+      "fetched_at": "2026-12-12 19:05"
+    },
+    {
+      "title": "Sao nhí Bố Ơi Mình Đi Đâu Thế 18 tuổi xinh ngút ngàn, được nhận vào đại học danh tiếng",
+      "link": "https://kenh14.vn/sao-nhi-bo-oi-minh-di-dau-the-18-tuoi-xinh-ngut-ngan-duoc-nhan-vao-dai-hoc-danh-tieng-21526121215022583.chn",
+      "summary": "Đặc biệt, cô bé không phải \"học bá\" duy nhất trong gia đình.",
+      "pub_date": "Sat, 12 Dec 2026 16:35:00 +07",
+      "source_name": "Kenh14 Star",
+      "category": "viral_social",
+      "weight": 27,
+      "fetched_at": "2026-12-12 19:05"
+    },
+    {
+      "title": "Nữ diễn viên Việt SN 1986 được đề cử đẹp nhất thế giới: Từ nhỏ bán mía phụ giúp gia đình, 26 tốt nghiệp RMIT",
+      "link": "https://kenh14.vn/nu-dien-vien-viet-sn-1986-duoc-de-cu-dep-nhat-the-gioi-tu-nho-ban-mia-phu-giup-gia-dinh-26-tot-nghiep-rmit-215261212143624993.chn",
+      "summary": "Nữ diễn viên tài sắc vẹn toàn vừa mới quyết định trở lại showbiz và nhận sự ủng hộ của công chúng.",
+      "pub_date": "Sat, 12 Dec 2026 15:51:00 +07",
+      "source_name": "Kenh14 Star",
+      "category": "viral_social",
+      "weight": 27,
+      "fetched_at": "2026-12-12 19:05"
+    },
+    {
+      "title": "Nam thần 2PM đổ bộ Nội Bài giữa đêm, rạng rỡ ngập trong hoa và quà của fan Việt",
+      "link": "https://kenh14.vn/nam-than-2pm-do-bo-noi-bai-giua-dem-rang-ro-ngap-trong-hoa-va-qua-cua-fan-viet-21526121215045942.chn",
+      "summary": "Chansung (2PM) hạnh phúc khi được fan chào đón nồng nhiệt trong lần đến Việt Nam này.",
+      "pub_date": "Sat, 12 Dec 2026 15:09:00 +07",
+      "source_name": "Kenh14 Star",
+      "category": "viral_social",
+      "weight": 27,
+      "fetched_at": "2026-12-12 19:05"
+    },
+    {
+      "title": "Hai người đẹp Việt Nam có cơ hội đăng quang MGI All Stars mùa 2?",
+      "link": "https://kenh14.vn/hai-nguoi-dep-viet-nam-co-co-hoi-dang-quang-mgi-all-stars-mua-2-215261212145522144.chn",
+      "summary": "Trước đêm chung kết diễn ra tối 12/12, những gương mặt sáng giá có nhiều tiềm năng đăng quang mùa thứ 2 của MGI All Stars đã lộ diện.",
+      "pub_date": "Sat, 12 Dec 2026 14:54:00 +07",
+      "source_name": "Kenh14 Star",
+      "category": "viral_social",
+      "weight": 27,
+      "fetched_at": "2026-12-12 19:05"
     }
   ],
   "domestic": [
     {
-      "title": "Thủ tướng: Nhà nước phải thực sự kiến tạo, mở đường cho đổi mới sáng tạo",
-      "link": "https://tuoitre.vn/thu-tuong-nha-nuoc-phai-thuc-su-kien-tao-mo-duong-cho-doi-moi-sang-tao-100261211171658687.htm",
-      "summary": "Phát biểu tại lễ khai mạc TECHFEST Việt Nam 2026, Thủ tướng Lê Minh Hưng đề nghị Nhà nước chủ động đặt hàng, tạo lập thị trường, mở đường cho đổi mới sáng tạo, còn doanh nghiệp phải coi đổi mới sáng tạo là khoản đầu tư chiến lược.",
-      "pub_date": "12/11/2026 6:07:00 PM",
+      "title": "Khách đi sân bay Đà Nẵng sẽ biết số phút chờ thủ tục",
+      "link": "https://vnexpress.net/khach-di-san-bay-da-nang-se-biet-so-phut-cho-thu-tuc-5155453.html",
+      "summary": "Hành khách làm thủ tục tại nhà ga quốc tế T2 sẽ biết chính xác thời gian chờ xuất nhập cảnh qua màn hình AI và đánh giá chất lượng phục vụ của 14 đơn vị tại sân bay.",
+      "pub_date": "Sat, 12 Dec 2026 17:39:52 +0700",
+      "source_name": "VnExpress Thời Sự",
+      "category": "domestic_politics",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:04"
+    },
+    {
+      "title": "Quân khuyển trổ tài tại Triển lãm Quốc phòng quốc tế",
+      "link": "https://vnexpress.net/quan-khuyen-tro-tai-tai-trien-lam-quoc-phong-quoc-te-5155416.html",
+      "summary": "Những màn vượt chướng ngại vật, tìm đồ vật qua mùi hơi, truy bắt và khống chế tội phạm của quân khuyển biên phòng thu hút đông đảo khách tham quan Triển lãm Quốc phòng quốc tế Việt Nam 2026.",
+      "pub_date": "Sat, 12 Dec 2026 16:36:13 +0700",
+      "source_name": "VnExpress Thời Sự",
+      "category": "domestic_politics",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:04"
+    },
+    {
+      "title": "Khối Chính phủ dự kiến giảm 8% biên chế",
+      "link": "https://vnexpress.net/khoi-chinh-phu-du-kien-giam-8-bien-che-5155420.html",
+      "summary": "Đảng ủy Chính phủ đã báo cáo Ban Tổ chức Trung ương phương án giảm 8,11% biên chế công chức, viên chức khối Chính phủ giai đoạn 2027-2031.",
+      "pub_date": "Sat, 12 Dec 2026 15:44:51 +0700",
+      "source_name": "VnExpress Thời Sự",
+      "category": "domestic_politics",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:04"
+    },
+    {
+      "title": "'Nhiều vũ khí Việt Nam đã tiệm cận trình độ công nghệ thế giới'",
+      "link": "https://vnexpress.net/nhieu-vu-khi-viet-nam-da-tiem-can-trinh-do-cong-nghe-the-gioi-5155401.html",
+      "summary": "Thiếu tướng Nguyễn Hồng Sơn cho biết Việt Nam đã làm chủ nhiều công nghệ nền, công nghệ lõi trong chế tạo tên lửa, phương tiện không người lái, xe thiết giáp và tàu quân sự.",
+      "pub_date": "Sat, 12 Dec 2026 15:18:23 +0700",
+      "source_name": "VnExpress Thời Sự",
+      "category": "domestic_politics",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:04"
+    },
+    {
+      "title": "Đường dẫn về Triển lãm Quốc phòng quốc tế tắc nhiều km",
+      "link": "https://vnexpress.net/duong-dan-ve-trien-lam-quoc-phong-quoc-te-tac-nhieu-km-5155404.html",
+      "summary": "Ngày đầu Triển lãm Quốc phòng quốc tế Việt Nam mở cửa đón người dân, lưu lượng phương tiện tăng đột biến khiến đường Nguyễn Văn Linh ùn tắc hơn 3 km.",
+      "pub_date": "Sat, 12 Dec 2026 14:35:09 +0700",
+      "source_name": "VnExpress Thời Sự",
+      "category": "domestic_politics",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:04"
+    },
+    {
+      "title": "Người dân chen chân khám phá khí tài quân sự",
+      "link": "https://vnexpress.net/nguoi-dan-chen-chan-kham-pha-khi-tai-quan-su-5155381.html",
+      "summary": "Hàng nghìn người dân đến sân bay Gia Lâm tham quan, trải nghiệm, lấp kín các khu trưng bày vũ khí, khí tài, trong ngày đầu Triển lãm Quốc phòng quốc tế Việt Nam 2026 mở cửa cho công chúng.",
+      "pub_date": "Sat, 12 Dec 2026 13:52:27 +0700",
+      "source_name": "VnExpress Thời Sự",
+      "category": "domestic_politics",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:04"
+    },
+    {
+      "title": "Ngành dừa tìm dư địa tỷ USD từ những phần từng bị bỏ đi",
+      "link": "https://vnexpress.net/nganh-dua-tim-du-dia-ty-usd-tu-nhung-phan-tung-bi-bo-di-5155441.html",
+      "summary": "Từ mật hoa làm đường đến gáo dừa thành than hoạt tính, ngành dừa Việt Nam tìm cách tăng giá trị từ những phần trước đây bỏ đi hoặc ít được khai thác.",
+      "pub_date": "Sat, 12 Dec 2026 18:11:36 +0700",
+      "source_name": "VnExpress Kinh Doanh",
+      "category": "finance_economy",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:04"
+    },
+    {
+      "title": "Green SM sẽ ngừng mảng giao đồ ăn từ ngày 11/1/2027 để nâng cấp nền tảng",
+      "link": "https://vnexpress.net/green-sm-se-ngung-mang-giao-do-an-tu-ngay-11-1-2027-de-nang-cap-nen-tang-5155394.html",
+      "summary": "Dịch vụ giao đồ ăn của Green SM sẽ tạm ngừng hoạt động từ ngày 11/1/2027 để nâng cấp nền tảng, sau khoảng một năm rưỡi vận hành.",
+      "pub_date": "Sat, 12 Dec 2026 13:30:20 +0700",
+      "source_name": "VnExpress Kinh Doanh",
+      "category": "finance_economy",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:04"
+    },
+    {
+      "title": "Giá đầu vào giảm, nhiều hàng quán vẫn tăng giá",
+      "link": "https://vnexpress.net/gia-dau-vao-giam-nhieu-hang-quan-van-tang-gia-5154181.html",
+      "summary": "Rau củ, thịt, cà phê và xăng dầu đồng loạt hạ nhiệt từ tháng 11, nhưng nhiều hàng quán tại TP HCM vẫn tăng giá bán, có nơi thêm 5.000-10.000 đồng mỗi phần ăn.",
+      "pub_date": "Sat, 12 Dec 2026 05:00:00 +0700",
+      "source_name": "VnExpress Kinh Doanh",
+      "category": "finance_economy",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:04"
+    },
+    {
+      "title": "'Hiệu quả thu nợ thuế qua tạm hoãn xuất cảnh chưa cao'",
+      "link": "https://vnexpress.net/hieu-qua-thu-no-thue-qua-tam-hoan-xuat-canh-chua-cao-5155231.html",
+      "summary": "Ngành thuế ban hành gần 91.700 thông báo tạm hoãn xuất cảnh với tổng nợ hơn 97.600 tỷ đồng, nhưng mới thu hồi được 6,1%, theo Kiểm toán Nhà nước.",
+      "pub_date": "Sat, 12 Dec 2026 04:29:28 +0700",
+      "source_name": "VnExpress Kinh Doanh",
+      "category": "finance_economy",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:04"
+    },
+    {
+      "title": "Gia đình ông Đặng Phước Thành kiểm soát hãng taxi Vinasun",
+      "link": "https://vnexpress.net/gia-dinh-ong-dang-phuoc-thanh-kiem-soat-hang-taxi-vinasun-5155154.html",
+      "summary": "Gia đình ông Đặng Phước Thành chính thức kiểm soát hãng taxi Vinasun sau khi con trai ông mua thỏa thuận 6 triệu cổ phiếu, nâng sở hữu cả gia đình vượt 51%.",
+      "pub_date": "Sat, 12 Dec 2026 04:04:33 +0700",
+      "source_name": "VnExpress Kinh Doanh",
+      "category": "finance_economy",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:04"
+    },
+    {
+      "title": "Những CEO lương 1 USD như Jensen Huang",
+      "link": "https://vnexpress.net/nhung-ceo-luong-1-usd-nhu-jensen-huang-5155117.html",
+      "summary": "Câu lạc bộ CEO lương 1 USD vừa có thêm ông Jensen Huang bên cạnh các tên tuổi kỳ cựu như Mark Zuckerberg, Brian Chesky hay Toby Rice.",
+      "pub_date": "Sat, 12 Dec 2026 00:15:00 +0700",
+      "source_name": "VnExpress Kinh Doanh",
+      "category": "finance_economy",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:04"
+    },
+    {
+      "title": "Việt Nam đã đóng được tàu hộ vệ tên lửa chống ngầm đa năng",
+      "link": "https://tuoitre.vn/viet-nam-da-dong-duoc-tau-ho-ve-ten-lua-chong-ngam-da-nang-100261212151813441.htm",
+      "summary": "Việt Nam đã đóng được các loại tàu hộ vệ tên lửa, trong đó có tàu hộ vệ chống ngầm đa năng với lượng giãn nước 2.100 tấn, cùng hỏa lực rất lớn.",
+      "pub_date": "12/12/2026 5:21:00 PM",
       "source_name": "Tuổi Trẻ Thời Sự",
       "category": "domestic_politics",
       "weight": 29,
-      "fetched_at": "2026-12-11 18:53"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Nghệ An thu hồi khu 'đất vàng' BMC bỏ hoang gần 20 năm",
-      "link": "https://tuoitre.vn/nghe-an-thu-hoi-khu-dat-vang-bmc-bo-hoang-gan-20-nam-100261211160406275.htm",
-      "summary": "Do vi phạm pháp luật về đất đai, khu đất vàng rộng hơn 11.200m² tại đô thị Vinh được giao cho BMC sẽ được tỉnh Nghệ An thu hồi.",
-      "pub_date": "12/11/2026 6:07:00 PM",
+      "title": "Chủ tịch Quốc hội Trần Thanh Mẫn gặp gỡ cộng đồng người Việt Nam tại Nga",
+      "link": "https://tuoitre.vn/chu-tich-quoc-hoi-tran-thanh-man-gap-go-cong-dong-nguoi-viet-nam-tai-nga-100261212143515102.htm",
+      "summary": "Chủ tịch Quốc hội mong cộng đồng 80.000 người Việt Nam tại Nga phát huy vai trò cầu nối, góp phần củng cố và phát triển quan hệ Việt - Nga.",
+      "pub_date": "12/12/2026 5:15:00 PM",
       "source_name": "Tuổi Trẻ Thời Sự",
       "category": "domestic_politics",
       "weight": 29,
-      "fetched_at": "2026-12-11 18:53"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Thủ tướng Lê Minh Hưng tham quan Triển lãm Quốc phòng quốc tế Việt Nam 2026",
-      "link": "https://tuoitre.vn/thu-tuong-le-minh-hung-tham-quan-trien-lam-quoc-phong-quoc-te-viet-nam-2026-100261211171828769.htm",
-      "summary": "Chiều 11-12, tại Hà Nội, Thủ tướng Chính phủ Lê Minh Hưng tham quan Triển lãm Quốc phòng quốc tế Việt Nam 2026.",
-      "pub_date": "12/11/2026 6:04:00 PM",
+      "title": "Bộ đội biên phòng hỗ trợ trục vớt tàu cá bị sóng đánh chìm tại cửa biển",
+      "link": "https://tuoitre.vn/bo-doi-bien-phong-ho-tro-truc-vot-tau-ca-bi-song-danh-chim-tai-cua-bien-100261212165339233.htm",
+      "summary": "Một tàu cá dài gần 10m của ngư dân xã Tuy An Đông, Đắk Lắk bị sóng đánh dạt vào bãi bồi, vỡ đáy và chìm khi đang di chuyển vào cửa biển Lễ Thịnh đã được lực lượng biên phòng, người dân phối hợp trục vớt, kéo lên bờ.",
+      "pub_date": "12/12/2026 5:13:00 PM",
       "source_name": "Tuổi Trẻ Thời Sự",
       "category": "domestic_politics",
       "weight": 29,
-      "fetched_at": "2026-12-11 18:53"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Đồng Nai tạm giữ gần 4 tấn thịt, nội tạng trâu bò nghi ngâm tẩm hóa chất, vôi bột",
-      "link": "https://tuoitre.vn/dong-nai-tam-giu-gan-4-tan-thit-noi-tang-trau-bo-nghi-ngam-tam-hoa-chat-voi-bot-100261211173018198.htm",
-      "summary": "Lực lượng chức năng Đồng Nai tạm giữ gần 4 tấn thịt, nội tạng trâu bò nghi ngâm tẩm hóa chất, vôi bột, trong đó có nhiều thực phẩm đông lạnh nhập khẩu.",
-      "pub_date": "12/11/2026 5:41:00 PM",
+      "title": "Hơn 20.000 lương y đang bị 'vướng' khâu cấp chứng nhận, làm gì để gỡ?",
+      "link": "https://tuoitre.vn/hon-20000-luong-y-dang-bi-vuong-khau-cap-chung-nhan-lam-gi-de-go-100261212162154452.htm",
+      "summary": "Theo ông Nguyễn Tuấn Hưng, Viện trưởng Viện Đông Y Việt Nam, hiện có trên 20.000 lương y chờ được cấp chứng nhận, nhiều người trong số này đang hành nghề chẩn trị y học cổ truyền, bốc thuốc và chờ đợi cấp chứng nhận để hành nghề hợp pháp.",
+      "pub_date": "12/12/2026 5:10:00 PM",
       "source_name": "Tuổi Trẻ Thời Sự",
       "category": "domestic_politics",
       "weight": 29,
-      "fetched_at": "2026-12-11 18:53"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Thường trực Thành ủy Hà Nội yêu cầu không phá dỡ, thay thế đồng loạt các công trình còn bảo đảm chất lượng",
-      "link": "https://tuoitre.vn/thuong-truc-thanh-uy-ha-noi-yeu-cau-khong-pha-do-thay-the-dong-loat-cac-cong-trinh-con-bao-dam-chat-luong-100261211154245144.htm",
-      "summary": "Thường trực Thành ủy Hà Nội yêu cầu chấn chỉnh việc đầu tư, cải tạo, chỉnh trang đường giao thông, hè phố, chiếu sáng, cây xanh, không phá dỡ, thay thế đồng loạt các bộ phận công trình còn bảo đảm chất lượng.",
-      "pub_date": "12/11/2026 4:51:00 PM",
+      "title": "Phát hiện bình tông khắc chữ 'Ngọc Tình' chôn cùng hài cốt liệt sĩ ở đồi 500",
+      "link": "https://tuoitre.vn/phat-hien-binh-tong-khac-chu-ngoc-tinh-chon-cung-hai-cot-liet-si-o-doi-500-100261212134934465.htm",
+      "summary": "Đội quy tập hài cốt liệt sĩ Đoàn Kinh tế - Quốc phòng 337 tại Quảng Trị vừa phát hiện một hài cốt liệt sĩ chôn cùng một chiếc bình tông có khắc chữ \"Ngọc Tịnh\" hoặc \"Ngọc Tình\" ở đồi 500, gần chiến địa làng Vây.",
+      "pub_date": "12/12/2026 5:03:00 PM",
       "source_name": "Tuổi Trẻ Thời Sự",
       "category": "domestic_politics",
       "weight": 29,
-      "fetched_at": "2026-12-11 18:53"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Tủ cứu sinh bên dòng sông Ba thêm cơ hội sống cho người gặp nạn",
-      "link": "https://tuoitre.vn/tu-cuu-sinh-ben-dong-song-ba-them-co-hoi-song-cho-nguoi-gap-nan-100261211154647621.htm",
-      "summary": "Tủ cứu sinh với áo phao, phao tròn, dây cứu hộ, đèn pin và các dụng cụ cần thiết được đặt ngay bên cầu Dinh Ông, đoạn qua xã Tây Hòa, tỉnh Đắk Lắk (trước là Phú Yên), giúp người dân có dụng cụ ứng cứu kịp thời khi xảy ra đuối nước, mưa lũ.",
-      "pub_date": "12/11/2026 4:26:00 PM",
+      "title": "Hiện trạng 2 tuyến cao tốc Bắc - Nam phía đông tăng phí từ 1-1-2027",
+      "link": "https://tuoitre.vn/hien-trang-2-tuyen-cao-toc-bac-nam-phia-dong-tang-phi-tu-1-1-2027-100261212154757664.htm",
+      "summary": "Kể từ 1-1-2027, hai tuyến cao tốc qua tỉnh Khánh Hòa gồm Nha Trang - Cam Lâm; Cam Lâm - Vĩnh Hảo sẽ tăng mức phí sử dụng đường bộ.",
+      "pub_date": "12/12/2026 4:54:00 PM",
       "source_name": "Tuổi Trẻ Thời Sự",
       "category": "domestic_politics",
       "weight": 29,
-      "fetched_at": "2026-12-11 18:53"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Cơ quan thuế dỡ lệnh tạm hoãn xuất cảnh với ông Lê Trường Anh từ hôm nay",
-      "link": "https://tuoitre.vn/co-quan-thue-do-lenh-tam-hoan-xuat-canh-voi-ong-le-truong-anh-tu-hom-nay-100261211163352143.htm",
-      "summary": "Chiều 11-12, Thuế cơ sở 15 thuộc Thuế TP.HCM đã ký thông báo hủy bỏ tạm hoãn xuất cảnh đối với ông Lê Trường Anh, sau khi ông trình báo Công an phường An Nhơn, TP.HCM.",
-      "pub_date": "12/11/2026 5:09:00 PM",
+      "title": "Phó Thủ tướng Hồ Quốc Dũng: Đặt nông dân ở vị trí trung tâm chuỗi giá trị ngành dừa",
+      "link": "https://tuoitre.vn/pho-thu-tuong-ho-quoc-dung-dat-nong-dan-o-vi-tri-trung-tam-chuoi-gia-tri-nganh-dua-100261212113151112.htm",
+      "summary": "Phó Thủ tướng Hồ Quốc Dũng dự Hội thảo quốc tế ngành Dừa CocoNext 2026 tại Vĩnh Long, đề nghị đẩy mạnh liên kết chuỗi giá trị, ứng dụng công nghệ, chế biến sâu và đặt nông dân ở vị trí trung tâm để phát triển ngành dừa bền vững.",
+      "pub_date": "12/12/2026 5:37:00 PM",
       "source_name": "Tuổi Trẻ Kinh Doanh",
       "category": "finance_economy",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:53"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Kiểm toán Nhà nước: Hiệu quả biện pháp tạm hoãn xuất cảnh chưa cao",
-      "link": "https://tuoitre.vn/kiem-toan-nha-nuoc-hieu-qua-bien-phap-tam-hoan-xuat-canh-chua-cao-100261211161714686.htm",
-      "summary": "Dù cơ quan thuế đã ban hành hơn 91.600 thông báo tạm hoãn xuất cảnh với số tiền thuế nợ hơn 97.600 tỉ đồng, số tiền thuế thu được mới hơn 6.000 tỉ đồng.",
-      "pub_date": "12/11/2026 4:22:00 PM",
+      "title": "Quỹ đầu tư phát triển Cần Thơ gặp khó trong thu hồi nợ",
+      "link": "https://tuoitre.vn/quy-dau-tu-phat-trien-can-tho-gap-kho-trong-thu-hoi-no-100261212121158032.htm",
+      "summary": "Dù triển khai 38 dự án với tổng giá trị hợp đồng gần 747 tỉ đồng, Quỹ đầu tư phát triển TP Cần Thơ vẫn gặp khó trong thu hồi nợ, khi tỉ lệ nợ xấu lên đến 27,42%.",
+      "pub_date": "12/12/2026 5:29:00 PM",
       "source_name": "Tuổi Trẻ Kinh Doanh",
       "category": "finance_economy",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:53"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Hậu Black Friday, doanh nghiệp bán lẻ làm gì để hút khách?",
-      "link": "https://tuoitre.vn/hau-black-friday-doanh-nghiep-ban-le-lam-gi-de-hut-khach-100261211152316335.htm",
-      "summary": "Không chỉ lấy mùa Black Friday làm trọng điểm cho doanh thu, nhiều tổ hợp mua sắm và doanh nghiệp tại TP.HCM đang chọn lối đi riêng.",
-      "pub_date": "12/11/2026 4:07:00 PM",
+      "title": "Cholimex Food góp thêm hương vị mới cho Ngày của Phở 2026",
+      "link": "https://tuoitre.vn/cholimex-food-gop-them-huong-vi-moi-cho-ngay-cua-pho-2026-10026121214121912.htm",
+      "summary": "Trong sáng khai mạc Ngày của Phở 2026 (12-12) tại Công viên Lê Văn Tám (TP.HCM), gian hàng của Công ty Cổ phần Thực phẩm Cholimex (Cholimex Food) thu hút đông đảo khách tham quan và mua sắm.",
+      "pub_date": "12/12/2026 5:07:00 PM",
       "source_name": "Tuổi Trẻ Kinh Doanh",
       "category": "finance_economy",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:53"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "PNJ bất ngờ hút dòng tiền, một cổ phiếu dược giảm sàn 17 phiên liên tiếp",
-      "link": "https://tuoitre.vn/pnj-bat-ngo-hut-dong-tien-mot-co-phieu-duoc-giam-san-17-phien-lien-tiep-10026121115411661.htm",
-      "summary": "VN-Index giảm gần 12 điểm trong phiên cuối tuần. Cổ phiếu PNJ ngược dòng tăng kịch trần, trong khi DCL giảm sàn phiên thứ 17 liên tiếp.",
-      "pub_date": "12/11/2026 3:49:00 PM",
+      "title": "Khách hào hứng săn topping, rinh quà cùng Phở Đệ Nhất tại Ngày của Phở",
+      "link": "https://tuoitre.vn/khach-hao-hung-san-topping-rinh-qua-cung-pho-de-nhat-tai-ngay-cua-pho-100261212130451526.htm",
+      "summary": "Bên cạnh trải nghiệm hương vị phở Việt, nhiều khách tham gia Ngày của Phở 2026 còn hào hứng thử tài săn topping, nhận quà và check-in tại gian hàng của nhãn hàng Phở Đệ Nhất từ nhà sản xuất Acecook Việt Nam.",
+      "pub_date": "12/12/2026 4:58:00 PM",
       "source_name": "Tuổi Trẻ Kinh Doanh",
       "category": "finance_economy",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:53"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Siêu thị tung khuyến mãi giỏ quà Tết, mua sớm lợi hơn",
-      "link": "https://tuoitre.vn/sieu-thi-tung-khuyen-mai-gio-qua-tet-mua-som-loi-hon-100261211143950025.htm",
-      "summary": "Còn gần hai tháng nữa mới đến Tết Nguyên đán 2027, các siêu thị tại TP.HCM đã triển khai nhiều chương trình giảm giá, chiết khấu giỏ quà Tết, trong đó khách đặt hàng từ tháng 12 có thể hưởng mức ưu đãi cao hơn thời điểm cận Tết.",
-      "pub_date": "12/11/2026 3:39:00 PM",
+      "title": "Các gian hàng tấp nập tại Ngày của Phở, có điểm đã phục vụ hơn 1.000 tô",
+      "link": "https://tuoitre.vn/cac-gian-hang-tap-nap-tai-ngay-cua-pho-co-diem-da-phuc-vu-hon-1000-to-100261212135322952.htm",
+      "summary": "Ngay trong buổi sáng đầu tiên diễn ra Ngày của Phở 2026 (12-12) tại Công viên Lê Văn Tám (TP.HCM), nhiều gian hàng phở đã ghi nhận lượng khách thưởng thức tăng cao, có gian hàng phục vụ hơn 1.000 tô phở.",
+      "pub_date": "12/12/2026 4:57:00 PM",
       "source_name": "Tuổi Trẻ Kinh Doanh",
       "category": "finance_economy",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:53"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Quy định mới nhất về khu vực để xe điện ở chung cư, siết điều kiện bán lại nhà ở xã hội",
-      "link": "https://tuoitre.vn/quy-dinh-moi-nhat-ve-khu-vuc-de-xe-dien-o-chung-cu-siet-dieu-kien-ban-lai-nha-o-xa-hoi-10026121113342876.htm",
-      "summary": "Về quản lý, sử dụng nhà chung cư, Luật Nhà ở mới yêu cầu bố trí khu vực để xe điện, khu vực sạc điện, khu vực đổi pin của nhà chung cư bảo đảm an toàn theo quy chuẩn kỹ thuật quốc gia.",
-      "pub_date": "12/11/2026 2:36:00 PM",
+      "title": "Nông dân đất mỏ 'hái ra tiền' nhờ na trái vụ",
+      "link": "https://tuoitre.vn/nong-dan-dat-mo-hai-ra-tien-nho-na-trai-vu-10026121214064807.htm",
+      "summary": "Áp dụng kỹ thuật để na ra hoa, đậu quả trái vụ, nhiều hộ nông dân ở phường An Sinh, TP Quảng Ninh thu thêm hàng trăm triệu đồng nhờ giá bán cao hơn chính vụ.",
+      "pub_date": "12/12/2026 4:24:00 PM",
       "source_name": "Tuổi Trẻ Kinh Doanh",
       "category": "finance_economy",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:53"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Ông Chu Khánh Lân làm Phó Vụ trưởng Vụ Chính sách tiền tệ từ ngày 12/12/2026",
-      "link": "https://cafef.vn/ong-chu-khanh-lan-lam-pho-vu-truong-vu-chinh-sach-tien-te-tu-ngay-12-12-2026-188261211174915737.chn",
-      "summary": "Ngân hàng Nhà nước vừa điều động, bổ nhiệm ông Chu Khánh Lân giữ chức Phó Vụ trưởng Vụ Chính sách tiền tệ – đơn vị có vai trò quan trọng trong công tác tham mưu điều hành tín dụng, lãi suất, tỷ giá và thanh khoản hệ thống ngân hàng. Quyết định có hiệu lực từ ngày 12/12/2026.",
-      "pub_date": "Fri, 11 Dec 26 17:48:00 +0700",
+      "title": "Ngày 12/12, gửi dưới 500 triệu đồng kỳ hạn 3 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
+      "link": "https://cafef.vn/ngay-12-12-gui-duoi-500-trieu-dong-ky-han-3-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261212163738326.chn",
+      "summary": "Lãi suất tiết kiệm kỳ hạn 3 tháng tại 7 ngân hàng được khảo sát dao động từ 3,6% đến 4,65%/năm. Với khoản tiền gửi 400 triệu đồng, khách hàng có thể nhận được từ 3,6 triệu đến 4,65 triệu đồng tiền lãi khi đáo hạn.",
+      "pub_date": "Sat, 12 Dec 26 16:35:00 +0700",
       "source_name": "CafeF Tài Chính",
       "category": "finance",
       "weight": 27,
-      "fetched_at": "2026-12-11 18:53"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Khi ngân hàng biến ưu đãi thành những giá trị thiết thực cho cuộc sống",
-      "link": "https://cafef.vn/khi-ngan-hang-bien-uu-dai-thanh-nhung-gia-tri-thiet-thuc-cho-cuoc-song-188261211154647122.chn",
-      "summary": "Không chỉ cạnh tranh bằng lãi suất hay những giải thưởng giá trị lớn, các ngân hàng đang hướng đến những ưu đãi gắn liền với nhu cầu thực tế của khách hàng, từ tích lũy tài sản, tối ưu chi phí đón Tết đến gia tăng lợi ích trong hoạt động kinh doanh.",
-      "pub_date": "Fri, 11 Dec 26 16:46:00 +0700",
+      "title": "Đề xuất ngân hàng tư nhân được nhận tiền gửi của Kho bạc Nhà nước",
+      "link": "https://cafef.vn/de-xuat-ngan-hang-tu-nhan-duoc-nhan-tien-gui-cua-kho-bac-nha-nuoc-188261212161146514.chn",
+      "summary": "TPBank đề xuất mở rộng đối tượng ngân hàng được nhận tiền gửi có kỳ hạn từ nguồn ngân quỹ nhà nước tạm thời nhàn rỗi, bao gồm cả ngân hàng thương mại cổ phần tư nhân đáp ứng yêu cầu về năng lực tài chính và quản trị rủi ro. Tuy nhiên, một số ngân hàng có vốn nhà nước lại đề nghị ...",
+      "pub_date": "Sat, 12 Dec 26 16:11:00 +0700",
       "source_name": "CafeF Tài Chính",
       "category": "finance",
       "weight": 27,
-      "fetched_at": "2026-12-11 18:53"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Tài khoản ngân hàng không giao dịch từ 3 năm có thể bị đóng",
-      "link": "https://cafef.vn/tai-khoan-ngan-hang-khong-giao-dich-tu-3-nam-co-the-bi-dong-188261211153025857.chn",
-      "summary": "Từ ngày 1/3/2027, tài khoản ngân hàng không phát sinh giao dịch từ 3 năm trở lên có thể bị đóng.",
-      "pub_date": "Fri, 11 Dec 26 16:23:00 +0700",
+      "title": "Giá vàng miếng, vàng nhẫn chiều trưa 12/12 tại SJC, PNJ, DOJI, Bảo Tín Minh Châu, Bảo Tín Mạnh Hải và Phú Quý",
+      "link": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-12-12-tai-sjc-pnj-doji-bao-tin-minh-chau-bao-tin-manh-hai-va-phu-quy-188261212070834148.chn",
+      "summary": "Giá vàng chiều ngày 12/12: SJC tăng 700.000 đồng/lượng, vàng nhẫn PNJ bật tăng 3 triệu đồng.",
+      "pub_date": "Sat, 12 Dec 26 14:21:00 +0700",
       "source_name": "CafeF Tài Chính",
       "category": "finance",
       "weight": 27,
-      "fetched_at": "2026-12-11 18:53"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Moody’s nâng xếp hạng rủi ro đối tác của OCB lên Ba2",
-      "link": "https://cafef.vn/moodys-nang-xep-hang-rui-ro-doi-tac-cua-ocb-len-ba2-188261211143028147.chn",
-      "summary": "Moody’s Ratings vừa nâng xếp hạng rủi ro đối tác của ngân hàng Phương Đông (OCB) từ Ba3 lên Ba2, đồng thời duy trì xếp hạng tiền gửi và nhà phát hành dài hạn ở mức Ba3, triển vọng ổn định.",
-      "pub_date": "Fri, 11 Dec 26 15:30:00 +0700",
+      "title": "Kế toán trưởng Eximbank nộp đơn xin thôi việc",
+      "link": "https://cafef.vn/ke-toan-truong-eximbank-nop-don-xin-thoi-viec-188261212123147493.chn",
+      "summary": "Kế toán trưởng Eximbank Lã Quang Trung vừa xin từ nhiệm vì nguyện vọng cá nhân, sau hơn 6 năm giữ vị trí này.",
+      "pub_date": "Sat, 12 Dec 26 12:31:00 +0700",
       "source_name": "CafeF Tài Chính",
       "category": "finance",
       "weight": 27,
-      "fetched_at": "2026-12-11 18:53"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Chân dung Tiến sĩ Công nghệ thông tin đang làm nhiệm vụ quan trọng về Trí tuệ nhân tạo ở Vietcombank",
-      "link": "https://cafef.vn/chan-dung-tien-si-cong-nghe-thong-tin-dang-lam-nhiem-vu-quan-trong-ve-tri-tue-nhan-tao-o-vietcombank-188261211145247162.chn",
-      "summary": "Vị Tiến sĩ Công nghệ thông tin được bổ nhiệm làm Giám đốc Khối Dữ liệu kiêm Giám đốc Trí tuệ nhân tạo của ngân hàng hồi đầu năm 2026.",
-      "pub_date": "Fri, 11 Dec 26 14:52:00 +0700",
+      "title": "Từ Beyond Success - Vượt trên thành công tới góc nhìn mới về sự thịnh vượng của VPBank Diamond",
+      "link": "https://cafef.vn/tu-beyond-success-vuot-tren-thanh-cong-toi-goc-nhin-moi-ve-su-thinh-vuong-cua-vpbank-diamond-188261212105407239.chn",
+      "summary": "Từ những đặc quyền tài chính, chăm sóc sức khỏe, phong cách sống đến các trải nghiệm nghệ thuật được cá nhân hóa, VPBank Diamond không ngừng đồng hành cùng khách hàng trên hành trình nâng tầm chất lượng cuộc sống.",
+      "pub_date": "Sat, 12 Dec 26 11:00:00 +0700",
       "source_name": "CafeF Tài Chính",
       "category": "finance",
       "weight": 27,
-      "fetched_at": "2026-12-11 18:53"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Giá vàng miếng, vàng nhẫn trơn chiều 11/12 tại SJC, PNJ, DOJI, Bảo Tín Minh Châu, Bảo Tín Mạnh Hải, Phú Quý",
-      "link": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-11-12-tai-sjc-pnj-doji-bao-tin-minh-chau-bao-tin-manh-hai-va-phu-quy-188261211052724139.chn",
-      "summary": "Chiều 11/12, giá vàng miếng SJC giữ ở mức 135,3 triệu đồng/lượng, một số thương hiệu tiếp tục giảm giá.",
-      "pub_date": "Fri, 11 Dec 26 13:42:00 +0700",
+      "title": "Chiến lược 2027–2035: KienlongBank hướng tới phát triển mô hình Private Banking theo chuẩn mực Thụy Sĩ",
+      "link": "https://cafef.vn/chien-luoc-20272035-kienlongbank-huong-toi-phat-trien-mo-hinh-private-banking-theo-chuan-muc-thuy-si-188261212093108735.chn",
+      "summary": "Từ mô hình ngân hàng thương mại truyền thống, Ngân hàng TMCP Kiên Long (KienlongBank, mã: KLB) đang hướng đến trở thành định chế tài chính quản trị tài sản theo chuẩn mực Thuỵ Sỹ, đồng hành cùng bài toán tích lũy và chuyển giao thịnh vượng của khách hàng Việt Nam.",
+      "pub_date": "Sat, 12 Dec 26 09:30:00 +0700",
       "source_name": "CafeF Tài Chính",
       "category": "finance",
       "weight": 27,
-      "fetched_at": "2026-12-11 18:53"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Kiều bào bị mạo danh, hoãn xuất cảnh: Đề xuất xử lý trong 24 giờ",
-      "link": "https://cafef.vn/kieu-bao-bi-mao-danh-hoan-xuat-canh-de-xuat-xu-ly-trong-24-gio-188261211172555414.chn",
-      "summary": "TPO - Luật sư cho rằng cần có cơ chế ưu tiên giải quyết các trường hợp kiều bào bị mạo danh, dẫn đến bị tạm hoãn xuất cảnh, với thời hạn xử lý liên thông không quá 24 giờ trong tình huống cấp thiết, kể cả ngày nghỉ, ngày lễ.",
-      "pub_date": "Fri, 11 Dec 26 18:05:00 +0700",
+      "title": "Trải nghiệm công nghệ an ninh mạng \"Make in Vietnam\" của Viettel tại Triển lãm Quốc phòng",
+      "link": "https://cafef.vn/trai-nghiem-cong-nghe-an-ninh-mang-make-in-vietnam-cua-viettel-tai-trien-lam-quoc-phong-188261212181201593.chn",
+      "summary": "Triển lãm Quốc phòng quốc tế Việt Nam 2026 diễn ra từ ngày 10-13/12/2026, Viettel Cyber Security trong không gian trưng bày của Tập đoàn Viettel với các hoạt động trình diễn thực tế giải pháp giám sát an ninh mạng doanh nghiệp và bảo vệ an toàn số cho tổ chức, doanh nghiệp và ngư...",
+      "pub_date": "Sat, 12 Dec 26 17:30:00 +0700",
       "source_name": "CafeF Doanh Nghiệp",
       "category": "business",
       "weight": 26,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Tổ chức quốc tế dự báo GDP Việt Nam tăng trưởng 9,6% năm 2027, đứng đầu châu Á",
-      "link": "https://cafef.vn/to-chuc-quoc-te-du-bao-gdp-viet-nam-tang-truong-96-nam-2027-dung-dau-chau-a-188261211143546293.chn",
-      "summary": "Trong số 62 nền kinh tế được đưa vào báo cáo triển vọng mới nhất, chỉ có một nền kinh tế được dự báo tăng trưởng nhanh hơn Việt Nam.",
-      "pub_date": "Fri, 11 Dec 26 15:42:00 +0700",
+      "title": "Crystal Bay Việt Nam bị hạ triển vọng tín nhiệm giữa vụ điều tra hợp đồng kỳ nghỉ, nợ tăng gấp đôi lên gần 2.100 tỷ đồng",
+      "link": "https://cafef.vn/crystal-bay-viet-nam-bi-ha-trien-vong-tin-nhiem-giua-vu-dieu-tra-hop-dong-ky-nghi-no-tang-gap-doi-len-gan-2100-ty-dong-18826121216351132.chn",
+      "summary": "Saigon Ratings lưu ý những tác động tiềm tàng của vụ việc hợp đồng kỳ nghỉ đến hoạt động kinh doanh và khả năng trả nợ của doanh nghiệp.",
+      "pub_date": "Sat, 12 Dec 26 16:35:00 +0700",
       "source_name": "CafeF Doanh Nghiệp",
       "category": "business",
       "weight": 26,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Công ty Việt Nam đưa 7.000 tấn thép sang xây \"quả sầu riêng\" khổng lồ cao 73 m giữa lòng Trung Đông",
-      "link": "https://cafef.vn/cong-ty-viet-nam-dua-7000-tan-thep-sang-xay-qua-sau-rieng-khong-lo-cao-73-m-giua-long-trung-dong-188261211143335416.chn",
-      "summary": "Công trình trị giá khoảng 18.000 tỷ đồng đã dần lộ diện với lớp vỏ được tạo thành từ 3.000 mảnh kính, dự kiến mở cửa đón khách vào năm 2027.",
-      "pub_date": "Fri, 11 Dec 26 15:31:00 +0700",
+      "title": "Viettel, FPT, CMC và VNG muốn được hoàn tiền điện đã trả theo giá cao, Bộ Công Thương phản hồi ra sao?",
+      "link": "https://cafef.vn/viettel-fpt-cmc-va-vng-muon-duoc-hoan-tien-dien-da-tra-theo-gia-cao-bo-cong-thuong-phan-hoi-ra-sao-188261212163258059.chn",
+      "summary": "Chênh lệch giữa hai biểu giá điện lên tới 56%, từng khiến một số công ty công nghệ và ngành điện phát sinh bất đồng.",
+      "pub_date": "Sat, 12 Dec 26 16:32:00 +0700",
       "source_name": "CafeF Doanh Nghiệp",
       "category": "business",
       "weight": 26,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Suối Tiên trả lại 5.500m2 đất cho TP.HCM",
-      "link": "https://cafef.vn/suoi-tien-tra-lai-5500m2-dat-cho-tphcm-188261211144055592.chn",
-      "summary": "UBND TP.HCM đã ban hành Thông báo về việc thu hồi khu đất có diện tích 5.539,7m2 tại phường Tăng Nhơn Phú của Công ty CP Du lịch Văn hóa Suối Tiên. Tiền thân của khu du lịch này là một lâm trại nuôi trăn.",
-      "pub_date": "Fri, 11 Dec 26 14:40:00 +0700",
+      "title": "Người phụ nữ bị hoãn xuất cảnh vì bỗng dưng đứng tên 3 công ty 'ma'",
+      "link": "https://cafef.vn/nguoi-phu-nu-bi-hoan-xuat-canh-vi-bong-dung-dung-ten-3-cong-ty-ma-188261212144001784.chn",
+      "summary": "Công an Hà Nội nhận hơn 100 đơn tố giác về việc bị mạo danh đăng ký kinh doanh, trong đó một phụ nữ bị lấy thông tin cá nhân lập 3 doanh nghiệp khống.",
+      "pub_date": "Sat, 12 Dec 26 15:39:00 +0700",
       "source_name": "CafeF Doanh Nghiệp",
       "category": "business",
       "weight": 26,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Thương hiệu đồ mặc nhà 10 năm tuổi sắp đóng cửa hàng cuối cùng, founder tiết lộ mỗi tháng gánh gần 100 triệu đồng chi phí",
-      "link": "https://cafef.vn/thuong-hieu-do-mac-nha-10-nam-tuoi-sap-dong-cua-hang-cuoi-cung-founder-tiet-lo-moi-thang-ganh-gan-100-trieu-dong-chi-phi-188261211143652655.chn",
-      "summary": "Tea Store - thương hiệu chuyên đồ mặc nhà, pijama tại Hà Nội quyết định thanh lý toàn bộ hàng hóa tại cửa hàng vật lý cuối cùng. Founder cho biết thương hiệu sẽ chuyển sang mô hình kinh doanh tinh gọn hơn.",
-      "pub_date": "Fri, 11 Dec 26 14:36:00 +0700",
+      "title": "Sun PhuQuoc Airways đặt mục tiêu gì cho năm 2027?",
+      "link": "https://cafef.vn/sun-phuquoc-airways-dat-muc-tieu-gi-cho-nam-2027-188261212152214373.chn",
+      "summary": "Năm 2027, Sun PhuQuoc Airways (SPA) đặt mục tiêu khai thác 62 đường bay quốc tế và 22 đường bay nội địa, đồng thời nâng đội bay gần gấp đôi lên 58 tàu, trong đó có 8 tàu thân rộng Airbus A330.",
+      "pub_date": "Sat, 12 Dec 26 15:30:00 +0700",
       "source_name": "CafeF Doanh Nghiệp",
       "category": "business",
       "weight": 26,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Công ty họ dầu khí ước doanh thu năm 2026 kỷ lục gần 14.000 tỷ đồng, lãi gấp 2,2 lần",
-      "link": "https://cafef.vn/cong-ty-ho-dau-khi-uoc-doanh-thu-nam-2026-ky-luc-gan-14000-ty-dong-lai-gap-22-lan-188261211133329219.chn",
-      "summary": "Từng ghi nhận khoản lỗ theo quý lớn nhất trong nhiều năm, doanh nghiệp chuyên phân phối khí đốt này bất ngờ đảo chiều, ước lợi nhuận cả năm vượt gần 80% kế hoạch.",
-      "pub_date": "Fri, 11 Dec 26 14:27:00 +0700",
+      "title": "Tổng Giám đốc EY Việt Nam: Có doanh nghiệp trong lĩnh vực đầu tư lớn, Chủ tịch và Tổng Giám đốc phải đi thu xếp từ 10 triệu đồng lo lương, thưởng cho nhân viên",
+      "link": "https://cafef.vn/tong-giam-doc-ey-viet-nam-co-doanh-nghiep-trong-linh-vuc-dau-tu-lon-chu-tich-va-tong-giam-doc-phai-di-thu-xep-tu-10-trieu-dong-lo-luong-thuong-cho-nhan-vien-18826121214181468.chn",
+      "summary": "Theo Tổng Giám đốc EY Việt Nam, doanh thu giúp doanh nghiệp tăng trưởng, nhưng dòng tiền mới quyết định khả năng tồn tại, đặc biệt trong bối cảnh biến động khó lường.",
+      "pub_date": "Sat, 12 Dec 26 14:18:00 +0700",
       "source_name": "CafeF Doanh Nghiệp",
       "category": "business",
       "weight": 26,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Hơn 50 chủ xe BYD DM-i tham gia buổi dã ngoại cuối năm",
-      "link": "https://tinhte.vn/thread/hon-50-chu-xe-byd-dm-i-tham-gia-buoi-da-ngoai-cuoi-nam.4200168/",
-      "summary": "Ngày 12/12, cộng đồng người dùng xe Super Hybrid DM-i của BYD tại Việt Nam sẽ có buổi tập trung quy mô lớn đầu tiên. Hơn 50 gia đình chủ xe tại TP.HCM sẽ cùng gặp gỡ trong buổi dã ngoại ngoài...",
-      "pub_date": "Fri, 11 Dec 2026 08:22:52 +0000",
+      "title": "Ý nghĩa lời bài hát \"Knockin' on Heaven's Door\" - Bob Dylan hát 1973",
+      "link": "https://tinhte.vn/thread/y-nghia-loi-bai-hat-knockin-on-heavens-door-bob-dylan-hat-1973.4200225/",
+      "summary": "Bài hát viết trên máy bay Đầu năm 1973, Bob Dylan đang ở Mexico, vừa đóng phim vừa viết nhạc cho phim cao bồi Pat Garrett and Billy the Kid của đạo diễn Sam Peckinpah. Dylan vào vai một nhân vật...",
+      "pub_date": "Sat, 12 Dec 2026 11:07:24 +0000",
       "source_name": "Tinhte.vn",
       "category": "local_tech_community",
       "weight": 30,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Nhìn lại Galaxy S8 sau 10 năm: từ màn hình vô cực 18,49 triệu đồng tới nút Bixby nhường cho Gemini",
-      "link": "https://tinhte.vn/thread/nhin-lai-galaxy-s8-sau-10-nam-tu-man-hinh-vo-cuc-18-49-trieu-dong-toi-nut-bixby-nhuong-cho-gemini.4199941/",
-      "summary": "Ngày 29/3/2017, Tinhte tường thuật trực tiếp lễ ra mắt Galaxy S8 và S8+ của Samsung tại New York (Mỹ). Đó là mẫu điện thoại mang áp lực nặng nhất với Samsung thời điểm ấy, bởi hãng vừa phải thu...",
-      "pub_date": "Fri, 11 Dec 2026 11:43:42 +0000",
+      "title": "iDroid: app Android chạy iOS 27 thật, không root, tới 120 FPS, cần 8 GB RAM và 50 GB trống",
+      "link": "https://tinhte.vn/thread/idroid-app-android-chay-ios-27-that-khong-root-toi-120-fps-can-8-gb-ram-va-50-gb-trong.4200428/",
+      "summary": "Ngày 11/12, nhà phát triển Weishu (tài khoản GitHub tiann), tác giả của KernelSU, phát hành bản 0.5 của iDroid, một app Android mã nguồn mở chạy hệ điều hành iOS 27.2.1 ngay trên điện thoại...",
+      "pub_date": "Sat, 12 Dec 2026 10:41:14 +0000",
       "source_name": "Tinhte.vn",
       "category": "local_tech_community",
       "weight": 30,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Google công bố Year in Search 2026: người Việt tìm gì nhiều nhất",
-      "link": "https://tinhte.vn/thread/google-cong-bo-year-in-search-2026-nguoi-viet-tim-gi-nhieu-nhat.4199900/",
-      "summary": "Google công bố danh sách Year in Search 2026 tại Việt Nam ngày 9/12, bao quát 9 chủ đề gồm xu hướng chung, tin tức, là gì, từ vựng Gen Z, cách làm, du lịch, phim ảnh, concert và lời bài hát....",
-      "pub_date": "Fri, 11 Dec 2026 11:53:09 +0000",
+      "title": "Mitsubishi Outlander hoàn toàn mới ra mắt Việt Nam, nhập khẩu từ Nhật, giá từ 1,106 tỷ đồng",
+      "link": "https://tinhte.vn/thread/mitsubishi-outlander-hoan-toan-moi-ra-mat-viet-nam-nhap-khau-tu-nhat-gia-tu-1-106-ty-dong.4200065/",
+      "summary": "Ngày 11/12/2026, Mitsubishi Outlander hoàn toàn mới chính thức ra mắt thị trường Việt Nam với hai phiên bản Luxury và Ultimate, đều là xe nhập khẩu nguyên chiếc từ Nhật Bản. Bản Luxury có giá...",
+      "pub_date": "Sat, 12 Dec 2026 11:23:13 +0000",
       "source_name": "Tinhte.vn",
       "category": "local_tech_community",
       "weight": 30,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Đi xem màn hình Samsung Spatial Signage: Chiếc màn hình 3D giả lập đổi cách xem quảng cáo",
-      "link": "https://tinhte.vn/thread/di-xem-man-hinh-samsung-spatial-signage-chiec-man-hinh-3d-gia-lap-doi-cach-xem-quang-cao.4198293/",
-      "summary": "Hôm nay mình tới Lotte Cinema nhưng không phải để coi phim. Mình tới để xem một cái màn hình rất mới, rất đặc biệt: Samsung Spatial Signage, màn hình quảng cáo 3D không cần kính, 85 inch, đang đặt...",
-      "pub_date": "Fri, 11 Dec 2026 09:00:28 +0000",
+      "title": "So sánh iPhone Duo vs ASUS ProArt GR1X 128GB: điện thoại gập và mini PC",
+      "link": "https://tinhte.vn/thread/so-sanh-iphone-duo-vs-asus-proart-gr1x-128gb-dien-thoai-gap-va-mini-pc.4197417/",
+      "summary": "Đặt iPhone Duo và ASUS ProArt GR1X lên cùng một cái bàn là thấy ngay hai món này không cùng một thế giới. Một bên là điện thoại gập cao cấp nhất của Apple, một bên là mini PC sinh ra để chạy AI...",
+      "pub_date": "Sat, 12 Dec 2026 10:56:14 +0000",
       "source_name": "Tinhte.vn",
       "category": "local_tech_community",
       "weight": 30,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "Đằng sau cái nóng 34,3°C giữa tháng 12 ở Hà Nội: El Niño mạnh nhất từ 1950 kéo dài tới đầu 2027",
-      "link": "https://tinhte.vn/thread/dang-sau-cai-nong-34-3c-giua-thang-12-o-ha-noi-el-nino-manh-nhat-tu-1950-keo-dai-toi-dau-2027.4199942/",
-      "summary": "Đầu tháng 12, đúng lúc miền Bắc bước vào chính đông, nhiều người ở Hà Nội lại phải mặc áo thun ra đường. Ngày 6/12, có tới 39 trong 87 trạm khí tượng ở Bắc Bộ ghi nhận nhiệt độ cao nhất ngày vượt...",
-      "pub_date": "Fri, 11 Dec 2026 10:56:14 +0000",
+      "title": "Apple Watch hết pin nhanh: 3 chỗ cần chỉnh, từ Màn hình luôn bật tới Chế độ nguồn điện thấp",
+      "link": "https://tinhte.vn/thread/apple-watch-het-pin-nhanh-3-cho-can-chinh-tu-man-hinh-luon-bat-toi-che-do-nguon-dien-thap.4200221/",
+      "summary": "Đồng hồ đeo từ sáng mà chưa tới tối đã báo pin yếu. Trước khi nghĩ tới chuyện pin chai, anh em có thể kiểm tra ba thứ chạy suốt ngày trên đồng hồ: Màn hình luôn bật, các tính năng đo và nhận dữ...",
+      "pub_date": "Sat, 12 Dec 2026 10:26:23 +0000",
       "source_name": "Tinhte.vn",
       "category": "local_tech_community",
       "weight": 30,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:04"
     },
     {
-      "title": "10 năm sau ngày khai tử IE 8, 9, 10: IE còn 0,01% nhưng lõi của nó vẫn chạy trong Edge tới 2029",
-      "link": "https://tinhte.vn/thread/10-nam-sau-ngay-khai-tu-ie-8-9-10-ie-con-0-01-nhung-loi-cua-no-van-chay-trong-edge-toi-2029.4199943/",
-      "summary": "Ngày 12/1/2016, Microsoft chính thức ngừng hỗ trợ Internet Explorer 8, 9 và 10. Kể từ hôm đó, người dùng các bản này trên Windows 7 và Windows Server 2008 R2 nhận được thông báo hết vòng đời hỗ...",
-      "pub_date": "Fri, 11 Dec 2026 09:12:12 +0000",
+      "title": "Tổng hợp kết quả Tinh tế Bình chọn 2026",
+      "link": "https://tinhte.vn/thread/tong-hop-ket-qua-tinh-te-binh-chon-2026.4200318/",
+      "summary": "Cổng bình chọn Tinh tế Bình chọn 2026 (TTBC26) đã đóng vào 0h ngày 11/12, ghi nhận sự tham gia của đông đảo anh em. Trong bài này mình tổng hợp kết quả của 113 hạng mục thuộc 11 nhóm, dựa trên...",
+      "pub_date": "Sat, 12 Dec 2026 11:48:53 +0000",
       "source_name": "Tinhte.vn",
       "category": "local_tech_community",
       "weight": 30,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:04"
+    },
+    {
+      "title": "Bill Gates cảnh báo kịch bản tồi tệ khi hacker tận dụng AI",
+      "link": "https://vnexpress.net/bill-gates-canh-bao-kich-ban-toi-te-khi-hacker-tan-dung-ai-5155306.html",
+      "summary": "Bill Gates cho rằng những vụ tấn công mạng có thể sẽ xảy ra hàng tuần, khi tin tặc tiếp cận những mô hình AI ngày càng tiên tiến.",
+      "pub_date": "Sat, 12 Dec 2026 18:00:00 +0700",
+      "source_name": "VnExpress Số Hóa",
+      "category": "tech_digital",
+      "weight": 29,
+      "fetched_at": "2026-12-12 19:05"
+    },
+    {
+      "title": "Apple có thể ra bốn phiên bản iPhone Pro 2027",
+      "link": "https://vnexpress.net/apple-co-the-ra-bon-phien-ban-iphone-pro-2027-5154808.html",
+      "summary": "Apple được cho là sẽ công bố song song hai phiên bản iPhone Pro và Pro Max với màn hình phẳng và hai điện thoại có màn hình cong bốn cạnh.",
+      "pub_date": "Sat, 12 Dec 2026 15:00:00 +0700",
+      "source_name": "VnExpress Số Hóa",
+      "category": "tech_digital",
+      "weight": 29,
+      "fetched_at": "2026-12-12 19:05"
+    },
+    {
+      "title": "Tàu Voyager 1 nối lại liên lạc với Trái Đất sau 4 tuần im lặng",
+      "link": "https://vnexpress.net/tau-voyager-1-noi-lai-lien-lac-voi-trai-dat-sau-4-tuan-im-lang-5155352.html",
+      "summary": "Voyager 1 bắt đầu chuyển dữ liệu về Trái Đất sau gần một tháng mất kết nối do sự cố bắt nguồn từ lỗi máy tính.",
+      "pub_date": "Sat, 12 Dec 2026 13:42:19 +0700",
+      "source_name": "VnExpress Số Hóa",
+      "category": "tech_digital",
+      "weight": 29,
+      "fetched_at": "2026-12-12 19:05"
+    },
+    {
+      "title": "iPhone Duo vẫn hoạt động sau một triệu lần gập mở",
+      "link": "https://vnexpress.net/iphone-duo-van-hoat-dong-sau-mot-trieu-lan-gap-mo-5154390.html",
+      "summary": "iPhone Duo, điện thoại màn hình gập của Apple, hoạt động ổn định sau hơn một triệu lần gập thử nghiệm, tương đương 27 năm sử dụng thực tế.",
+      "pub_date": "Sat, 12 Dec 2026 10:00:00 +0700",
+      "source_name": "VnExpress Số Hóa",
+      "category": "tech_digital",
+      "weight": 29,
+      "fetched_at": "2026-12-12 19:05"
+    },
+    {
+      "title": "CEO Anthropic: 'Huang, Zuckerberg không hiểu bản chất AI'",
+      "link": "https://vnexpress.net/ceo-anthropic-huang-zuckerberg-khong-hieu-ban-chat-ai-5155136.html",
+      "summary": "CEO Anthropic Dario Amodei bày tỏ lo ngại rằng nhiều lãnh đạo trong lĩnh vực công nghệ truyền thống không hiểu bản chất AI, vốn phức tạp và khó lường.",
+      "pub_date": "Sat, 12 Dec 2026 07:00:00 +0700",
+      "source_name": "VnExpress Số Hóa",
+      "category": "tech_digital",
+      "weight": 29,
+      "fetched_at": "2026-12-12 19:05"
+    },
+    {
+      "title": "7 dấu mốc đưa điện toán lượng tử tiến gần thực tế năm 2026",
+      "link": "https://vnexpress.net/7-dau-moc-dua-dien-toan-luong-tu-tien-gan-thuc-te-nam-2026-5153853.html",
+      "summary": "Sau nhiều năm đối mặt với những rào cản, điện toán lượng tử ghi nhận loạt đột phá trong năm 2026, mở ra triển vọng ứng dụng thực tế.",
+      "pub_date": "Sat, 12 Dec 2026 05:00:00 +0700",
+      "source_name": "VnExpress Số Hóa",
+      "category": "tech_digital",
+      "weight": 29,
+      "fetched_at": "2026-12-12 19:05"
     }
   ],
   "international": [
     {
-      "title": "Tổng thống Trump mời tân Thủ tướng Israel tới Nhà Trắng",
-      "link": "https://tuoitre.vn/tong-thong-trump-moi-tan-thu-tuong-israel-toi-nha-trang-100261211160706813.htm",
-      "summary": "Tổng thống Mỹ Donald Trump cho biết ông đã mời tân Thủ tướng Israel Gadi Eisenkot đến Nhà Trắng để hội đàm.",
-      "pub_date": "12/11/2026 4:27:00 PM",
+      "title": "Hàng chục nghìn người Mỹ sẽ tuần hành đòi công lý cho đầu bếp gốc Hoa",
+      "link": "https://vnexpress.net/hang-chuc-nghin-nguoi-my-se-tuan-hanh-doi-cong-ly-cho-dau-bep-goc-hoa-5155439.html",
+      "summary": "Hàng chục nghìn người tại 85 thành phố Mỹ sẽ xuống đường để đòi công lý cho Jacky Liang và thể hiện sức mạnh đoàn kết của cộng đồng người gốc Á.",
+      "pub_date": "Sat, 12 Dec 2026 17:15:07 +0700",
+      "source_name": "VnExpress Thế Giới",
+      "category": "world_geopolitics",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:05"
+    },
+    {
+      "title": "Nhà máy thuốc súng nổ dữ dội, cả thị trấn sơ tán",
+      "link": "https://vnexpress.net/nha-may-thuoc-sung-no-du-doi-ca-thi-tran-so-tan-5155411.html",
+      "summary": "Nhà máy thuốc súng ở ngoại ô thủ đô Belgrade phát nổ dữ dội, khiến hàng trăm người bị thương, buộc thị trấn 6.000 dân gần đó phải sơ tán.",
+      "pub_date": "Sat, 12 Dec 2026 14:54:26 +0700",
+      "source_name": "VnExpress Thế Giới",
+      "category": "world_geopolitics",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:05"
+    },
+    {
+      "title": "Tổng thống Trump: Đã đến lúc ông Netanyahu rời đi",
+      "link": "https://vnexpress.net/tong-thong-trump-da-den-luc-ong-netanyahu-roi-di-5155280.html",
+      "summary": "Tổng thống Trump hoan nghênh ông Eisenkot thay thế ông Netanyahu, cho rằng tân Thủ tướng sẽ giúp quan hệ của Israel với thế giới trở nên tốt hơn.",
+      "pub_date": "Sat, 12 Dec 2026 14:11:00 +0700",
+      "source_name": "VnExpress Thế Giới",
+      "category": "world_geopolitics",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:05"
+    },
+    {
+      "title": "Vòng xoáy pháp lý cản trở ông Netanyahu giành lại ghế thủ tướng Israel",
+      "link": "https://vnexpress.net/vong-xoay-phap-ly-can-tro-ong-netanyahu-gianh-lai-ghe-thu-tuong-israel-5155276.html",
+      "summary": "Cựu thủ tướng Netanyahu đang đối mặt hàng loạt thách thức pháp lý và chính trị, phủ bóng đen lên tham vọng tái xuất chính trường của ông.",
+      "pub_date": "Sat, 12 Dec 2026 12:15:48 +0700",
+      "source_name": "VnExpress Thế Giới",
+      "category": "world_geopolitics",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:05"
+    },
+    {
+      "title": "Trung Quốc khoe nhà bảo vệ tiêm kích J-20 khỏi bom xuyên phá",
+      "link": "https://vnexpress.net/trung-quoc-khoe-nha-bao-ve-tiem-kich-j-20-khoi-bom-xuyen-pha-5155285.html",
+      "summary": "Trung Quốc giới thiệu nhà chứa máy bay kiên cố, được thiết kế để bảo vệ tiêm kích khỏi các loại bom xuyên phá nặng đến 2,3 tấn.",
+      "pub_date": "Sat, 12 Dec 2026 11:06:51 +0700",
+      "source_name": "VnExpress Thế Giới",
+      "category": "world_geopolitics",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:05"
+    },
+    {
+      "title": "Bán đấu giá bảo kiếm của Napoleon kèm điều kiện cấm rời Pháp",
+      "link": "https://vnexpress.net/ban-dau-gia-bao-kiem-cua-napoleon-kem-dieu-kien-cam-roi-phap-5155336.html",
+      "summary": "Thanh kiếm Napoleon Bonaparte mang theo trong trận Marengo năm 1800 được bán với giá 3,4 triệu USD kèm điều kiện không được mang ra khỏi Pháp.",
+      "pub_date": "Sat, 12 Dec 2026 11:05:28 +0700",
+      "source_name": "VnExpress Thế Giới",
+      "category": "world_geopolitics",
+      "weight": 30,
+      "fetched_at": "2026-12-12 19:05"
+    },
+    {
+      "title": "Nổ nhà máy sản xuất thuốc nổ ở Serbia, hơn 700 người bị thương, nhiều người chết",
+      "link": "https://tuoitre.vn/no-nha-may-san-xuat-thuoc-no-o-serbia-hon-700-nguoi-bi-thuong-nhieu-nguoi-chet-10026121215541364.htm",
+      "summary": "Vụ nổ nghiêm trọng ở Serbia đã phá hủy nhà máy sản xuất thuốc nổ ở Serbia và khu dân cư lân cận. Hơn 700 người bị thương, nhiều người chết.",
+      "pub_date": "12/12/2026 5:31:00 PM",
       "source_name": "Tuổi Trẻ Thế Giới",
       "category": "world_geopolitics",
       "weight": 29,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Tổng Bí thư, Chủ tịch Trung Quốc Tập Cận Bình sẽ tham dự hội nghị G20 tại Mỹ",
-      "link": "https://tuoitre.vn/tong-bi-thu-chu-tich-trung-quoc-tap-can-binh-se-tham-du-hoi-nghi-g20-tai-my-100261211153457488.htm",
-      "summary": "Bộ Ngoại giao Trung Quốc xác nhận Tổng Bí thư, Chủ tịch Trung Quốc Tập Cận Bình sẽ đến thành phố Miami (bang Florida, Mỹ) để dự hội nghị thượng đỉnh G20.",
-      "pub_date": "12/11/2026 3:47:00 PM",
+      "title": "Chủ tịch Quốc hội Trần Thanh Mẫn gặp gỡ cộng đồng người Việt Nam tại Nga",
+      "link": "https://tuoitre.vn/chu-tich-quoc-hoi-tran-thanh-man-gap-go-cong-dong-nguoi-viet-nam-tai-nga-100261212143515102.htm",
+      "summary": "Chủ tịch Quốc hội mong cộng đồng 80.000 người Việt Nam tại Nga phát huy vai trò cầu nối, góp phần củng cố và phát triển quan hệ Việt - Nga.",
+      "pub_date": "12/12/2026 5:15:00 PM",
       "source_name": "Tuổi Trẻ Thế Giới",
       "category": "world_geopolitics",
       "weight": 29,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Robot Trung Quốc đấu võ MMA khiến hàng ngàn kỹ sư SpaceX phải mắt tròn, mắt dẹt",
-      "link": "https://tuoitre.vn/robot-trung-quoc-dau-vo-mma-khien-hang-ngan-ky-su-spacex-phai-mat-tron-mat-det-100261211152631171.htm",
-      "summary": "Hai robot hình người liên tục đấm, đá, thậm chí bật nhảy tung cú đá vào đối thủ trong màn trình diễn trước hàng ngàn nhân viên SpaceX tại Texas, Mỹ.",
-      "pub_date": "12/11/2026 3:37:00 PM",
+      "title": "Tổng lãnh sự Trung Quốc tại TP.HCM: Mỗi tô phở là sự hài hòa giữa núi sông và con người",
+      "link": "https://tuoitre.vn/tong-lanh-su-trung-quoc-tai-tphcm-mot-to-pho-la-su-hai-hoa-giua-nui-song-va-con-nguoi-100261212120406743.htm",
+      "summary": "Tổng lãnh sự Trung Quốc tại TP.HCM đánh giá cao những giá trị văn hóa, dưỡng sinh và triết lý ngũ hành được gửi gắm trong món phở.",
+      "pub_date": "12/12/2026 3:34:00 PM",
       "source_name": "Tuổi Trẻ Thế Giới",
       "category": "world_geopolitics",
       "weight": 29,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Mất ghế Thủ tướng, ông Netanyahu đối mặt pháp đình",
-      "link": "https://tuoitre.vn/mat-ghe-thu-tuong-ong-netanyahu-doi-mat-phap-dinh-100261211151351637.htm",
-      "summary": "Ông Netanyahu đang phải đối mặt với phiên tòa xét xử tham nhũng và lệnh truy nã của Tòa án Hình sự quốc tế.",
-      "pub_date": "12/11/2026 3:32:00 PM",
+      "title": "Mỹ muốn viện trợ lượng thuốc trị giá 200-300 triệu USD cho Iran",
+      "link": "https://tuoitre.vn/my-muon-vien-tro-luong-thuoc-tri-gia-200-300-trieu-usd-cho-iran-100261212120533263.htm",
+      "summary": "Chính quyền Mỹ đề nghị tạo điều kiện vận chuyển tới Iran lượng thuốc trị giá 200 - 300 triệu USD, trong bối cảnh dịch cúm lan rộng ở quốc gia Tây Á này.",
+      "pub_date": "12/12/2026 2:50:00 PM",
       "source_name": "Tuổi Trẻ Thế Giới",
       "category": "world_geopolitics",
       "weight": 29,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Dario Amodei - điềm lành hay điềm dữ cho tương lai nhân loại?",
-      "link": "https://tuoitre.vn/dario-amodei-diem-lanh-hay-diem-du-cho-tuong-lai-nhan-loai-100261211130014163.htm",
-      "summary": "Dario Amodei, 'Nhân vật của năm 2026', chính là ẩn số mâu thuẫn kỳ lạ nhất của thời đại.",
-      "pub_date": "12/11/2026 1:33:00 PM",
+      "title": "Mỗi cái tên khí tài tại Triển lãm Quốc phòng quốc tế Việt Nam 2026 đều mang theo câu chuyện",
+      "link": "https://tuoitre.vn/moi-cai-ten-khi-tai-tai-trien-lam-quoc-phong-quoc-te-viet-nam-2026-deu-mang-theo-cau-chuyen-100261212122048617.htm",
+      "summary": "Bên cạnh dàn khí tài do Việt Nam sản xuất mang tên Cổ Loa, Sông Mã, Vân Phong…, Triển lãm Quốc phòng 2026 còn quy tụ nhiều vũ khí quốc tế sở hữu tên gọi đầy thú vị.",
+      "pub_date": "12/12/2026 2:34:00 PM",
       "source_name": "Tuổi Trẻ Thế Giới",
       "category": "world_geopolitics",
       "weight": 29,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Các chính đảng tại Đuma Quốc gia Nga đều ủng hộ phát triển quan hệ với Việt Nam",
-      "link": "https://tuoitre.vn/cac-chinh-dang-tai-duma-quoc-gia-nga-deu-ung-ho-phat-trien-quan-he-voi-viet-nam-10026121112540569.htm",
-      "summary": "Chủ tịch Đuma Quốc gia, Quốc hội Liên bang Nga Vyacheslav Volodin đã có cuộc hội đàm với Chủ tịch Quốc hội Trần Thanh Mẫn vào ngày 10-12.",
-      "pub_date": "12/11/2026 1:16:00 PM",
+      "title": "Cựu chiến binh 97 tuổi tự hào với khí tài hiện đại, người trẻ bất ngờ với tên lửa",
+      "link": "https://tuoitre.vn/cuu-chien-binh-97-tuoi-tu-hao-voi-khi-tai-hien-dai-nguoi-tre-bat-ngo-voi-ten-lua-100261212063737006.htm",
+      "summary": "Triển lãm Quốc phòng quốc tế Việt Nam 2026 tại sân bay Gia Lâm (Hà Nội) từ ngày 10 đến 13-12. Từ hôm nay (12-12), triển lãm chính thức mở cửa miễn phí, thu hút hàng vạn người dân và khách tham quan đến trải nghiệm, tìm hiểu các sản phẩm quốc phòng.",
+      "pub_date": "12/12/2026 2:06:00 PM",
       "source_name": "Tuổi Trẻ Thế Giới",
       "category": "world_geopolitics",
       "weight": 29,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-      "link": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-      "summary": "Oil prices fell sharply on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
-      "pub_date": "Fri, 11 Dec 2026 10:43:59 GMT",
+      "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+      "link": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+      "summary": "Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.",
+      "pub_date": "Fri, 11 Dec 2026 22:29:18 GMT",
       "source_name": "CNBC Economy",
       "category": "global_economy",
       "weight": 29,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
-      "link": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
-      "summary": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation.",
-      "pub_date": "Fri, 11 Dec 2026 11:34:51 GMT",
+      "title": "Senate passes funding bill, averting government shutdown with hours to spare",
+      "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+      "summary": "The government funding bill will extend funding at current levels through March 2027.",
+      "pub_date": "Sat, 12 Dec 2026 02:05:02 GMT",
       "source_name": "CNBC Economy",
       "category": "global_economy",
       "weight": 29,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
-      "link": "https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html",
-      "summary": "Football lovers are using the third quarter of the year to plug back into TV — and overturn historical cord-cutting trends.",
-      "pub_date": "Fri, 11 Dec 2026 11:34:34 GMT",
+      "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
+      "link": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+      "summary": "CNBC analysis finds a large concentration of Kalshi block trades involved sports contracts as institutions use the platform to hedge event-specific risks.",
+      "pub_date": "Sat, 12 Dec 2026 11:05:01 GMT",
       "source_name": "CNBC Economy",
       "category": "global_economy",
       "weight": 29,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
-      "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-      "summary": "Lawmakers on the House Intelligence Committee said they didn't like what they hard from Nvidia's Jensen Huang in his closed-door testimony.",
-      "pub_date": "Thu, 10 Dec 2026 22:53:34 GMT",
+      "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+      "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+      "summary": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.",
+      "pub_date": "Fri, 11 Dec 2026 21:41:41 GMT",
       "source_name": "CNBC Economy",
       "category": "global_economy",
       "weight": 29,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
-      "link": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
-      "summary": "The plan allocates $700 million to two Tennessee plants and $700 million to Nissan’s Canton, Mississippi, assembly plant.",
-      "pub_date": "Fri, 11 Dec 2026 09:00:01 GMT",
+      "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
+      "link": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
+      "summary": "European startups are raising capital for batteries, storage and synthetic fuels as AI power demand and clean-tech supply risks grow.",
+      "pub_date": "Sat, 12 Dec 2026 06:00:01 GMT",
       "source_name": "CNBC Economy",
       "category": "global_economy",
       "weight": 29,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
       "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
       "link": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
       "summary": "Cyber shortcomings appeared to allow a hacker access to passport scans, biometric data and travel records of dozens of high-profile people.",
-      "pub_date": "Fri, 11 Dec 2026 10:58:42 GMT",
+      "pub_date": "Fri, 11 Dec 2026 12:59:15 GMT",
       "source_name": "CNBC Economy",
       "category": "global_economy",
       "weight": 29,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-      "link": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-      "summary": "Oil prices fell sharply on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
-      "pub_date": "Fri, 11 Dec 2026 10:43:59 GMT",
+      "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+      "link": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+      "summary": "Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.",
+      "pub_date": "Fri, 11 Dec 2026 22:29:18 GMT",
       "source_name": "CNBC World News",
       "category": "world_politics",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
-      "link": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
-      "summary": "The White House has opposed the resolution, claiming \"immediate, material risks to U.S. forces and missions.\"",
-      "pub_date": "Fri, 11 Dec 2026 07:26:54 GMT",
+      "title": "Senate passes funding bill, averting government shutdown with hours to spare",
+      "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+      "summary": "The government funding bill will extend funding at current levels through March 2027.",
+      "pub_date": "Sat, 12 Dec 2026 02:05:02 GMT",
       "source_name": "CNBC World News",
       "category": "world_politics",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
-      "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-      "summary": "Lawmakers on the House Intelligence Committee said they didn't like what they hard from Nvidia's Jensen Huang in his closed-door testimony.",
-      "pub_date": "Thu, 10 Dec 2026 22:53:34 GMT",
+      "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
+      "link": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
+      "summary": "European startups are raising capital for batteries, storage and synthetic fuels as AI power demand and clean-tech supply risks grow.",
+      "pub_date": "Sat, 12 Dec 2026 06:00:01 GMT",
       "source_name": "CNBC World News",
       "category": "world_politics",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Indian investors pull out from domestic stock market as foreign capital makes record comeback",
-      "link": "https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html",
-      "summary": "Local investors play a significant role in Indian equity markets, together owning more than 43% of the free float market cap of companies listed on India's major exchange.",
-      "pub_date": "Fri, 11 Dec 2026 07:02:01 GMT",
+      "title": "A pro-business mayor is shaking up France’s presidential race",
+      "link": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html",
+      "summary": "David Lisnard wants to take an \"Elon Musk-like axe to the French state.\"",
+      "pub_date": "Sat, 12 Dec 2026 11:17:34 GMT",
       "source_name": "CNBC World News",
       "category": "world_politics",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
-      "link": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
-      "summary": "Cyber shortcomings appeared to allow a hacker access to passport scans, biometric data and travel records of dozens of high-profile people.",
-      "pub_date": "Fri, 11 Dec 2026 10:58:42 GMT",
+      "title": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
+      "link": "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html",
+      "summary": "About $107 billion in middle-market private credit loans comes due in 2027, nearly four times the 2026 total, as weaker borrowers face tougher lending terms.",
+      "pub_date": "Fri, 11 Dec 2026 12:03:29 GMT",
       "source_name": "CNBC World News",
       "category": "world_politics",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
-      "link": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
-      "summary": "The IEA cut its 2027 global oil supply forecast by 1.3 million barrels per day, citing rising security risks and a lack of OPEC+ production targets.",
-      "pub_date": "Fri, 11 Dec 2026 10:32:28 GMT",
+      "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+      "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+      "summary": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.",
+      "pub_date": "Fri, 11 Dec 2026 21:41:41 GMT",
       "source_name": "CNBC World News",
       "category": "world_politics",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-      "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-      "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
-      "pub_date": "Fri, 11 Dec 2026 11:40:39 GMT",
+      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+      "summary": "A number of people are dead and hundreds injured, local officials say.",
+      "pub_date": "Sat, 12 Dec 2026 11:33:13 GMT",
       "source_name": "BBC World News",
       "category": "world_geopolitics",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-      "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
-      "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
-      "pub_date": "Fri, 11 Dec 2026 00:12:22 GMT",
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+      "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+      "pub_date": "Sat, 12 Dec 2026 01:25:30 GMT",
       "source_name": "BBC World News",
       "category": "world_geopolitics",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
-      "link": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
-      "summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
-      "pub_date": "Fri, 11 Dec 2026 00:42:04 GMT",
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+      "pub_date": "Sat, 12 Dec 2026 11:25:39 GMT",
       "source_name": "BBC World News",
       "category": "world_geopolitics",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
-      "link": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
-      "summary": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.",
-      "pub_date": "Thu, 10 Dec 2026 23:43:05 GMT",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+      "pub_date": "Sat, 12 Dec 2026 11:14:55 GMT",
       "source_name": "BBC World News",
       "category": "world_geopolitics",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-      "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
-      "pub_date": "Fri, 11 Dec 2026 04:17:38 GMT",
+      "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+      "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
+      "pub_date": "Sat, 12 Dec 2026 07:42:08 GMT",
       "source_name": "BBC World News",
       "category": "world_geopolitics",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-      "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-      "pub_date": "Fri, 11 Dec 2026 11:15:53 GMT",
+      "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
+      "link": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
+      "summary": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.",
+      "pub_date": "Fri, 11 Dec 2026 17:48:41 GMT",
       "source_name": "BBC World News",
       "category": "world_geopolitics",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     }
   ],
   "technology": [
     {
-      "title": "Prices and chipsets for the entire Realme 17 series leak",
-      "link": "https://www.gsmarena.com/prices_and_chipsets_for_the_entire_realme_17_series_leak-news-75867.php",
-      "summary": "Realme officially confirmed the Realme 17 Ultra a couple of days ago, and a leak from the same day pointed to a January 2027 India launch for the standard Realme 17 5G. Today, a tipster on X has shared how much he expects the three main members of the Realme 17 series to cost in ...",
-      "pub_date": "Fri, 11 Dec 2026 12:43:02 +0100",
+      "title": "Deals: Pixel 11 Pro and Pixel 11 Pro XL are up to 20% off, come with a free Pixel Watch 5",
+      "link": "https://www.gsmarena.com/deals_pixel_11_pro_and_pixel_11_pro_xl_are_up_to_20_off_come_with_a_free_pixel_watch_5-news-75880.php",
+      "summary": "Amazon UK will throw in a free Pixel Watch 5 if you buy a Pixel 11 Pro or 11 Pro XL. It’s the Wi-Fi version of the watch, but you can pick between the 41mm and the 45mm versions – these normally cost £370 and £400, respectively. Pixel 11 Pro and Pixel 11 Pro XL • The Pixel 11 fam...",
+      "pub_date": "Sat, 12 Dec 2026 12:12:02 +0100",
       "source_name": "GSMArena",
       "category": "mobile_hardware",
       "weight": 30,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Huawei MatePad Air Z goes global",
-      "link": "https://www.gsmarena.com/huawei_matepad_air_z_goes_global-news-75871.php",
-      "summary": "Yesterday Huawei introduced a plethora of devices for the global market, including its Pura X Max foldable, Watch Air and three pairs of wireless earbuds. But those were not the only devices that took the stage, as we also got the global launch of the MatePad Air Z tablet. This o...",
-      "pub_date": "Fri, 11 Dec 2026 11:39:02 +0100",
+      "title": "Samsung may use Exynos more as Qualcomm and MediaTek chips get pricier",
+      "link": "https://www.gsmarena.com/samsung_may_use_exynos_more_as_qualcomm_and_mediatek_chips_get_pricier-news-75881.php",
+      "summary": "Rising memory prices have already been pushing up the cost of building smartphones, and now mobile chipset prices are climbing as well. According to Counterpoint Research, the latest flagship chipsets from Qualcomm and MediaTek have become more than 20% more expensive than their ...",
+      "pub_date": "Sat, 12 Dec 2026 09:39:02 +0100",
       "source_name": "GSMArena",
       "category": "mobile_hardware",
       "weight": 30,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Xiaomi to be the first to use Qualcomm's Firewheel AI coprocessor",
-      "link": "https://www.gsmarena.com/xiaomi_to_be_the_first_to_use_qualcomms_firewheel_ai_coprocessor-news-75864.php",
-      "summary": "Earlier this month, Qualcomm CEO Cristiano Amon revealed that the company will announce a dedicated AI coprocessor for phones and tablets at Mobile World Congress in March. Leaks have since named it CPN3050, codenamed \"Firewheel\", and said it comes with its own co-packaged memory...",
-      "pub_date": "Fri, 11 Dec 2026 10:36:02 +0100",
+      "title": "Motorola Signature 27 gets taken apart on video, here's how repairable it is",
+      "link": "https://www.gsmarena.com/motorola_signature_27_gets_taken_apart_on_video_heres_how_repairable_it_is-news-75882.php",
+      "summary": "The Motorola Signature 27 has been available for a few weeks now, so it's time for the YouTube channel PBKreviews to take it apart on video to show what's inside and how easy it is to repair. Spoiler alert: the phone gets a repairability score of 6.5 out of 10. It gets 1.5/2 for ...",
+      "pub_date": "Sat, 12 Dec 2026 07:07:02 +0100",
       "source_name": "GSMArena",
       "category": "mobile_hardware",
       "weight": 30,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "WhatsApp introduces Sound Stickers",
-      "link": "https://www.gsmarena.com/whatsapp_introduces_sound_stickers-news-75857.php",
-      "summary": "After the Sound Stickers rolled out to WhatsApp beta users some time ago, the company is officially introducing them to everyone. Sound Stickers are exactly what they sound like - stickers with sounds. The app allows you to convert videos into stickers and retain the video's orig...",
-      "pub_date": "Fri, 11 Dec 2026 09:33:02 +0100",
+      "title": "vivo S70 Flagship Edition's key specs confirmed ahead of launch",
+      "link": "https://www.gsmarena.com/vivo_s70_flagship_editions_key_specs_confirmed_ahead_of_launch-news-75878.php",
+      "summary": "The vivo S70 and S70 Flagship Edition are set to debut in China on December 14. Ahead of the launch, vivo has revealed the lineup's design and color options, and has now shared some of the key specs of the Flagship Edition. In a post on Weibo, vivo confirmed that the S70 Flagship...",
+      "pub_date": "Sat, 12 Dec 2026 04:31:02 +0100",
       "source_name": "GSMArena",
       "category": "mobile_hardware",
       "weight": 30,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Huawei teases the global launch of the Mate X8",
-      "link": "https://www.gsmarena.com/huawei_teases_the_global_launch_of_the_mate_x8-news-75862.php",
-      "summary": "Huawei's star of the day is the now-globally available Pura X Max (review out now!), but Huawei also had time to tease its conventional book style foldable, the Mate X8. The teaser on X focuses on the Mate X8's bigger, brighter, and flatter folding display. It's now a tandem OLED...",
-      "pub_date": "Fri, 11 Dec 2026 08:31:02 +0100",
+      "title": "Google Fitbit Air gets 12 new sports modes and improved tracking",
+      "link": "https://www.gsmarena.com/google_fitbit_air_gets_12_new_sports_modes_and_improved_tracking-news-75875.php",
+      "summary": "Google's screenless fitness tracker, the Fitbit Air, is getting several new sports modes and improved activity tracking with its latest software update. The update adds 12 new sports modes, including badminton, basketball, baseball, boxing, cricket, mountain biking, padel, pickle...",
+      "pub_date": "Sat, 12 Dec 2026 02:01:02 +0100",
       "source_name": "GSMArena",
       "category": "mobile_hardware",
       "weight": 30,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "OnePlus Turbo 7 Pro's design and colors revealed, to offer a pin connected fan",
-      "link": "https://www.gsmarena.com/oneplus_turbo_7_pros_design_and_colors_revealed_to_offer_a_pin_connected_fan-news-75855.php",
-      "summary": "We've been hearing quite a bit about the OnePlus Turbo 7 and Turbo 7 Pro lately, and the brand has now officially confirmed several details about the Pro model. OnePlus has revealed its design, color options, and details about a unique cooling accessory for the phone. The OnePlus...",
-      "pub_date": "Fri, 11 Dec 2026 07:02:03 +0100",
+      "title": "Samsung Galaxy Z Fold9 series to have a thinner design and a bigger battery",
+      "link": "https://www.gsmarena.com/samsung_galaxy_z_fold9_series_bigger_battery_thinner_design_tipped-news-75870.php",
+      "summary": "Multiple reports have suggested that next year's Galaxy Z Fold9 and Galaxy Z Fold9 Ultra will have the same cameras as their predecessors. While that's disappointing, the Fold9 series will improve in two areas: battery and thickness. According to a post on Naver by tipster Lanzuk...",
+      "pub_date": "Fri, 11 Dec 2026 23:59:02 +0100",
       "source_name": "GSMArena",
       "category": "mobile_hardware",
       "weight": 30,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "After outcry, Chamberlain decides it doesn’t own your data",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-      "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it...",
-      "pub_date": "2026-12-11T04:07:13-05:00",
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the late...",
+      "pub_date": "2026-12-11T17:14:33-05:00",
       "source_name": "The Verge Tech",
       "category": "tech_general",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
-      "link": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
-      "summary": "Big Walk games studio House House just won the Games for Impact award at The Game Awards, and developer Jake Strasser had a message for the crowd that received 25 seconds of applause: \"Free Palestine.\" After giving the audience nearly half a minute to clap and shout, he added a c...",
-      "pub_date": "2026-12-10T23:51:12-05:00",
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, ...",
+      "pub_date": "2026-12-11T18:13:05-05:00",
       "source_name": "The Verge Tech",
       "category": "tech_general",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Fallout season 3 streams in the summer",
-      "link": "https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video",
-      "summary": "It's looking like a post-apocalyptic summer in 2027. Amazon revealed that season 3 of its live-action Fallout series will debut next summer, and we also got a very brief teaser trailer hinting at what's in store. It's less than a minute long, but the clip shows the main cast of c...",
-      "pub_date": "2026-12-10T21:38:12-05:00",
+      "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
+      "link": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
+      "summary": "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the front of the card, as highlighted in the image above), microSD ...",
+      "pub_date": "2026-12-11T16:31:25-05:00",
       "source_name": "The Verge Tech",
       "category": "tech_general",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "The next BioShock is a new shooter called Memento Mori",
-      "link": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake",
-      "summary": "BioShock is back in a big way. At The Game Awards, 2K announced details about two upcoming BioShock titles: a new game called BioShock Memento Mori and a remake of the original that kicked off the franchise. Memento Mori doesn't have a release window, but the remake is set to lau...",
-      "pub_date": "2026-12-10T21:12:06-05:00",
+      "title": "Matic is making a robot with arms",
+      "link": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+      "summary": "The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline \"A helping hand.\" An accompanying image reveals the robo...",
+      "pub_date": "2026-12-11T15:51:33-05:00",
       "source_name": "The Verge Tech",
       "category": "tech_general",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "The Game Awards 2026: All the biggest news and trailers",
-      "link": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements",
-      "summary": "Another edition of The Game Awards has come and gone, and this year it was a jam-packed showcase in more ways than one. Big Walk developer House House made headlines not just by winning awards, but by using the opportunity onstage to say “Free Palestine” and call for a boycott of...",
-      "pub_date": "2026-12-10T23:29:36-05:00",
+      "title": "The Verge’s 2026 holiday gift guide",
+      "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direc...",
+      "pub_date": "2026-12-11T15:07:14-05:00",
       "source_name": "The Verge Tech",
       "category": "tech_general",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "The Odyssey 4K Blu-ray is supposed to look that way",
-      "link": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
-      "summary": "Christopher Nolan isn't a stranger to criticism when it comes to the choices made for the disc releases of his films. Even some theatrical decisions have sent the internet into rage: Tenet's dialogue was criticized for being low in the mix, and I remember missing most of what Tom...",
-      "pub_date": "2026-12-10T17:12:43-05:00",
+      "title": "Resident Evil Requiem is half off for the first time for a few more hours",
+      "link": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
+      "summary": "The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until 8:00PM ET. Originally $69.99, it’s down to $34.99 on PlayStation 5, Xbox Series X, and on Nintendo Switch 2 (Game-Key Card) at A...",
+      "pub_date": "2026-12-11T14:28:01-05:00",
       "source_name": "The Verge Tech",
       "category": "tech_general",
       "weight": 28,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Galaxy Z Fold 9 could somehow fit a bigger battery while getting slimmer",
-      "link": "https://www.androidauthority.com/fold-9-battery-slim-rumor-3745568/",
-      "summary": "The Galaxy Z Fold 9's battery could cross the 5,000mAh mark, leaker claims.",
-      "pub_date": "Fri, 11 Dec 2026 11:27:08 +0000",
+      "title": "I tested three of the best flagship phone batteries, and I’d pick the Pixel 11 Pro XL",
+      "link": "https://www.androidauthority.com/iphone-galaxy-pixel-battery-test-3744670/",
+      "summary": "The iPhone 18 Pro Max has the biggest battery, but can it outlast the latest Pixel and Galaxy?",
+      "pub_date": "Sat, 12 Dec 2026 11:00:23 +0000",
       "source_name": "Android Authority",
       "category": "android_specialized",
       "weight": 27,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Google Play Store is making biometric purchase verification the default on Android",
-      "link": "https://www.androidauthority.com/google-play-store-biometric-purchase-verification-3745519/",
-      "summary": "The change will take effect over the coming weeks.",
-      "pub_date": "Fri, 11 Dec 2026 09:46:40 +0000",
+      "title": "Google is shutting down the Nest app: Do these 3 things before January 25",
+      "link": "https://www.androidauthority.com/google-nest-shutdown-january-25-3744851/",
+      "summary": "Once your data is safely backed up, there is no harm in letting Google handle the final device transfer.",
+      "pub_date": "Sat, 12 Dec 2026 10:00:44 +0000",
       "source_name": "Android Authority",
       "category": "android_specialized",
       "weight": 27,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Peanuts Native 0.2.0 brings Red Dead Redemption and 43 other Switch games to Android",
-      "link": "https://www.androidauthority.com/peanuts-native-0-2-0-switch-games-android-3745529/",
-      "summary": "The \"Peanut Butter\" update expands its game library to 197 titles alongside UI and controller upgrades.",
-      "pub_date": "Fri, 11 Dec 2026 09:41:24 +0000",
+      "title": "OpenAI launches GPT-6.3 Astra with new ways to understand sound and video",
+      "link": "https://www.androidauthority.com/gpt-6-3-astra-3745840/",
+      "summary": "OpenAI calls new GPT-6.3 Astra its fastest frontier model yet.",
+      "pub_date": "Fri, 11 Dec 2026 23:15:20 +0000",
       "source_name": "Android Authority",
       "category": "android_specialized",
       "weight": 27,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "YouTube’s custom app icons are reaching more people, but they’re still a Premium perk",
-      "link": "https://www.androidauthority.com/youtube-premium-app-icon-3745530/",
-      "summary": "You can now choose from eight YouTube icons, so long as you pay for Premium.",
-      "pub_date": "Fri, 11 Dec 2026 09:40:26 +0000",
+      "title": "Pixel 11 Pro 512GB is still $350 off at its Black Friday price",
+      "link": "https://www.androidauthority.com/pixel-11-pro-512gb-deal-3745837/",
+      "summary": "The 512GB Google Pixel 11 Pro is still 29% off on Amazon, holding its Black Friday price.",
+      "pub_date": "Fri, 11 Dec 2026 21:42:55 +0000",
       "source_name": "Android Authority",
       "category": "android_specialized",
       "weight": 27,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "ZWO marks its 15-year journey under the stars with up to 30% off its astrophotography gear",
-      "link": "https://www.androidauthority.com/zwo-15th-anniversary-sale-3745101/",
-      "summary": "We look back at how ZWO got started and highlight the best anniversary deals available right now.",
-      "pub_date": "Fri, 11 Dec 2026 09:25:29 +0000",
+      "title": "Qualcomm’s dedicated AI chip could debut in a Xiaomi phone destined for global markets",
+      "link": "https://www.androidauthority.com/xiaomi-qualcomm-dedicated-ai-chip-3745813/",
+      "summary": "The new chip could bring more powerful on-device AI to smartphones.",
+      "pub_date": "Fri, 11 Dec 2026 21:06:05 +0000",
       "source_name": "Android Authority",
       "category": "android_specialized",
       "weight": 27,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     },
     {
-      "title": "Yaber L3 brings 1,200 ISO lumens, JBL sound, and an OS that claims to be faster than your TV’s",
-      "link": "https://www.androidauthority.com/yaber-l3-projector-launch-3745499/",
-      "summary": "Yaber's custom VIDAA OS also offers 1,000+ free TV channels.",
-      "pub_date": "Fri, 11 Dec 2026 08:23:37 +0000",
+      "title": "YouTube Music’s new lyrics view keeps playback controls within reach",
+      "link": "https://www.androidauthority.com/youtube-music-split-screen-lyrics-3745802/",
+      "summary": "Full-screen lyrics aren't going away.",
+      "pub_date": "Fri, 11 Dec 2026 21:00:16 +0000",
       "source_name": "Android Authority",
       "category": "android_specialized",
       "weight": 27,
-      "fetched_at": "2026-12-11 18:54"
+      "fetched_at": "2026-12-12 19:05"
     }
   ]
 }
