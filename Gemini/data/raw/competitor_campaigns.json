@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01 10:27:21",
+  "last_updated": "2027-01-02 10:01:21",
   "campaigns": {
     "CellphoneS_2muiPhonegimgisucmurhngn9triun": {
       "first_seen": "2026-09-09 11:27:18",
@@ -1384,6 +1384,18 @@
     "Viettel Store_TrinkhchhngthnthitNhnvouchern3": {
       "first_seen": "2027-01-01 10:27:21",
       "title": "Tri ân khách hàng thân thiết: Nhận voucher đến 300.000đ - Viettel Store"
+    },
+    "FPT Shop_MinigameNhnlxnlcxunuin300KFPTS": {
+      "first_seen": "2027-01-02 10:01:21",
+      "title": "[Minigame] Nhận lì xì đón lộc xuân - Ưu đãi đến 300K - FPT Shop"
+    },
+    "CellphoneS_iPhone18ProMaxgimgitintriuxung": {
+      "first_seen": "2027-01-02 10:01:21",
+      "title": "iPhone 18 Pro Max giảm giá tiền triệu, xuống dưới 40 triệu đồng - Doanh nghiệp Cuộc sống"
+    },
+    "Di Động Việt_iPhone18ProMaxGalaxyS26vlaptop": {
+      "first_seen": "2027-01-02 10:01:21",
+      "title": "iPhone 18 Pro Max, Galaxy S26 và laptop giảm giá dịp Tết Dương lịch 2027 khi VAT quay lại 10% - Vietnam.vn"
     }
   }
 }
